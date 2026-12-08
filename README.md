@@ -15,10 +15,11 @@ Kashmir gave the world cashmere and paisley. Most people know nothing else about
 5. The crafts: pashmina, kani, sozni, carpets, papier-mâché, walnut carving, khatamband and more
 6. What people wear
 7. Winter: kangri, hamam, Chillai Kalan
-8. Words and music
-9. Buildings
-10. The neighbourhood
-11. A year in Kashmir, month by month
+8. Words: the Kashmiri language and its poets
+9. Music: Sufiana, the santoor, chakri, wanwun, ladishah, and radio
+10. Buildings
+11. The neighbourhood
+12. A year in Kashmir, month by month
 
 ## Contribute
 
