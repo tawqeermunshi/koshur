@@ -288,6 +288,7 @@ padding:clamp(1.5rem,4vw,2.5rem) 0 clamp(3rem,7vw,5rem)}
 .pics.inst .ph img{--ar:3/4;object-fit:contain;background:#e6e9e7}
 .pics.music{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr)}
 .pics.music .ph:first-child img{--ar:auto;height:100%;min-height:14rem}
+.pics.music .ph:not(:first-child) img{--ar:9/16;object-fit:contain;background:#e6e9e7}
 @media (max-width:620px){.pics.music{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pics.music .ph:first-child{grid-column:1/-1}.pics.music .ph:first-child img{--ar:3/2;height:auto;min-height:0}}
 .listen{background:var(--lacquer);color:var(--snow);padding:1.25rem clamp(1rem,3vw,1.75rem);display:flex;flex-direction:column;gap:.6rem;max-width:44rem}
 .listen h3{color:var(--gold);margin:0}
