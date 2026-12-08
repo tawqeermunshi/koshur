@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koshur</title>
+<meta name="claude:search" content="Koshur is a one-page open introduction to Kashmiri culture. It covers the land, the chinar tree, wazwan and everyday food, saffron and orchards, crafts such as pashmina, carpets, papier-mâché and walnut carving, dress, winter with the kangri and hamam, language, poetry and music, architecture, neighbourhood life, and a month-by-month year in Kashmir. Dark lacquer and gold opening with a khatamband lattice, then long-form reading sections. A culture guide, primer or field guide to Kashmir.">
+<meta name="description" content="An open introduction to Kashmiri culture: food, crafts, saffron, dress, winter, poetry, music, architecture and neighbourhood life.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@500&family=Rozha+One&display=swap" rel="stylesheet">
+<style>
+/* Plan: papier-mâché world. Lacquer-dark ground with gold linework for the opening and the closing argument; cool snow paper for reading. Label column left, text right. One accent: saffron stigma red. */
+:root{color-scheme:light;--lacquer:#0e1d22;--lacquer-2:#16292f;--snow:#f1f4f2;--ink:#16252a;--muted:#55676b;--gold:#c9a24c;--saffron:#b8341c;--crocus:#6f55a0;--line:#cfd8d4;
+--display:"Rozha One","Bodoni 72","Didot",Georgia,serif;--body:"Hanken Grotesk","Avenir Next","Segoe UI",system-ui,sans-serif;--nastaliq:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--snow);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0;line-height:1.05}
+p{margin:0}a{color:inherit}a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:72rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.k{font-style:italic}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background-color:var(--lacquer);color:var(--snow);
+background-image:linear-gradient(90deg,rgba(14,29,34,.95) 0%,rgba(14,29,34,.82) 42%,rgba(14,29,34,.2) 100%),url("https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Dal_Lake_Hazratbal_Srinagar.jpg/1920px-Dal_Lake_Hazratbal_Srinagar.jpg");background-size:cover;background-position:center;
+padding:clamp(1.5rem,4vw,2.5rem) 0 clamp(3rem,7vw,5rem)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;font-size:.875rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.top .ur{font-family:var(--nastaliq);font-size:1.6rem;letter-spacing:0;text-transform:none;line-height:1.6}
+.hero h1{font-size:clamp(2.6rem,8.5vw,6.5rem);margin-top:clamp(2.5rem,8vw,6rem);max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.answer{font-family:var(--display);font-size:clamp(1.6rem,4vw,2.75rem);color:var(--saffron);filter:brightness(1.55);margin-top:1rem}
+.lede{max-width:38rem;margin-top:1.5rem;font-size:1.1875rem;color:#d9e1de}
+.toc{list-style:none;margin:clamp(2.5rem,6vw,4rem) 0 0;padding:1.25rem 0 0;border-top:1px solid rgba(201,162,76,.45);display:grid;grid-template-columns:repeat(auto-fill,minmax(11.5rem,1fr));gap:.5rem 1.5rem;font-size:.9375rem}
+.toc a{text-decoration:none;display:flex;gap:.6rem;padding:.2rem 0}
+.toc a:hover span:last-child{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.herocredit{margin-top:1.5rem;font-size:.75rem;color:#9fb0ae}
+.toc span:first-child{color:var(--gold);font-variant-numeric:tabular-nums}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div class="top"><span>Koshur · an open introduction to Kashmiri culture</span><span class="ur" lang="ur" dir="rtl">کشمیر</span></div>
+    <h1>You already know <em>one</em> Kashmiri word.</h1>
+    <p class="answer">Cashmere.</p>
+    <p class="lede">The wool is named after Kashmir. So, in a way, is paisley: the pattern comes from Kashmiri shawls, and got its English name from a Scottish town that copied them. Both come from one Himalayan valley about 135 km long. Most people have never heard the rest. This page is the rest.</p>
+    <ol class="toc">
+      <li><a href="#land"><span>01</span><span>The land</span></a></li>
+      <li><a href="#chinar"><span>02</span><span>The chinar</span></a></li>
+      <li><a href="#table"><span>03</span><span>The table</span></a></li>
+      <li><a href="#saffron"><span>04</span><span>Saffron and orchards</span></a></li>
+      <li><a href="#crafts"><span>05</span><span>The crafts</span></a></li>
+      <li><a href="#dress"><span>06</span><span>What people wear</span></a></li>
+      <li><a href="#winter"><span>07</span><span>Winter</span></a></li>
+      <li><a href="#words"><span>08</span><span>Words and music</span></a></li>
+      <li><a href="#buildings"><span>09</span><span>Buildings</span></a></li>
+      <li><a href="#neighbours"><span>10</span><span>The neighbourhood</span></a></li>
+      <li><a href="#year"><span>11</span><span>A year in Kashmir</span></a></li>
+    </ol>
+    <p class="herocredit">Dal Lake, Srinagar. <a href="https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg">Photo: Suhail Skindar Sofi, CC BY-SA 4.0</a></p>
+  </div>
+</header>
+
+<style>
+.sec{padding:clamp(3rem,7vw,5.5rem) 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);gap:1.5rem clamp(1.5rem,5vw,4rem)}
+.label{font-size:.875rem;color:var(--muted)}
+.label .n{font-variant-numeric:tabular-nums;color:var(--saffron);font-weight:700;letter-spacing:.08em}
+.label .term{display:block;font-family:var(--display);font-size:1.75rem;color:var(--ink);line-height:1.1;margin:.35rem 0 .25rem}
+.body{display:flex;flex-direction:column;gap:1.15rem;min-width:0}
+.body>p,.body>h2,.body>ul{max-width:40rem}
+.body h2{font-size:clamp(1.9rem,4.4vw,3.1rem)}
+.body h3{font-family:var(--body);font-weight:700;font-size:.8125rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:.75rem}
+.body ul{margin:0;padding-left:1.1rem;display:flex;flex-direction:column;gap:.45rem}
+.body li::marker{color:var(--gold)}
+.body b{font-weight:700}
+.note{border-left:3px solid var(--gold);padding:.15rem 0 .15rem 1rem;color:var(--muted);max-width:40rem}
+.pics{display:grid;gap:.75rem;grid-template-columns:repeat(var(--n,3),minmax(0,1fr))}
+.pics.two{--n:2}.pics.five{--n:5}.pics.one{--n:1}
+.ph{margin:0;display:flex;flex-direction:column;gap:.4rem;min-width:0}
+.ph img{display:block;width:100%;height:auto;aspect-ratio:var(--ar,4/3);object-fit:cover;background:var(--lacquer-2);border-radius:2px}
+.pics.five .ph img{--ar:4/5}.pics.one .ph img{--ar:21/9}.pics.wide .ph img{--ar:3/2}
+.ph figcaption{font-size:.8125rem;line-height:1.4;color:var(--muted)}
+.ph figcaption a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px;white-space:normal}
+.dark .ph figcaption,.foot .ph figcaption{color:#9fb0ae}
+@media (max-width:900px){.pics.five{--n:3}}
+@media (max-width:620px){.pics,.pics.five{--n:2}.pics.one{--n:1}.pics.one .ph img{--ar:3/2}}
+@media (max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}.label .term{display:inline;margin-left:.5rem}.label .gloss{display:block}}
+</style>
+
+<section class="sec" id="land"><div class="wrap grid">
+  <div class="label"><span class="n">01</span><span class="term">Kasheer</span><span class="gloss">what Kashmiris call the valley</span></div>
+  <div class="body">
+    <h2>A flat green valley with a wall of snow around it</h2>
+    <p>The Kashmir Valley sits in the western Himalaya at about 1,600 metres. The Pir Panjal range closes it on one side and the Great Himalaya on the other. The Jhelum river, <span class="k">Vyeth</span> in Kashmiri, runs down the middle.</p>
+    <p>Srinagar, the main city, is built around water. On Dal Lake people live on cedar houseboats, cross by <span class="k">shikara</span>, and grow vegetables on floating gardens that are sold from boats at dawn. Above the lake are the Mughal gardens, Shalimar and Nishat, laid out in terraces in the 1600s with water running down the centre.</p>
+    <p>Outside the city are the meadows: Gulmarg, Pahalgam, Sonamarg. Then rice paddies, apple orchards, mustard fields, and villages under walnut trees. And over all of it stands one tree, which gets its own section next.</p>
+    <div class="pics "><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Empty_shikara_on_Dal_Lake%2C_Srinagar%2C_India_2013-08-23_%28flickr_9967093983%29.jpg/1280px-Empty_shikara_on_Dal_Lake%2C_Srinagar%2C_India_2013-08-23_%28flickr_9967093983%29.jpg" alt="A yellow shikara boat on Dal Lake among lotus leaves" width="1280" height="865" loading="lazy"><figcaption>A shikara on Dal Lake. <a href="https://commons.wikimedia.org/wiki/File:Empty_shikara_on_Dal_Lake,_Srinagar,_India_2013-08-23_(flickr_9967093983).jpg">Photo: Fulvio Spada, CC BY-SA 2.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nishat_Bagh.JPG/1280px-Nishat_Bagh.JPG" alt="Terraced lawns and a water channel at Nishat Bagh" width="1280" height="960" loading="lazy"><figcaption>Nishat Bagh, a Mughal garden. <a href="https://commons.wikimedia.org/wiki/File:Nishat_Bagh.JPG">Photo: Nishkamrazdan, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sonamarg_%22Meadow_of_Gold%22_%2814592437483%29.jpg/1280px-Sonamarg_%22Meadow_of_Gold%22_%2814592437483%29.jpg" alt="A horse grazing in a green meadow below snow peaks" width="1280" height="960" loading="lazy"><figcaption>Sonamarg, the meadow of gold. <a href="https://commons.wikimedia.org/wiki/File:Sonamarg_%22Meadow_of_Gold%22_(14592437483).jpg">Photo: Mike Prince, CC BY 2.0</a></figcaption></figure></div>
+    <p class="note">A Persian couplet long tied to Kashmir says: if there is a paradise on earth, it is this, it is this, it is this. Kashmiris quote it often and see no reason to be modest about it.</p>
+    <h3>Four seasons, each with its own name</h3>
+    <ul>
+      <li><b>Sonth</b>, spring. Almond blossom, then tulips.</li>
+      <li><b>Retkol</b>, summer. Green paddies, lotus on the lakes, cherries.</li>
+      <li><b>Harud</b>, autumn. Apples, saffron, red chinars.</li>
+      <li><b>Wande</b>, winter. Snow, and a whole way of living built around staying warm.</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.chinar h2 em{font-style:normal;color:var(--saffron)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:0 2.5rem}
+.facts div{padding:.9rem 0;border-top:3px solid var(--saffron)}
+.facts b{font-family:var(--display);font-weight:400;font-size:1.3rem;display:block;line-height:1.2;margin-bottom:.3rem}
+</style>
+<section class="sec chinar" id="chinar"><div class="wrap grid">
+  <div class="label"><span class="n">02</span><span class="term">Boonyi</span><span class="gloss">the chinar tree</span></div>
+  <div class="body">
+    <h2>The tree that sets the valley <em>on fire</em> every autumn</h2>
+    <div class="pics two wide"><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Chinar_bagh.jpg/1280px-Chinar_bagh.jpg" alt="Autumn chinar trees reflected in still water" width="1280" height="960" loading="lazy"><figcaption>Chinar Bagh, Srinagar, in autumn. <a href="https://commons.wikimedia.org/wiki/File:Chinar_bagh.jpg">Photo: Talib kashmir, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Chinar_of_Kashmir.jpg/1280px-Chinar_of_Kashmir.jpg" alt="A chinar tree with bright red autumn leaves" width="1280" height="2271" loading="lazy"><figcaption>A chinar in full autumn colour. <a href="https://commons.wikimedia.org/wiki/File:Chinar_of_Kashmir.jpg">Photo: Tajamul9, CC BY-SA 4.0</a></figcaption></figure></div>
+    
+    <p>The chinar is the Oriental plane tree, and it is the emblem of Kashmir. It grows enormous, with a trunk several people can't reach around, and it lives for centuries. Its leaf has five points, a little like a maple's. You will find one in almost every village square, shrine courtyard and garden.</p>
+    <p>In summer it gives deep shade, and people sit under it to talk, rest and drink tea. In autumn the leaves go from green to gold to a dark red, and for a few weeks whole avenues look lit. A popular story says the name comes from a Persian exclamation: what fire!</p>
+    <div class="facts">
+      <div><b>Older than the gardens</b><p>The Mughals planted chinars by the thousand, but the tree was here before them. One in Budgam district is said to date to the 1300s.</p></div>
+      <div><b>Char Chinar</b><p>A small island in Dal Lake with a chinar at each corner. Boats stop there. Its name just means four chinars.</p></div>
+      <div><b>Naseem Bagh</b><p>A grove of hundreds of chinars on the lake shore in Srinagar, first planted under the Mughals. In autumn people come just to walk through the leaves.</p></div>
+      <div><b>In every craft</b><p>The leaf is carved into walnut wood, painted on papier-mâché, and stitched into shawls and carpets. It is Kashmir's signature.</p></div>
+      <div><b>Even the fallen leaves</b><p>People sweep them up and burn them down to a light charcoal. It goes into the kangri and keeps someone warm all winter.</p></div>
+      <div><b>Protected</b><p>You can't cut a chinar down without government permission, even on your own land.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.courses{list-style:none;counter-reset:c;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:0 2rem;max-width:none}
+.courses li{counter-increment:c;display:grid;grid-template-columns:2rem 1fr;gap:.25rem;padding:.7rem 0;border-top:1px solid var(--line)}
+.courses li::before{content:counter(c,decimal-leading-zero);font-variant-numeric:tabular-nums;color:var(--saffron);font-weight:700;font-size:.8125rem;padding-top:.3rem}
+.courses b{display:block}.courses span{color:var(--muted);font-size:.9375rem;line-height:1.45;display:block}
+</style>
+<section class="sec" id="table"><div class="wrap grid">
+  <div class="label"><span class="n">03</span><span class="term">Wazwan</span><span class="gloss">the feast, and the craft of cooking it</span></div>
+  <div class="body">
+    <h2>A feast cooked overnight and eaten four to a plate</h2>
+    <div class="pics "><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Kashmiri_Warzwan_01.jpg/1280px-Kashmiri_Warzwan_01.jpg" alt="Several wazwan dishes served together" width="1280" height="960" loading="lazy"><figcaption>Wazwan dishes. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri_Warzwan_01.jpg">Photo: Aakash Goyal, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Gushtaba..JPG/1280px-Gushtaba..JPG" alt="Gushtaba meatballs in white yoghurt gravy" width="1280" height="960" loading="lazy"><figcaption>Gushtaba, the last course. <a href="https://commons.wikimedia.org/wiki/File:Gushtaba..JPG">Photo: Miansari66, CC0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Noon_Chai.jpg/1280px-Noon_Chai.jpg" alt="Two glasses of pink noon chai" width="1280" height="960" loading="lazy"><figcaption>Noon chai, the pink salted tea. <a href="https://commons.wikimedia.org/wiki/File:Noon_Chai.jpg">Photo: Naryiitmandi, CC BY-SA 4.0</a></figcaption></figure></div>
+    
+    <p>Wazwan is the wedding feast. A master cook, the <span class="k">waza</span>, arrives with his team the night before. They pound mutton by hand with wooden mallets and cook through the night over wood fires in large copper pots.</p>
+    <p>Guests sit on the floor in groups of four around one <span class="k">trami</span>, a big copper platter heaped with rice. A jug and basin, the <span class="k">tash-t-naer</span>, comes round so everyone can wash their hands. Then the dishes arrive one at a time. A full wazwan can run to thirty-six. You eat with your hand, from the same plate as three other people, whoever they are.</p>
+    <h3>Some of the courses, roughly in order</h3>
+    <ol class="courses">
+      <li><div><b>Tabak maaz</b><span>Lamb ribs simmered, then fried crisp</span></div></li>
+      <li><div><b>Seekh kabab</b><span>Minced mutton grilled over coals</span></div></li>
+      <li><div><b>Rista</b><span>Pounded-meat balls in a red gravy</span></div></li>
+      <li><div><b>Rogan josh</b><span>Mutton in a deep red sauce coloured with Kashmiri chilli</span></div></li>
+      <li><div><b>Aab gosht</b><span>Mutton cooked in milk, mild and sweet</span></div></li>
+      <li><div><b>Yakhni</b><span>Mutton in yoghurt with fennel and dried mint</span></div></li>
+      <li><div><b>Gushtaba</b><span>A large, soft meatball in yoghurt gravy. It ends the meal</span></div></li>
+    </ol>
+    <h3>What people eat on an ordinary day</h3>
+    <ul>
+      <li><b>Haakh and rice.</b> Collard greens cooked simply in mustard oil. The real staple.</li>
+      <li><b>Nadru.</b> Lotus stem from the lakes, fried or cooked in yoghurt.</li>
+      <li><b>Pandit cooking.</b> Kashmiri Pandits have their own cuisine, made without onion or garlic and built on fennel, dried ginger and asafoetida. Dum aloo is its best-known dish.</li>
+      <li><b>Bread from the kandur.</b> The neighbourhood baker makes girda, lavasa, tsochwor and bakarkhani in a clay oven, fresh every morning.</li>
+      <li><b>Noon chai.</b> Salted tea, pink in colour, drunk morning and afternoon.</li>
+      <li><b>Kahwa.</b> Green tea with saffron, cardamom and almonds, poured from a copper samovar.</li>
+      <li><b>Harissa.</b> Mutton and rice slow-cooked overnight into a thick paste. A winter breakfast, eaten at dawn.</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.5rem 3rem}
+.pair>div{display:flex;flex-direction:column;gap:.9rem;border-top:3px solid var(--crocus);padding-top:1rem}
+.pair>div+div{border-top-color:var(--saffron)}
+.pair h3{margin:0}
+</style>
+<section class="sec" id="saffron"><div class="wrap grid">
+  <div class="label"><span class="n">04</span><span class="term">Kong</span><span class="gloss">saffron</span></div>
+  <div class="body">
+    <h2>A purple flower with three red threads</h2>
+    <div class="pics two wide"><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Saffron_From_Pampore.jpg/1280px-Saffron_From_Pampore.jpg" alt="Purple saffron crocus flowers in a field" width="1280" height="851" loading="lazy"><figcaption>Saffron crocus in the fields of Pampore. <a href="https://commons.wikimedia.org/wiki/File:Saffron_From_Pampore.jpg">Photo: Umarsami, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Apple_Orchard_in_Aragam.jpg/1280px-Apple_Orchard_in_Aragam.jpg" alt="Rows of apple trees on grass with mountains behind" width="1280" height="848" loading="lazy"><figcaption>An apple orchard in Aragam, Bandipore. <a href="https://commons.wikimedia.org/wiki/File:Apple_Orchard_in_Aragam.jpg">Photo: Revoshots, CC BY-SA 4.0</a></figcaption></figure></div>
+    
+    <div class="pair">
+      <div>
+        <h3>Saffron</h3>
+        <p>For about three weeks from late October, the fields around Pampore turn purple with crocus. Families pick the flowers by hand in the morning. Each flower holds three red stigmas, and those are the saffron. It takes well over a hundred thousand flowers to make a kilogram.</p>
+        <p>Kashmiri saffron is known for its deep colour and strong aroma. It has had protected Geographical Indication status since 2020.</p>
+      </div>
+      <div>
+        <h3>Orchards and nuts</h3>
+        <p>Kashmir grows roughly three quarters of India's apples. Autumn in the valley smells of them. Before the apples come cherries in early summer, then plums, pears and apricots.</p>
+        <p>Walnuts and almonds are everywhere: in kahwa, in sweets, handed to guests, sent home with visitors. The almond trees flower first each year, and people go to Badamwari garden in Srinagar to see it and call it spring.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.ledger{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr) 3.25rem;gap:.25rem 1.5rem;padding:.9rem 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row b{font-family:var(--display);font-weight:400;font-size:1.3rem;line-height:1.2}
+.row p{color:var(--ink)}
+.gi{justify-self:end;font-size:.6875rem;font-weight:700;letter-spacing:.08em;border:1px solid var(--saffron);color:var(--saffron);border-radius:2px;padding:.1rem .35rem}
+.key{font-size:.875rem;color:var(--muted)}
+@media (max-width:720px){.row{grid-template-columns:minmax(0,1fr) 3.25rem}.row p{grid-column:1/-1;grid-row:2}}
+</style>
+<section class="sec" id="crafts"><div class="wrap grid">
+  <div class="label"><span class="n">05</span><span class="term">Dastkari</span><span class="gloss">handwork</span></div>
+  <div class="body">
+    <h2>A city that still makes things by hand</h2>
+    <p>Many Kashmiri crafts trace back to the 14th and 15th centuries, when artisans came from Persia and Central Asia and local sultans backed their work. Six hundred years later the old city of Srinagar is still full of workshops. In 2021 UNESCO named Srinagar a Creative City of Crafts and Folk Art.</p>
+    <div class="pics five"><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Handwoven-kashmir-pashmina.jpg/1280px-Handwoven-kashmir-pashmina.jpg" alt="Close view of handwoven pashmina cloth" width="1280" height="1707" loading="lazy"><figcaption>Handwoven pashmina. <a href="https://commons.wikimedia.org/wiki/File:Handwoven-kashmir-pashmina.jpg">Photo: AG, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg/1280px-Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg" alt="A weaver knotting a carpet on a loom" width="1280" height="960" loading="lazy"><figcaption>Knotting a carpet by hand. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg">Photo: Zatara-Iqbal, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/19th-century_papier-m%C3%A2ch%C3%A9_bowl_from_Kashmir_02.jpg/1280px-19th-century_papier-m%C3%A2ch%C3%A9_bowl_from_Kashmir_02.jpg" alt="A dark papier-mâché bowl painted with gold flowers" width="1280" height="839" loading="lazy"><figcaption>Papier-mâché bowl, 19th century. <a href="https://commons.wikimedia.org/wiki/File:19th-century_papier-m%C3%A2ch%C3%A9_bowl_from_Kashmir_02.jpg">Photo: Joe Mabel, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Mosque_doors_with_the_intricate_Kashmiri_Khatamband_pattern%2C_Anantnag.jpg/1280px-Mosque_doors_with_the_intricate_Kashmiri_Khatamband_pattern%2C_Anantnag.jpg" alt="Wooden mosque doors with geometric khatamband panels" width="1280" height="2392" loading="lazy"><figcaption>Khatamband on mosque doors, Anantnag. <a href="https://commons.wikimedia.org/wiki/File:Mosque_doors_with_the_intricate_Kashmiri_Khatamband_pattern,_Anantnag.jpg">Photo: ThePoeticFrame, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Samovar_%2C_Kashmiri_style_Kashmiri_kettle_02.jpg/1280px-Samovar_%2C_Kashmiri_style_Kashmiri_kettle_02.jpg" alt="An engraved metal Kashmiri samovar" width="1280" height="1707" loading="lazy"><figcaption>A Kashmiri samovar. <a href="https://commons.wikimedia.org/wiki/File:Samovar_,_Kashmiri_style_Kashmiri_kettle_02.jpg">Photo: Harvinder Chandigarh, CC BY 4.0</a></figcaption></figure></div>
+    <div class="ledger">
+      <div class="row"><b>Pashmina</b><p>Wool from the undercoat of the Changthangi goat of Ladakh, far finer than human hair. Spun by hand, mostly by women, and woven in Kashmir into shawls light enough to pull through a ring.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Kani shawl</b><p>The pattern is woven in, using dozens of small wooden bobbins called <span class="k">kanis</span>. The weaver follows a written code. One shawl can take more than a year.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Sozni</b><p>Needle embroidery so fine that a good piece looks finished on both sides.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Carpets</b><p>Hand-knotted in wool or silk. The design is written in a notation called <span class="k">talim</span> and read aloud to the weavers, knot by knot.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Papier-mâché</b><p>Two crafts in one. First the object is built from paper pulp. Then a painter covers it in flowers, birds and gold line on a dark lacquer ground. This page borrows its colours.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Walnut carving</b><p>Kashmiri walnut is dense and close-grained, so it holds deep, detailed carving: chinar leaves, lotus, roses, cut in several layers.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Khatamband</b><p>Ceilings made from small pieces of wood locked into geometric patterns without a single nail. The lattice at the foot of this page is one.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Namda and gabba</b><p>Felted wool rugs with chain-stitch embroidery, and floor coverings pieced and embroidered from old blankets. Warm, cheap, and in every home.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Crewel</b><p>Hooked chain-stitch embroidery in wool on cotton, used for curtains and upholstery.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Copperware</b><p>Engraved copper: samovars, plates, the trami itself. A whole Srinagar bazaar rings with it.</p><span></span></div>
+      <div class="row"><b>Willow work</b><p>Baskets and the wicker shell of the kangri. The same willow is cut into cricket bats, which are exported around the world.</p><span class="gi">GI</span></div>
+    </div>
+    <p class="key">GI marks a craft with Geographical Indication status in India: only work made in Kashmir, in the traditional way, can carry the name. For willow work the registration covers the Kashmir willow bat.</p>
+  </div>
+</div></section>
+
+<section class="sec" id="dress"><div class="wrap grid">
+  <div class="label"><span class="n">06</span><span class="term">Pheran</span><span class="gloss">the long gown everyone wears</span></div>
+  <div class="body">
+    <h2>One garment for the whole valley</h2>
+    <div class="pics one"><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kashmiri_Pheran.jpg/1280px-Kashmiri_Pheran.jpg" alt="A grey woollen pheran laid out on a patterned rug" width="1280" height="720" loading="lazy"><figcaption>A winter pheran. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri_Pheran.jpg">Photo: JUNGAL9992, CC BY-SA 4.0</a></figcaption></figure></div>
+    
+    <p>The pheran is a loose gown that falls to the knee or below. Men, women and children all wear it. In winter it is thick wool and tweed, and it is cut wide for a reason: your arms go inside, and so does a pot of hot embers. More on that below.</p>
+    <p>Women's pherans are often embroidered at the neck, cuffs and hem with <span class="k">tilla</span>, gold or silver thread, and a bride's pheran can take months to finish. Over it goes a shawl. The pashmina a mother gives her daughter is meant to last long enough to be given again.</p>
+    <p>Headwear tells you more. Traditional Muslim women's dress includes the <span class="k">kasaba</span>, a headdress pinned with brooches. Pandit women wore the <span class="k">taranga</span>, and married Pandit women still wear the <span class="k">dejhoor</span>, a gold ornament that hangs from the ear on a thread. Men wear skullcaps or, on formal days, a karakul cap.</p>
+  </div>
+</div></section>
+
+<section class="sec" id="winter"><div class="wrap grid">
+  <div class="label"><span class="n">07</span><span class="term">Wande</span><span class="gloss">winter</span></div>
+  <div class="body">
+    <h2>Forty days of cold, and how people beat it</h2>
+    <div class="pics "><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jamia_Masjid_in_Winter_2019.jpg/1280px-Jamia_Masjid_in_Winter_2019.jpg" alt="The courtyard of Jamia Masjid under snow" width="1280" height="960" loading="lazy"><figcaption>Jamia Masjid, Srinagar, in snow. <a href="https://commons.wikimedia.org/wiki/File:Jamia_Masjid_in_Winter_2019.jpg">Photo: S M Mukarram Jahan, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kashmiri_Kangri_2.jpg/1280px-Kashmiri_Kangri_2.jpg" alt="A kangri: a clay pot in a woven willow basket" width="1280" height="1707" loading="lazy"><figcaption>A kangri. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri_Kangri_2.jpg">Photo: Koshur, CC0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chewdara_Beerwah_Budgam_in_winter.jpg/1280px-Chewdara_Beerwah_Budgam_in_winter.jpg" alt="Snow-covered fields and bare trees in a village" width="1280" height="960" loading="lazy"><figcaption>A village in Budgam in winter. <a href="https://commons.wikimedia.org/wiki/File:Chewdara_Beerwah_Budgam_in_winter.jpg">Photo: Tajamul9, CC BY-SA 4.0</a></figcaption></figure></div>
+    
+    <p>The hardest part of winter has a name and a start date. <span class="k">Chillai Kalan</span> begins on 21 December and lasts forty days. Lakes freeze, pipes freeze, snow shuts the roads. Two shorter spells follow it, twenty days and then ten.</p>
+    <h3>Kangri</h3>
+    <p>A clay pot inside a woven willow basket, filled with glowing charcoal. You carry it by the handle and hold it under your pheran, against your body. It is a personal heater that needs no electricity and costs very little. Kashmiris have a saying that the kangri is to them what Laila was to Majnun. People do have favourites.</p>
+    <h3>Hamam</h3>
+    <p>A room with a thick stone floor and a hollow space beneath it. Firewood burns below, the stone slabs soak up the heat, and the floor stays warm for hours. The family eats, talks and sleeps there. Mosques have hamams too, and in winter they fill up with people who came to pray and stayed to talk.</p>
+    <h3>The winter kitchen</h3>
+    <p>Because roads close, people prepare. In autumn, rooftops and walls are hung with drying vegetables, <span class="k">hokh syun</span>: tomatoes, gourds, aubergines, turnips. Winter is also the season for dried and smoked fish, and for harissa at dawn.</p>
+  </div>
+</div></section>
+
+<style>
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:0 2.5rem}
+.people div{padding:.85rem 0;border-top:1px solid var(--line)}
+.people b{display:block}.people i{font-style:normal;color:var(--saffron);font-size:.8125rem;font-weight:700;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.people span{display:block;color:var(--muted);font-size:.9375rem;line-height:1.5}
+</style>
+<section class="sec" id="words"><div class="wrap grid">
+  <div class="label"><span class="n">08</span><span class="term">Koshur</span><span class="gloss">the Kashmiri language</span></div>
+  <div class="body">
+    <h2>A language of its own, and a thousand years of writing</h2>
+    <p>Kashmiri is spoken by roughly seven million people. It is its own language, with its own sounds and grammar, and it has been written in more than one script over the centuries. Kashmir also wrote in Sanskrit and Persian, and was a centre of learning in both.</p>
+    <h3>People to look up</h3>
+    <div class="people">
+      <div><i>10th–11th c.</i><b>Abhinavagupta</b><span>Philosopher of Kashmir Shaivism. His writing on aesthetics still shapes how Indian art is discussed.</span></div>
+      <div><i>12th c.</i><b>Kalhana</b><span>Wrote the Rajatarangini, a Sanskrit chronicle of Kashmir's kings and one of the earliest histories of its kind from the subcontinent.</span></div>
+      <div><i>14th c.</i><b>Lal Ded</b><span>A mystic whose short verses, <span class="k">vakhs</span>, are still quoted in daily speech. Hindus and Muslims both claim her.</span></div>
+      <div><i>14th–15th c.</i><b>Nund Rishi</b><span>Sheikh Noor-ud-Din, the saint-poet of the Rishi order. His shrine is at Charar-i-Sharief.</span></div>
+      <div><i>16th c.</i><b>Habba Khatoon</b><span>A village woman who became a queen. Her songs of longing are still sung.</span></div>
+      <div><i>20th c.</i><b>Mahjoor</b><span>Brought everyday Kashmiri into modern poetry. Most Kashmiris can sing a line of his.</span></div>
+      <div><i>20th–21st c.</i><b>Rehman Rahi</b><span>The first Kashmiri-language poet to win the Jnanpith, India's highest literary award.</span></div>
+      <div><i>1949–2001</i><b>Agha Shahid Ali</b><span>Wrote in English from America, and did more than anyone to bring the ghazal into American poetry.</span></div>
+    </div>
+    <h3>Music and performance</h3>
+    <ul>
+      <li><b>Sufiana kalam.</b> Kashmir's classical music, sung in small gatherings to the santoor, a hammered string instrument. The santoor later went from here to concert halls around the world.</li>
+      <li><b>Chakri.</b> Folk singing with the rabab, sarangi, harmonium and a clay drum called the <span class="k">tumbaknaer</span>. No wedding goes without it.</li>
+      <li><b>Rouf.</b> Women stand in two facing rows, arms linked, and step forward and back while singing. Danced in spring and on Eid.</li>
+      <li><b>Wanwun.</b> Unaccompanied chanting by women at weddings, passed down by ear. Muslim and Pandit families each have their own.</li>
+      <li><b>Bhand pather.</b> Travelling folk theatre that makes fun of the powerful. It has been doing so for centuries.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="sec" id="buildings"><div class="wrap grid">
+  <div class="label"><span class="n">09</span><span class="term">Taq</span><span class="gloss">a way of building that survives earthquakes</span></div>
+  <div class="body">
+    <h2>Wooden mosques, stone temples, houses that flex</h2>
+    <div class="pics two wide"><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Shah-e-Hamadan_Masjid_Srinagar_01.jpg/1280px-Shah-e-Hamadan_Masjid_Srinagar_01.jpg" alt="The wooden Khanqah-e-Moula shrine with its tiered roof and spire" width="1280" height="855" loading="lazy"><figcaption>Khanqah-e-Moula. <a href="https://commons.wikimedia.org/wiki/File:Shah-e-Hamadan_Masjid_Srinagar_01.jpg">Photo: Deepank Ranka, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Martand_Sun_Temple_Central_shrine_%286133772365%29.jpg/1280px-Martand_Sun_Temple_Central_shrine_%286133772365%29.jpg" alt="Stone ruins of the Martand Sun Temple" width="1280" height="960" loading="lazy"><figcaption>Martand Sun Temple. <a href="https://commons.wikimedia.org/wiki/File:Martand_Sun_Temple_Central_shrine_(6133772365).jpg">Photo: Varun Shiv Kapur, CC BY 2.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Jami_Masjid_eastern_facade_%286133561003%29.jpg/1280px-Jami_Masjid_eastern_facade_%286133561003%29.jpg" alt="The long brick facade of Jamia Masjid with pagoda-like spires" width="1280" height="403" loading="lazy"><figcaption>Jamia Masjid, Srinagar. <a href="https://commons.wikimedia.org/wiki/File:Jami_Masjid_eastern_facade_(6133561003).jpg">Photo: Varun Shiv Kapur, CC BY 2.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Houseboat-_Dal_Lake%2C_srinagar_Kashmir.JPG/1280px-Houseboat-_Dal_Lake%2C_srinagar_Kashmir.JPG" alt="Carved wooden houseboats reflected in Dal Lake" width="1280" height="857" loading="lazy"><figcaption>Houseboats on Dal Lake. <a href="https://commons.wikimedia.org/wiki/File:Houseboat-_Dal_Lake,_srinagar_Kashmir.JPG">Photo: Basharat Shah, CC BY 2.0</a></figcaption></figure></div>
+    
+    <p>Kashmir is earthquake country, and its builders worked that out long ago. Old Srinagar houses use <span class="k">taq</span> and <span class="k">dhajji dewari</span>: brick or stone walls laced with horizontal timber, so the building moves in a quake and stays standing. Engineers still study them.</p>
+    <ul>
+      <li><b>Khanqah-e-Moula.</b> A wooden shrine on the Jhelum, first built in the 1390s. Carved outside, painted papier-mâché inside.</li>
+      <li><b>Jamia Masjid, Srinagar.</b> A courtyard mosque held up by hundreds of whole deodar trunks, with pagoda-like spires in place of domes.</li>
+      <li><b>Martand Sun Temple.</b> Stone ruins from the 8th century on a plateau facing the mountains. A reminder of how old the valley's building tradition is.</li>
+      <li><b>Shalimar and Nishat.</b> Mughal terrace gardens above Dal Lake, built around falling water and lines of chinar.</li>
+      <li><b>The old city.</b> Tall brick houses with carved balconies and lattice screens called <span class="k">pinjrakari</span>, along a river crossed by old bridges, the <span class="k">kadals</span>.</li>
+      <li><b>Houseboats.</b> Carved cedar inside and out. A floating showroom of everything in the crafts section.</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.dark{background:var(--lacquer);color:var(--snow);border-bottom:0}
+.dark .label{color:#9fb0ae}.dark .label .term{color:var(--snow)}.dark .label .n{color:var(--gold)}
+.dark h2{font-size:clamp(2.2rem,5.6vw,4.2rem);max-width:18ch}
+.dark h2 em{font-style:normal;color:var(--gold)}
+.dark .body>p{color:#d9e1de}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:0 3rem;margin-top:.5rem}
+.ways div{padding:1.1rem 0;border-top:1px solid rgba(201,162,76,.4)}
+.ways b{font-family:var(--display);font-weight:400;font-size:1.35rem;color:var(--gold);display:block;margin-bottom:.3rem;line-height:1.2}
+.ways p{color:#d9e1de}
+.why{background:var(--lacquer-2);border-left:3px solid var(--gold);padding:1.5rem clamp(1rem,3vw,2rem);display:flex;flex-direction:column;gap:.9rem;max-width:44rem;margin-top:1rem}
+.why h3{color:var(--gold);margin:0}.why p{color:var(--snow)}
+</style>
+<section class="sec dark" id="neighbours"><div class="wrap grid">
+  <div class="label"><span class="n">10</span><span class="term">Hamsaye</span><span class="gloss">neighbours</span></div>
+  <div class="body">
+    <h2>The best thing Kashmir makes is <em>the neighbourhood</em></h2>
+    <p>Shawls and saffron can be exported. This can't. In a Kashmiri <span class="k">mohalla</span>, people know each other. They know whose son has an exam this week, whose mother is unwell, and who has guests coming. Then they act on it.</p>
+    <div class="pics one"><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Traditional_Kashmiri_Baker%27s_Oven.jpg/1280px-Traditional_Kashmiri_Baker%27s_Oven.jpg" alt="Looking down into a clay tandoor with glowing embers" width="1280" height="960" loading="lazy"><figcaption>Inside a kandur's oven. <a href="https://commons.wikimedia.org/wiki/File:Traditional_Kashmiri_Baker%27s_Oven.jpg">Photo: TheAutumnal, CC BY-SA 4.0</a></figcaption></figure></div>
+    <div class="ways">
+      <div><b>The baker's shop</b><p>Every neighbourhood has a kandur. People queue there at dawn for bread, and by the time they leave they know everything that happened overnight.</p></div>
+      <div><b>Weddings belong to the street</b><p>Neighbours give up rooms for guests, lend what's needed and help serve. The women gather and sing wanwun late into the night.</p></div>
+      <div><b>Nobody grieves alone</b><p>When someone dies, the family does not cook. Neighbours and relatives bring every meal for the first days and sit with them.</p></div>
+      <div><b>Visiting is the rule</b><p>You visit for Eid, a birth, an illness, a new house, a return from pilgrimage, exam results. No invitation needed. Tea arrives before anyone asks why you came.</p></div>
+      <div><b>Food crosses the wall</b><p>Good news means <span class="k">tahar</span>, yellow rice, sent to the houses around you. On Herath, Pandit families share soaked walnuts with their neighbours.</p></div>
+      <div><b>One plate</b><p>At a wazwan, four people share a trami. Rich or poor, cousin or stranger. It is hard to stay distant from someone you have eaten with like that.</p></div>
+    </div>
+    <div class="why">
+      <h3>Why this matters outside Kashmir</h3>
+      <p>Many countries now treat loneliness as a public health problem and spend money trying to fix it. A mohalla handles much of it with no programme at all. Old people are not left alone. Children grow up with a street full of adults looking out for them. A family in trouble has help at the door before it asks.</p>
+      <p>The price is privacy. Everyone knows your business, and has opinions about it. Most Kashmiris will tell you it's a fair trade.</p>
+      <p>These habits are thinning as families move into apartments and abroad. That is one reason to write them down.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.months{display:grid;grid-template-columns:repeat(auto-fill,minmax(10.5rem,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.m{background:var(--snow);padding:.9rem .9rem 1.1rem;border-top:4px solid var(--s);display:flex;flex-direction:column;gap:.3rem}
+.m b{font-family:var(--display);font-weight:400;font-size:1.35rem;line-height:1.1}
+.m i{font-style:normal;font-size:.6875rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.m p{font-size:.9375rem;line-height:1.45}
+.wande{--s:#6e8f9c}.sonth{--s:#c9789a}.retkol{--s:#3f7d5a}.harud{--s:var(--saffron)}
+</style>
+<section class="sec" id="year"><div class="wrap grid">
+  <div class="label"><span class="n">11</span><span class="term">Wari</span><span class="gloss">a year</span></div>
+  <div class="body">
+    <h2>A year in Kashmir, month by month</h2>
+    <div class="pics two wide"><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Indira_Gandhi_Memorial_Tulip_Garden%2C_Srinagar.jpg/1280px-Indira_Gandhi_Memorial_Tulip_Garden%2C_Srinagar.jpg" alt="Rows of red and yellow tulips" width="1280" height="961" loading="lazy"><figcaption>April: the tulip garden in Srinagar. <a href="https://commons.wikimedia.org/wiki/File:Indira_Gandhi_Memorial_Tulip_Garden,_Srinagar.jpg">Photo: JyotiPN, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mustard_fields_in_bloom%2C_Verinag%2C_Kashmir.jpg/1280px-Mustard_fields_in_bloom%2C_Verinag%2C_Kashmir.jpg" alt="Yellow mustard fields under mountains" width="1280" height="1711" loading="lazy"><figcaption>Spring: mustard in bloom at Verinag. <a href="https://commons.wikimedia.org/wiki/File:Mustard_fields_in_bloom,_Verinag,_Kashmir.jpg">Photo: ThePoeticFrame, CC BY-SA 4.0</a></figcaption></figure></div>
+    
+    <div class="months">
+      <div class="m wande"><i>Wande</i><b>January</b><p>Chillai Kalan. Deep snow, frozen lakes, harissa at dawn.</p></div>
+      <div class="m wande"><i>Wande</i><b>February</b><p>Herath, the Pandit festival of Shivratri. The cold starts to ease.</p></div>
+      <div class="m sonth"><i>Sonth</i><b>March</b><p>Almond blossom at Badamwari. Nowruz and Navreh mark new years.</p></div>
+      <div class="m sonth"><i>Sonth</i><b>April</b><p>The tulip garden opens in Srinagar. Mustard fields turn yellow.</p></div>
+      <div class="m sonth"><i>Sonth</i><b>May</b><p>First cherries and strawberries. Paddy fields are flooded and planted.</p></div>
+      <div class="m retkol"><i>Retkol</i><b>June</b><p>High meadows open. Herders walk their flocks up to summer pasture.</p></div>
+      <div class="m retkol"><i>Retkol</i><b>July</b><p>Lotus in bloom on Dal and Wular. Long evenings on the water.</p></div>
+      <div class="m retkol"><i>Retkol</i><b>August</b><p>Pears and plums. The valley at its greenest.</p></div>
+      <div class="m harud"><i>Harud</i><b>September</b><p>Rice is cut. Walnuts are knocked from the trees. Apples begin.</p></div>
+      <div class="m harud"><i>Harud</i><b>October</b><p>Apple harvest in full. Chinars go red. Saffron fields start to flower.</p></div>
+      <div class="m harud"><i>Harud</i><b>November</b><p>The last saffron is picked. Vegetables hang out to dry for winter.</p></div>
+      <div class="m wande"><i>Wande</i><b>December</b><p>Kangris come out. On the 21st, Chillai Kalan begins again.</p></div>
+    </div>
+    <p class="key">Eid, Ramadan and other Islamic dates follow the lunar calendar, so they move through these months from year to year.</p>
+  </div>
+</div></section>
+
+<style>
+.foot{background-color:var(--lacquer);background-image:linear-gradient(90deg,var(--lacquer) 0%,rgba(14,29,34,.93) 55%,rgba(14,29,34,.6) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23c9a24c' stroke-width='1'%3E%3Crect x='28' y='28' width='40' height='40'/%3E%3Crect x='28' y='28' width='40' height='40' transform='rotate(45 48 48)'/%3E%3Cpath d='M48 0v19.7M48 76.3V96M0 48h19.7M76.3 48H96M0 14L14 0M82 0l14 14M0 82l14 14M82 96l14-14M7 7l21 21M89 7L68 28M7 89l21-21M89 89L68 68'/%3E%3C/g%3E%3C/svg%3E");color:#d9e1de;padding:clamp(2.5rem,6vw,4rem) 0}
+.foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:2rem 4rem}
+.foot h2{font-size:1.75rem;color:var(--snow);margin-bottom:.75rem}
+.foot p+p{margin-top:.8rem}
+.foot ul{margin:0;padding-left:1.1rem;font-size:.9375rem}.foot li::marker{color:var(--gold)}
+.foot a{text-decoration-color:var(--gold);text-underline-offset:3px}
+.foot small{display:block;margin-top:2.5rem;padding-top:1rem;border-top:1px solid rgba(201,162,76,.4);font-size:.875rem;color:#9fb0ae}
+</style>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div>
+      <h2>This page is open</h2>
+      <p>It was started by Tawqeer Munshi, who grew up in Srinagar, and it is not finished. A culture this old does not fit on one page.</p>
+      <p>If something is wrong, missing or under-told, open an issue or send a pull request on GitHub. Your own photographs are especially welcome. So are recipes, proverbs, songs and village traditions that never make it into books.</p>
+      <p><a href="https://github.com/tawqeermunshi/koshur">github.com/tawqeermunshi/koshur</a></p>
+    </div>
+    <div>
+      <h2>Sources and further reading</h2>
+      <ul>
+        <li><a href="https://www.thehindu.com/news/national/other-states/unesco-picks-srinagar-as-creative-city/article37387229.ece">The Hindu on Srinagar joining the UNESCO Creative Cities Network (2021)</a></li>
+        <li><a href="https://search.ipindia.gov.in/GIRPublicSearch/">India's Geographical Indications Registry</a></li>
+        <li><a href="https://m.greaterkashmir.com/article/8-kashmir-crafts-earn-gi-status/384435">Greater Kashmir on eight more crafts earning GI status (2025)</a></li>
+        <li><a href="https://m.greaterkashmir.com/article/kashmirs-apple-supremacy/361144">Greater Kashmir on apple and fruit production</a></li>
+      </ul>
+      <p style="font-size:.9375rem">Everything else here is common knowledge among Kashmiris. If you can cite it better, please do.</p>
+    </div>
+  </div>
+  <small>Koshur means Kashmiri. Text is free to share and adapt with credit. Photographs are from Wikimedia Commons under the free licences shown beside each one. Each credit links to its source.</small>
+</div></footer>
+
+</body>
+</html>
