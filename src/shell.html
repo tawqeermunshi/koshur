@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koshur</title>
+<meta name="claude:search" content="Koshur is an immersive, open introduction to Kashmiri culture in chapters: the land, the chinar tree, wazwan, saffron, crafts such as pashmina, tilla, namda, silver and leather, dress, winter, language, music, architecture, neighbourhood life and the seasons. Dark lacquer-and-gold design with full-screen photographs, falling chinar leaves and snow, a wazwan platter you serve course by course, a filterable crafts index, a playable santoor and a seasonal wheel. A culture guide or field guide to Kashmir, like a museum microsite.">
+<meta name="description" content="An open introduction to Kashmiri culture: food, crafts, saffron, dress, winter, poetry, music, architecture and neighbourhood life.">
+<meta name="theme-color" content="#0b1214">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&family=Instrument+Sans:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Dal_Lake_Hazratbal_Srinagar.jpg/1920px-Dal_Lake_Hazratbal_Srinagar.jpg">
+<link rel="stylesheet" href="assets/koshur.css">
+{{SCRIPTS}}
+</head>
+<body>
+
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="bar" id="bar">
+  <a class="brand" href="#top"><b>Koshur</b><span lang="ks" dir="rtl">کٲشُر</span></a>
+  <div class="now" aria-hidden="true"><b id="nowN">00</b><span id="nowT">An open introduction</span></div>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><i></i>Chapters</button>
+</header>
+
+<div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="Chapters">
+  <div class="m-bg" id="mBg"></div>
+  <div class="m-top"><span class="brand"><b>Koshur</b><span lang="ks" dir="rtl">کٲشُر</span></span><button class="menu-btn" id="menuClose" type="button">Close</button></div>
+  <ol class="m-list">{{MENU}}</ol>
+</div>
+
+<section class="hero" id="top">
+  <div class="h-img" aria-hidden="true"></div>
+  <canvas class="fx" data-fx="season" aria-hidden="true"></canvas>
+  <span class="h-script" id="hScript" lang="ks" dir="rtl" aria-hidden="true">کٲشُر</span>
+  <div class="h-in">
+    <span class="h-eye">Koshur &middot; an open introduction to Kashmiri culture</span>
+    <h1>Kashmir, the way <em>Kashmiris</em> know it.</h1>
+    <div class="h-row">
+      <p class="lede">One Himalayan valley, about 135 km long, with its own language, food, crafts, music and way of living. The world already wears two things from here: cashmere is named after Kashmir, and paisley comes from its shawls. This page is the rest.</p>
+      <div class="h-cta"><a class="btn solid" href="#land">Begin &darr;</a><button class="btn" type="button" id="heroMenu">All chapters</button></div>
+    </div>
+    <p class="h-credit">Dal Lake, Srinagar. <a href="https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg">Photo: Suhail Skindar Sofi, CC BY-SA 4.0</a></p>
+  </div>
+  <div class="marquee" aria-hidden="true"><div>wazwan · kangri · pheran · boonyi · shikara · kahwa · noon chai · hamam · sozni · tilla · namda · kong · santoor · chakri · wanwun · mohalla · kandur · Chillai Kalan · harissa · samovar · khatamband · rouf · </div><div>wazwan · kangri · pheran · boonyi · shikara · kahwa · noon chai · hamam · sozni · tilla · namda · kong · santoor · chakri · wanwun · mohalla · kandur · Chillai Kalan · harissa · samovar · khatamband · rouf · </div></div>
+</section>
+
+<main id="chapters">
+{{CHAPTERS}}
+</main>
+
+<footer class="foot">
+  <p class="f-big">Come and see it <span>for yourself.</span></p>
+  <div class="cols">
+<div>
+<h2>This page is open</h2>
+<p>It was started by Tawqeer Munshi, who grew up in Srinagar, and it is not finished. A culture this old does not fit on one page.</p>
+<p>If something is wrong, missing or under-told, open an issue or send a pull request on GitHub. Your own photographs are especially welcome. So are recipes, proverbs, songs and village traditions that never make it into books.</p>
+<p><a href="https://github.com/tawqeermunshi/koshur">github.com/tawqeermunshi/koshur</a></p>
+</div>
+<div>
+<h2>Sources and further reading</h2>
+<ul>
+<li><a href="https://www.thehindu.com/news/national/other-states/unesco-picks-srinagar-as-creative-city/article37387229.ece">The Hindu on Srinagar joining the UNESCO Creative Cities Network (2021)</a></li>
+<li><a href="https://search.ipindia.gov.in/GIRPublicSearch/">India's Geographical Indications Registry</a></li>
+<li><a href="https://m.greaterkashmir.com/article/8-kashmir-crafts-earn-gi-status/384435">Greater Kashmir on eight more crafts earning GI status (2025)</a></li>
+<li><a href="https://m.greaterkashmir.com/article/kashmirs-apple-supremacy/361144">Greater Kashmir on apple and fruit production</a></li>
+<li><a href="https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Textile/Embroidery/Tilla_Work/TillaWorkWebPage.html">Ministry of Textiles, Handicrafts: Tilla work</a></li>
+<li><a href="https://handicrafts.gov.in/crafts/All_Crafts/Craft_Categories/Textile/Embroidery/Zalakdozi/ZalakdoziWebPage.html">Ministry of Textiles, Handicrafts: Zalakdozi</a></li>
+<li><a href="https://m.greaterkashmir.com/article/eight-more-kashmir-crafts-earn-gi-tag-new-hope-for-local-artisans/385181">Greater Kashmir on the 2025 GI tags and the crafts applied for next</a></li>
+<li><a href="https://m.greaterkashmir.com/article/from-craft-to-crisis-kashmirs-leather-artisans-fight-for-survival/364391">Greater Kashmir on Kashmir's leather artisans</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wagoo">Wagoo (wagguv) on Wikipedia</a></li>
+<li><a href="https://kashmirlife.net/silvers-fading-flame-vol-18-issue-05-433667/">Kashmir Life on Srinagar's silversmiths</a></li>
+<li><a href="https://www.sahapedia.org/echoes-valley">Sahapedia, Echoes of the Valley: Kashmir's music</a></li>
+<li><a href="https://www.greaterkashmir.com/opinion/clay-musical-instruments-of-kashmir/">Greater Kashmir on the clay instruments of Kashmir</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Raj_Begum">Raj Begum on Wikipedia</a></li>
+</ul>
+<p style="font-size:.9375rem">Everything else here is common knowledge among Kashmiris. If you can cite it better, please do.</p>
+</div>
+</div>
+  <small>Koshur means Kashmiri. Text is free to share and adapt with credit. Photographs are from Wikimedia Commons under the free licences shown beside each one. Each credit links to its source.</small>
+</footer>
+
+</body>
+</html>

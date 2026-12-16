@@ -1,6 +1,6 @@
 # Koshur
 
-An open introduction to Kashmiri culture, in one page: twelve chapters with full-screen photographs, a wazwan platter you serve course by course, a filterable crafts index, a playable santoor and a seasonal wheel.
+An open introduction to Kashmiri culture, in one page: twelve chapters with full-screen photographs, and something to try in each: change the valley's season, serve a wazwan, pick saffron, embroider a pheran, blow on a kangri, play the santoor.
 
 Kashmir gave the world cashmere and paisley. Most people know nothing else about it. This project tries to fix that: food, crafts, saffron, dress, winter, poetry, music, architecture, and the neighbourhood life that holds it together.
 
@@ -31,7 +31,29 @@ This is not finished and one person can't finish it.
 
 Keep the writing plain. Short sentences, no brochure language. Explain every Kashmiri word the first time it appears.
 
-The whole site is one file, `index.html`, with no build step.
+## How it's built
+
+The site is made of small parts, so a new chapter or a new interactive piece doesn't touch the rest.
+
+```
+chapters/        one file per chapter, numbered by file name
+assets/koshur.css
+assets/core.js   the registry, menu, scroll effects
+assets/fx.js     ambient effects: snow, leaves, petals, steam, embers...
+assets/modules/  one file per interactive piece
+src/shell.html   the page frame: top bar, hero, footer
+build.py         joins it all into index.html
+```
+
+After any change, run `python3 build.py` and commit the new `index.html`. It needs only Python 3.
+
+**Add a chapter.** Copy a file in `chapters/`, name it with the next number, and edit it. The first line is a comment holding the settings: `id`, `title`, the Kashmiri `term` and its `gloss`, an `accent` colour, the ambient `fx`, the opening `image`, and the `try` link. Then one `<h2>` headline, then the body. Use `<h3 class="sub">` for sub-headings. The build numbers the chapter, adds it to the menu and builds its side list. The word cards in the Words chapter pick it up too.
+
+**Add photos.** Put `<figure>`s with an `<img>` and a `<figcaption>` inside `<div class="gallery rv" data-module="gallery">`. The strip, arrows and full-screen viewer come with it.
+
+**Add an interactive piece.** Write `assets/modules/yourname.js` that calls `Koshur.register('yourname', el => { ... })`, then place `<div class="mod" data-module="yourname">` in a chapter. The build picks up the new file.
+
+**Add an ambient effect.** Register it in `assets/fx.js` with `Koshur.registerFx`, then set `"fx"` in a chapter's settings, or put `<canvas class="fx" data-fx="name">` anywhere.
 
 ## Publish with GitHub Pages
 

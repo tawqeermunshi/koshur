@@ -4,45 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Koshur</title>
-<meta name="claude:search" content="Koshur is an immersive, open introduction to Kashmiri culture in twelve chapters: the land, the chinar tree, wazwan, saffron, crafts such as pashmina, tilla, namda, silver and leather, dress, winter, language, music, architecture, neighbourhood life and the seasons. Dark lacquer-and-gold design with full-screen photographs, falling chinar leaves and snow, a wazwan platter you serve course by course, a filterable crafts index, a playable santoor and a seasonal wheel. A culture guide or field guide to Kashmir, like a museum microsite.">
+<meta name="claude:search" content="Koshur is an immersive, open introduction to Kashmiri culture in chapters: the land, the chinar tree, wazwan, saffron, crafts such as pashmina, tilla, namda, silver and leather, dress, winter, language, music, architecture, neighbourhood life and the seasons. Dark lacquer-and-gold design with full-screen photographs, falling chinar leaves and snow, a wazwan platter you serve course by course, a filterable crafts index, a playable santoor and a seasonal wheel. A culture guide or field guide to Kashmir, like a museum microsite.">
 <meta name="description" content="An open introduction to Kashmiri culture: food, crafts, saffron, dress, winter, poetry, music, architecture and neighbourhood life.">
 <meta name="theme-color" content="#0b1214">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&family=Instrument+Sans:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Dal_Lake_Hazratbal_Srinagar.jpg/1920px-Dal_Lake_Hazratbal_Srinagar.jpg">
-<style>
-/* World: night lacquer of Kashmiri papier-mâché. Gold linework, ivory text, and one accent per chapter that tints the whole page as you read. Chapters open on full-screen plates; reading runs in a sticky-aside two-column layout. */
-:root{color-scheme:dark;--night:#0b1214;--night2:#121c1f;--ivory:#f2ecdf;--text:rgba(242,236,223,.84);--mute:rgba(242,236,223,.56);--line:rgba(242,236,223,.13);--gold:#d8b25e;--acc:#d8b25e;
---display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;--sans:"Instrument Sans","Avenir Next","Segoe UI",system-ui,sans-serif;--nast:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;
---bg:color-mix(in oklab,var(--acc) 6%,var(--night));--ease:cubic-bezier(.2,.7,.1,1)}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
-body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;transition:background-color 1.2s var(--ease);overflow-x:clip}
-h1,h2,h3,h4{margin:0;font-weight:400;text-wrap:balance;color:var(--ivory)}
-p{margin:0}a{color:inherit}img{max-width:100%;display:block}
-button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.k{font-family:var(--display);font-style:italic;font-size:1.08em;color:color-mix(in oklab,var(--acc) 70%,var(--ivory))}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="assets/koshur.css">
+<script defer src="assets/core.js"></script>
+<script defer src="assets/fx.js"></script>
+<script defer src="assets/modules/chillai.js"></script>
+<script defer src="assets/modules/crafts.js"></script>
+<script defer src="assets/modules/drums.js"></script>
+<script defer src="assets/modules/gallery.js"></script>
+<script defer src="assets/modules/glossary.js"></script>
+<script defer src="assets/modules/kangri.js"></script>
+<script defer src="assets/modules/leaf.js"></script>
+<script defer src="assets/modules/mohalla.js"></script>
+<script defer src="assets/modules/pheran.js"></script>
+<script defer src="assets/modules/saffron.js"></script>
+<script defer src="assets/modules/santoor.js"></script>
+<script defer src="assets/modules/taq.js"></script>
+<script defer src="assets/modules/trami.js"></script>
+<script defer src="assets/modules/valley.js"></script>
+<script defer src="assets/modules/wheel.js"></script>
 </head>
 <body>
 
-<style>
-.bar{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem clamp(1rem,3vw,2.25rem);transition:background-color .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
-.bar.solid{background:color-mix(in oklab,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
-.brand{display:flex;align-items:baseline;gap:.6rem;text-decoration:none}
-.brand b{font:italic 600 1.45rem/1 var(--display);color:var(--ivory);letter-spacing:.01em}
-.brand span{font:500 1.05rem/1 var(--nast);color:var(--gold)}
-.now{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;gap:.6rem;align-items:center}
-.now b{color:var(--acc);font-weight:600;font-variant-numeric:tabular-nums;transition:color .6s}
-.menu-btn{display:flex;align-items:center;gap:.6rem;background:none;border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ivory)}
-.menu-btn:hover{border-color:var(--acc)}
-.menu-btn i{display:grid;gap:4px}.menu-btn i::before,.menu-btn i::after{content:"";width:16px;height:1.5px;background:currentColor}
-.prog{position:fixed;inset:0 0 auto 0;height:2px;z-index:51;background:var(--acc);transform-origin:0 50%;transform:scaleX(0);transition:background-color .6s}
-@media (max-width:760px){.now{display:none}}
-</style>
 <div class="prog" id="prog" aria-hidden="true"></div>
 <header class="bar" id="bar">
   <a class="brand" href="#top"><b>Koshur</b><span lang="ks" dir="rtl">کٲشُر</span></a>
@@ -50,313 +39,73 @@ button{font:inherit;color:inherit;cursor:pointer}
   <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><i></i>Chapters</button>
 </header>
 
-<style>
-.menu{position:fixed;inset:0;z-index:60;background:var(--night);display:grid;grid-template-rows:auto 1fr;overflow:auto}
-.menu[hidden]{display:none}
-.m-bg{position:fixed;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .6s,background-image .2s;filter:saturate(.8)}
-.m-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,18,20,.96) 35%,rgba(11,18,20,.55))}
-.m-top{position:relative;display:flex;justify-content:space-between;align-items:center;padding:.9rem clamp(1rem,3vw,2.25rem)}
-.m-list{position:relative;list-style:none;margin:0;padding:1rem clamp(1rem,6vw,5rem) 3rem;counter-reset:m;align-self:center}
-.m-list a{display:grid;grid-template-columns:3.2rem minmax(0,1fr) auto;align-items:baseline;gap:1rem;padding:.35rem 0;text-decoration:none;border-bottom:1px solid var(--line)}
-.m-n{font-variant-numeric:tabular-nums;color:var(--mute);font-size:.875rem;letter-spacing:.1em}
-.m-t{font:400 clamp(1.6rem,4.4vw,3.2rem)/1.15 var(--display);color:var(--ivory);transition:transform .5s var(--ease),color .3s}
-.m-k{font:italic 400 clamp(1rem,2vw,1.4rem) var(--display);color:var(--mute);transition:color .3s}
-.m-list a:hover .m-t,.m-list a:focus-visible .m-t{transform:translateX(.6rem);color:var(--acc)}
-.m-list a:hover .m-k{color:var(--acc)}
-</style>
 <div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="Chapters">
   <div class="m-bg" id="mBg"></div>
   <div class="m-top"><span class="brand"><b>Koshur</b><span lang="ks" dir="rtl">کٲشُر</span></span><button class="menu-btn" id="menuClose" type="button">Close</button></div>
-  <ol class="m-list"><li><a href="#land" data-bg="https://upload.wikimedia.org/wikipedia/commons/6/64/Sonamarg_%22Meadow_of_Gold%22_%2814592437483%29.jpg" style="--acc:#86b5a3"><span class="m-n">01</span><span class="m-t">The land</span><span class="m-k">Kasheer</span></a></li><li><a href="#chinar" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Chinar_bagh.jpg/1920px-Chinar_bagh.jpg" style="--acc:#e4603f"><span class="m-n">02</span><span class="m-t">The chinar</span><span class="m-k">Boonyi</span></a></li><li><a href="#table" data-bg="https://upload.wikimedia.org/wikipedia/commons/6/69/Kashmiri_Warzwan_01.jpg" style="--acc:#e3a446"><span class="m-n">03</span><span class="m-t">The table</span><span class="m-k">Wazwan</span></a></li><li><a href="#saffron" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Saffron_From_Pampore.jpg/1920px-Saffron_From_Pampore.jpg" style="--acc:#ad90e6"><span class="m-n">04</span><span class="m-t">Saffron and orchards</span><span class="m-k">Kong</span></a></li><li><a href="#crafts" data-bg="https://upload.wikimedia.org/wikipedia/commons/9/98/Sher_Garhi_Palace_-_Map_shawl_of_Srinagar_1870s_-_Victoria_and_Albert_Museum.jpg" style="--acc:#d8b25e"><span class="m-n">05</span><span class="m-t">The crafts</span><span class="m-k">Dastkari</span></a></li><li><a href="#dress" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kashmiri_Pheran.jpg/1920px-Kashmiri_Pheran.jpg" style="--acc:#df86a3"><span class="m-n">06</span><span class="m-t">What people wear</span><span class="m-k">Pheran</span></a></li><li><a href="#winter" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jamia_Masjid_in_Winter_2019.jpg/1920px-Jamia_Masjid_in_Winter_2019.jpg" style="--acc:#acd6e8"><span class="m-n">07</span><span class="m-t">Winter</span><span class="m-k">Wande</span></a></li><li><a href="#words" data-bg="" style="--acc:#93b9ee"><span class="m-n">08</span><span class="m-t">Words</span><span class="m-k">Koshur</span></a></li><li><a href="#music" data-bg="https://upload.wikimedia.org/wikipedia/commons/0/01/Rouf_Dance.jpg" style="--acc:#ec7650"><span class="m-n">09</span><span class="m-t">Music</span><span class="m-k">Mausiqi</span></a></li><li><a href="#buildings" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Shah-e-Hamadan_Masjid_Srinagar_01.jpg/1920px-Shah-e-Hamadan_Masjid_Srinagar_01.jpg" style="--acc:#cc9c69"><span class="m-n">10</span><span class="m-t">Buildings</span><span class="m-k">Taq</span></a></li><li><a href="#neighbours" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Traditional_Kashmiri_Baker%27s_Oven.jpg/1920px-Traditional_Kashmiri_Baker%27s_Oven.jpg" style="--acc:#d8b25e"><span class="m-n">11</span><span class="m-t">The neighbourhood</span><span class="m-k">Hamsaye</span></a></li><li><a href="#year" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Indira_Gandhi_Memorial_Tulip_Garden%2C_Srinagar.jpg/1920px-Indira_Gandhi_Memorial_Tulip_Garden%2C_Srinagar.jpg" style="--acc:#b9d67f"><span class="m-n">12</span><span class="m-t">A year in Kashmir</span><span class="m-k">Wari</span></a></li></ol>
+  <ol class="m-list"><li><a href="#land" data-bg="https://upload.wikimedia.org/wikipedia/commons/6/64/Sonamarg_%22Meadow_of_Gold%22_%2814592437483%29.jpg" style="--acc:#86b5a3"><span class="m-n">01</span><span class="m-t">The land<span class="m-try">Change the season</span></span><span class="m-k">Kasheer</span></a></li><li><a href="#chinar" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Chinar_bagh.jpg/1920px-Chinar_bagh.jpg" style="--acc:#e4603f"><span class="m-n">02</span><span class="m-t">The chinar<span class="m-try">Turn the leaf</span></span><span class="m-k">Boonyi</span></a></li><li><a href="#table" data-bg="https://upload.wikimedia.org/wikipedia/commons/6/69/Kashmiri_Warzwan_01.jpg" style="--acc:#e3a446"><span class="m-n">03</span><span class="m-t">The table<span class="m-try">Serve the wazwan</span></span><span class="m-k">Wazwan</span></a></li><li><a href="#saffron" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Saffron_From_Pampore.jpg/1920px-Saffron_From_Pampore.jpg" style="--acc:#ad90e6"><span class="m-n">04</span><span class="m-t">Saffron and orchards<span class="m-try">Pick the saffron</span></span><span class="m-k">Kong</span></a></li><li><a href="#crafts" data-bg="https://upload.wikimedia.org/wikipedia/commons/9/98/Sher_Garhi_Palace_-_Map_shawl_of_Srinagar_1870s_-_Victoria_and_Albert_Museum.jpg" style="--acc:#d8b25e"><span class="m-n">05</span><span class="m-t">The crafts<span class="m-try">Sort the crafts</span></span><span class="m-k">Dastkari</span></a></li><li><a href="#dress" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kashmiri_Pheran.jpg/1920px-Kashmiri_Pheran.jpg" style="--acc:#df86a3"><span class="m-n">06</span><span class="m-t">What people wear<span class="m-try">Embroider a pheran</span></span><span class="m-k">Pheran</span></a></li><li><a href="#winter" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jamia_Masjid_in_Winter_2019.jpg/1920px-Jamia_Masjid_in_Winter_2019.jpg" style="--acc:#acd6e8"><span class="m-n">07</span><span class="m-t">Winter<span class="m-try">Blow on the kangri</span></span><span class="m-k">Wande</span></a></li><li><a href="#words" data-bg="" style="--acc:#93b9ee"><span class="m-n">08</span><span class="m-t">Words<span class="m-try">Flip the words</span></span><span class="m-k">Koshur</span></a></li><li><a href="#music" data-bg="https://upload.wikimedia.org/wikipedia/commons/0/01/Rouf_Dance.jpg" style="--acc:#ec7650"><span class="m-n">09</span><span class="m-t">Music<span class="m-try">Play the santoor</span></span><span class="m-k">Mausiqi</span></a></li><li><a href="#buildings" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Shah-e-Hamadan_Masjid_Srinagar_01.jpg/1920px-Shah-e-Hamadan_Masjid_Srinagar_01.jpg" style="--acc:#cc9c69"><span class="m-n">10</span><span class="m-t">Buildings<span class="m-try">Shake a taq wall</span></span><span class="m-k">Taq</span></a></li><li><a href="#neighbours" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Traditional_Kashmiri_Baker%27s_Oven.jpg/1920px-Traditional_Kashmiri_Baker%27s_Oven.jpg" style="--acc:#d8b25e"><span class="m-n">11</span><span class="m-t">The neighbourhood<span class="m-try">Walk the mohalla</span></span><span class="m-k">Hamsaye</span></a></li><li><a href="#year" data-bg="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Indira_Gandhi_Memorial_Tulip_Garden%2C_Srinagar.jpg/1920px-Indira_Gandhi_Memorial_Tulip_Garden%2C_Srinagar.jpg" style="--acc:#b9d67f"><span class="m-n">12</span><span class="m-t">A year in Kashmir<span class="m-try">Turn the year</span></span><span class="m-k">Wari</span></a></li></ol>
 </div>
 
-<style>
-.hero{position:relative;min-height:100svh;padding-top:5.5rem;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate;background:var(--night)}
-.h-img{position:absolute;inset:-4%;z-index:-3;background:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Dal_Lake_Hazratbal_Srinagar.jpg/1920px-Dal_Lake_Hazratbal_Srinagar.jpg") center 60%/cover;animation:drift 30s var(--ease) both;will-change:transform}
-@media (max-width:760px){.h-script{top:auto;bottom:34%;right:-8vw;font-size:58vw;opacity:.45}}
-@keyframes drift{from{transform:scale(1.14)}to{transform:scale(1.02)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(11,18,20,.55) 0%,rgba(11,18,20,.12) 30%,rgba(11,18,20,.55) 62%,var(--night) 100%),linear-gradient(90deg,rgba(11,18,20,.8),transparent 70%)}
-.h-script{position:absolute;z-index:-1;right:-2vw;top:8vh;font:700 clamp(9rem,30vw,28rem)/1 var(--nast);color:transparent;-webkit-text-stroke:1px rgba(216,178,94,.42);pointer-events:none;transform:translate3d(var(--mx,0),var(--my,0),0);transition:transform 1.2s var(--ease)}
-.h-in{padding:0 clamp(1rem,6vw,5rem) clamp(2rem,5vh,3.5rem);max-width:84rem}
-.h-eye{display:inline-flex;gap:.75rem;align-items:center;font-size:.8125rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
-.h-eye::before{content:"";width:2.5rem;height:1px;background:currentColor}
-.hero h1{font:400 clamp(2.9rem,8.6vw,8.4rem)/.98 var(--display);letter-spacing:-.02em;margin-top:1.25rem;max-width:12ch}
-.hero h1 em{font-style:italic;color:var(--gold)}
-.answer{font:italic 500 clamp(2.4rem,7vw,6.6rem)/1 var(--display);margin-top:.5rem;background:linear-gradient(100deg,#f6dfa6 0%,#d8b25e 30%,#fff5da 48%,#d8b25e 62%,#a87d2e 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 6s ease-in-out 1.2s infinite alternate}
-@keyframes sheen{from{background-position:100% 0}to{background-position:0 0}}
-.h-row{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;align-items:flex-end;justify-content:space-between;margin-top:1.75rem}
-.lede{max-width:40rem;font-size:1.1875rem;color:var(--text)}
-.h-cta{display:flex;gap:.75rem;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.3rem;border-radius:999px;border:1px solid var(--gold);text-decoration:none;font-size:.875rem;letter-spacing:.1em;text-transform:uppercase;background:none;transition:background-color .3s,color .3s}
-.btn.solid{background:var(--gold);color:var(--night);font-weight:600}
-.btn:hover{background:var(--ivory);border-color:var(--ivory);color:var(--night)}
-.h-credit{font-size:.75rem;color:var(--mute);margin-top:1.5rem}
-.h-credit a{color:inherit}
-.marquee{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:.85rem 0;font:italic 400 clamp(1.1rem,2vw,1.5rem)/1 var(--display);color:var(--mute)}
-.marquee div{display:inline-block;animation:mq 70s linear infinite;padding-right:2rem}
-@keyframes mq{to{transform:translateX(-100%)}}
-.hero .lede{animation:up 1.4s var(--ease) .5s both}.hero h1{animation:up 1.4s var(--ease) .1s both}.answer{animation:up 1.4s var(--ease) .3s both,sheen 6s ease-in-out 1.6s infinite alternate}
-@keyframes up{from{transform:translateY(40px)}to{transform:none}}
-</style>
 <section class="hero" id="top">
   <div class="h-img" aria-hidden="true"></div>
+  <canvas class="fx" data-fx="season" aria-hidden="true"></canvas>
   <span class="h-script" id="hScript" lang="ks" dir="rtl" aria-hidden="true">کٲشُر</span>
   <div class="h-in">
     <span class="h-eye">Koshur &middot; an open introduction to Kashmiri culture</span>
-    <h1>You already know <em>one</em> Kashmiri word.</h1>
-    <p class="answer">Cashmere.</p>
+    <h1>Kashmir, the way <em>Kashmiris</em> know it.</h1>
     <div class="h-row">
-      <p class="lede">The wool is named after Kashmir. So, in a way, is paisley: the pattern comes from Kashmiri shawls, and got its English name from a Scottish town that copied them. Both come from one Himalayan valley about 135 km long. Most people have never heard the rest. This page is the rest.</p>
-      <div class="h-cta"><a class="btn solid" href="#land">Begin &darr;</a><button class="btn" type="button" id="heroMenu">All twelve chapters</button></div>
+      <p class="lede">One Himalayan valley, about 135 km long, with its own language, food, crafts, music and way of living. The world already wears two things from here: cashmere is named after Kashmir, and paisley comes from its shawls. This page is the rest.</p>
+      <div class="h-cta"><a class="btn solid" href="#land">Begin &darr;</a><button class="btn" type="button" id="heroMenu">All chapters</button></div>
     </div>
     <p class="h-credit">Dal Lake, Srinagar. <a href="https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg">Photo: Suhail Skindar Sofi, CC BY-SA 4.0</a></p>
   </div>
   <div class="marquee" aria-hidden="true"><div>wazwan · kangri · pheran · boonyi · shikara · kahwa · noon chai · hamam · sozni · tilla · namda · kong · santoor · chakri · wanwun · mohalla · kandur · Chillai Kalan · harissa · samovar · khatamband · rouf · </div><div>wazwan · kangri · pheran · boonyi · shikara · kahwa · noon chai · hamam · sozni · tilla · namda · kong · santoor · chakri · wanwun · mohalla · kandur · Chillai Kalan · harissa · samovar · khatamband · rouf · </div></div>
 </section>
 
-<style>
-/* chapter plate */
-.chapter{position:relative}
-.opener{position:relative;min-height:min(94svh,62rem);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
-.op-img{position:absolute;inset:-10% 0;z-index:-3;background-size:cover;background-position:center;transform:translate3d(0,var(--py,0),0) scale(1.06);will-change:transform}
-.op-type{display:grid;place-items:center;background:radial-gradient(ellipse at 70% 30%,color-mix(in oklab,var(--acc) 22%,var(--night)),var(--night) 70%)}
-.op-type span{font:700 clamp(10rem,34vw,30rem)/1 var(--nast);color:transparent;-webkit-text-stroke:1px color-mix(in oklab,var(--acc) 55%,transparent)}
-.op-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,18,20,.35),rgba(11,18,20,.1) 35%,rgba(11,18,20,.7) 72%,var(--bg) 100%),linear-gradient(90deg,rgba(11,18,20,.55),transparent 65%)}
-.fx{position:absolute;inset:0;z-index:-2;width:100%;height:100%;pointer-events:none}
-.op-in{padding:0 clamp(1rem,6vw,5rem) clamp(3rem,9vh,6rem);max-width:90rem;width:100%}
-.op-n{font-size:.8125rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ivory)}
-.op-n b{color:var(--acc);font-weight:600}
-.op-term{font:italic 400 clamp(4.2rem,17vw,15rem)/.9 var(--display);letter-spacing:-.03em;color:var(--ivory);margin:.75rem 0 .25rem;overflow:hidden;padding-bottom:.08em}
-.op-term .ch{display:inline-block;transform:translateY(0);transition:transform 1.1s var(--ease);transition-delay:calc(var(--i)*45ms)}
-.js .chapter:not(.seen) .op-term .ch{transform:translateY(105%)}
-.op-gloss{display:block;font-size:.9375rem;color:var(--mute)}
-.op-gloss i{font-family:var(--display);color:var(--acc)}
-.op-title{font:400 clamp(1.6rem,3.6vw,3rem)/1.1 var(--display);max-width:24ch;margin-top:1.25rem}
-.op-title em{font-style:italic;color:var(--acc)}
-.op-credit{position:absolute;right:clamp(1rem,3vw,2.25rem);bottom:1rem;font-size:.7rem;color:var(--mute);text-decoration:none;max-width:22rem;text-align:right}
-.op-credit:hover{color:var(--ivory);text-decoration:underline}
-/* reading */
-.ch-body{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:2rem clamp(2rem,6vw,6rem);padding:clamp(2rem,6vw,4.5rem) clamp(1rem,6vw,5rem) clamp(4rem,10vw,8rem);max-width:90rem;margin:0 auto}
-.ch-stick{position:sticky;top:6rem;display:flex;flex-direction:column;gap:.2rem;padding-top:.5rem;border-top:1px solid var(--acc)}
-.a-n{font:400 3.5rem/1 var(--display);color:transparent;-webkit-text-stroke:1px var(--acc);margin-top:.5rem}
-.a-term{font:italic 500 1.6rem/1.1 var(--display);color:var(--ivory);margin-top:.5rem}
-.a-gloss{font-size:.875rem;color:var(--mute)}
-.a-toc{list-style:none;margin:1.5rem 0 0;padding:0;display:flex;flex-direction:column;gap:.15rem;font-size:.875rem}
-.a-toc a,.a-toc button{display:block;text-align:left;background:none;border:0;padding:.3rem 0 .3rem .9rem;color:var(--mute);text-decoration:none;border-left:1px solid var(--line);transition:color .3s,border-color .3s}
-.a-toc a:hover,.a-toc button:hover,.a-toc .on{color:var(--ivory);border-color:var(--acc)}
-.ch-main{display:flex;flex-direction:column;gap:1.4rem;min-width:0}
-.ch-main>p,.ch-main>ul{max-width:40rem}
-.ch-main>p:first-of-type{font:400 clamp(1.25rem,2vw,1.5rem)/1.55 var(--display);color:var(--ivory);max-width:36rem}
-.ch-main b{color:var(--ivory);font-weight:600}
-.ch-main ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.85rem}
-.ch-main ul li{position:relative;padding-left:1.6rem}
-.ch-main ul li::before{content:"";position:absolute;left:0;top:.8em;width:.85rem;height:1px;background:var(--acc)}
-.eyebrow{font:500 .8125rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--acc);display:flex;align-items:center;gap:1rem;margin-top:1.75rem}
-.eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
-.ch-main a{text-decoration-color:color-mix(in oklab,var(--acc) 60%,transparent);text-underline-offset:3px}
-.pull{margin:1rem 0;padding:0 0 0 1.5rem;border-left:2px solid var(--acc);max-width:38rem}
-.pull p{font:italic 400 clamp(1.3rem,2.4vw,1.8rem)/1.4 var(--display);color:var(--ivory)}
-.key{font-size:.875rem;color:var(--mute);max-width:44rem}
-.js .rv{transform:translateY(28px);transition:transform 1.1s var(--ease)}
-.js .rv.in{transform:none}
-@media (max-width:860px){.ch-body{grid-template-columns:minmax(0,1fr)}.ch-stick{position:static;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:.5rem 1rem}.a-n{font-size:2.5rem;margin:0}.a-toc{display:none}}
-</style>
-
-<style>
-/* gallery + lightbox */
-.gallery{position:relative;margin:.75rem 0}
-.g-track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:.25rem;cursor:grab}
-.g-track::-webkit-scrollbar{display:none}
-.g-track.drag{cursor:grabbing;scroll-snap-type:none}
-.gi-item{margin:0;flex:0 0 auto;scroll-snap-align:start;display:flex;flex-direction:column;gap:.55rem;width:calc(var(--h,26rem)*var(--r));max-width:86vw;min-width:0}
-.zoom{padding:0;border:0;background:var(--night2);overflow:hidden;border-radius:2px;display:block;height:var(--h,26rem)}
-.zoom img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
-.zoom:hover img{transform:scale(1.045)}
-.gi-item figcaption{font-size:.78rem;line-height:1.45;color:var(--mute)}
-.gi-item figcaption a{color:inherit}
-.g-nav{display:flex;gap:.5rem;justify-content:flex-end;margin-top:.75rem}
-.g-nav button{width:2.6rem;height:2.6rem;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ivory);font-size:1rem}
-.g-nav button:hover{border-color:var(--acc);color:var(--acc)}
-@media (max-width:760px){.gi-item{--h:17rem}}
-.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100dvh;margin:0}
-.lb::backdrop{background:rgba(6,10,11,.94)}
-.lb-in{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:1rem;padding:3.5rem clamp(1rem,4vw,3rem) 1.5rem}
-.lb img{width:100%;height:100%;object-fit:contain}
-.lb p{color:var(--mute);font-size:.875rem;text-align:center}
-.lb p a{color:inherit}
-.lb-x{position:fixed;top:1rem;right:1rem;background:none;border:1px solid var(--line);color:var(--ivory);border-radius:999px;padding:.4rem .9rem;font-size:.8125rem;letter-spacing:.12em;text-transform:uppercase}
-</style>
-
-<style>
-/* land: seasons */
-.seasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-.season{background:var(--bg);padding:1.25rem 1.1rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;position:relative;overflow:hidden;transition:background-color .5s}
-.season::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--s)}
-.season:hover{background:color-mix(in oklab,var(--s) 12%,var(--bg))}
-.s-name{font:italic 500 2rem/1 var(--display);color:var(--s)}
-.season p{font-size:.95rem}
-/* chinar facts, ways */
-.facts,.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
-.fact,.way{padding:1.25rem;border:1px solid var(--line);border-radius:2px;display:flex;flex-direction:column;gap:.45rem;transition:border-color .4s,transform .6s var(--ease),background-color .4s}
-.fact:hover,.way:hover{border-color:var(--acc);background:color-mix(in oklab,var(--acc) 6%,transparent)}
-.fact b,.way b{font:400 1.35rem/1.2 var(--display);color:var(--ivory)}
-.fact p,.way p{font-size:.95rem}
-.w-n{font-size:.75rem;letter-spacing:.14em;color:var(--acc);font-variant-numeric:tabular-nums}
-.why{margin-top:1.5rem;padding:clamp(1.25rem,3vw,2.25rem);border:1px solid var(--acc);background:color-mix(in oklab,var(--acc) 7%,transparent);display:flex;flex-direction:column;gap:1rem;max-width:46rem}
-.why h3{font:italic 400 clamp(1.5rem,3vw,2.2rem)/1.15 var(--display);color:var(--acc)}
-.why p{color:var(--ivory)}
-</style>
-
-<style>
-/* trami */
-.trami{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center;margin:1rem 0}
-.plate-wrap{aspect-ratio:1;max-width:30rem;width:100%;justify-self:center;filter:drop-shadow(0 30px 50px rgba(0,0,0,.55))}
-.plate{width:100%;height:100%;overflow:visible}
-.plate .ring{transform-origin:0 0;transition:transform 1.2s var(--ease)}
-.pos circle{fill:#5b2a14;stroke:#f2c48f;stroke-opacity:.5;transition:fill .4s,r .4s}
-.pos text{fill:#f2c48f;font:600 15px var(--sans);text-anchor:middle}
-.pos.on circle{fill:var(--acc);r:28}.pos.on text{fill:var(--night)}
-.pos.done circle{fill:#7c3d1d}
-.p-num{font:600 13px var(--sans);letter-spacing:.2em;fill:#8a6a3c;text-anchor:middle}
-.p-name{font:italic 500 30px var(--display);fill:#3a1e0c;text-anchor:middle}
-.courses-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border-top:1px solid var(--line)}
-.course{width:100%;display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:.5rem;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:.7rem 0;transition:background-color .3s}
-.course:hover{background:color-mix(in oklab,var(--acc) 6%,transparent)}
-.c-n{font-size:.75rem;letter-spacing:.12em;color:var(--mute);padding-top:.35rem;font-variant-numeric:tabular-nums}
-.c-t b{display:block;font:400 1.2rem/1.25 var(--display);color:var(--ivory);transition:color .3s}
-.c-t span{font-size:.9rem;color:var(--mute)}
-.course.on .c-t b,.course.on .c-n{color:var(--acc)}
-.serve{margin-top:1rem;background:var(--acc);color:var(--night);border:0;border-radius:999px;padding:.8rem 1.3rem;font-weight:600;font-size:.875rem;letter-spacing:.08em;text-transform:uppercase}
-.serve:hover{background:var(--ivory)}
-@media (max-width:860px){.trami{grid-template-columns:minmax(0,1fr)}.plate-wrap{max-width:22rem}}
-/* saffron pair */
-.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.5rem 3rem}
-.pair>div{display:flex;flex-direction:column;gap:.9rem;border-top:2px solid var(--acc);padding-top:1.1rem}
-.pair>div+div{border-top-color:#e4603f}
-.pair h3{font:italic 400 1.9rem/1.1 var(--display);color:var(--ivory)}
-</style>
-
-<style>
-/* crafts index */
-.craft-index{display:flex;flex-direction:column;gap:1.25rem;margin-top:.5rem}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;position:sticky;top:4.6rem;z-index:5;padding:.6rem 0;background:color-mix(in oklab,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.chip{background:none;border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;font-size:.875rem;color:var(--text);transition:background-color .3s,border-color .3s,color .3s}
-.chip span{color:var(--mute);font-variant-numeric:tabular-nums;margin-left:.25rem}
-.chip:hover{border-color:var(--acc)}
-.chip.on{background:var(--acc);border-color:var(--acc);color:var(--night)}.chip.on span{color:rgba(11,18,20,.6)}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1rem}
-.card{border:1px solid var(--line);padding:1.25rem 1.25rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;background:linear-gradient(160deg,color-mix(in oklab,var(--acc) 5%,transparent),transparent 60%);transition:border-color .4s,transform .7s var(--ease),opacity .4s;position:relative}
-.card:hover{border-color:var(--acc);transform:translateY(-4px)}
-.card.wide{grid-column:1/-1}
-.card.intro{background:none;border-style:dashed}
-.card.intro p{font:italic 400 1.15rem/1.55 var(--display);color:var(--ivory);max-width:52rem}
-.card.hide{display:none}
-.card.pop{animation:pop .6s var(--ease)}
-@keyframes pop{from{transform:translateY(16px) scale(.98)}to{transform:none}}
-.c-head{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
-.c-group{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
-.card h4{font:400 1.6rem/1.1 var(--display);color:var(--ivory)}
-.card p{font-size:.95rem}
-.tag{font-size:.66rem;font-weight:600;letter-spacing:.1em;padding:.15rem .45rem;border-radius:2px}
-.tag.gi{background:var(--acc);color:var(--night)}
-.tag.pend{border:1px dashed var(--mute);color:var(--mute)}
-</style>
-
-<style>
-/* winter */
-.chillai{border:1px solid var(--line);padding:1.25rem;display:flex;flex-direction:column;gap:.9rem;background:color-mix(in oklab,var(--acc) 6%,transparent)}
-.ch-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1rem;align-items:baseline}
-.ch-label{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
-.ch-now{font:italic 400 clamp(1.3rem,2.6vw,1.9rem)/1.2 var(--display);color:var(--ivory)}
-.ch-bar{position:relative;display:flex;gap:3px;height:3.2rem}
-.seg{display:flex;align-items:flex-end;padding:.4rem .55rem;font-size:.72rem;color:var(--night);font-weight:600;overflow:hidden;white-space:nowrap}
-.seg.s1{background:#cfe9f4}.seg.s2{background:#9cc6d8}.seg.s3{background:#6d9db1}
-.ch-mark{position:absolute;top:-.45rem;bottom:-.45rem;width:2px;background:#e4603f;left:var(--x,0%);display:none}
-.ch-mark::before{content:"today";position:absolute;top:-1.25rem;left:50%;transform:translateX(-50%);font:600 .65rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#e4603f;font-style:normal}
-.ch-dates{position:relative;height:1.1rem;font-size:.75rem;color:var(--mute);font-variant-numeric:tabular-nums}.ch-dates span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}.ch-dates span:first-child{transform:none}.ch-dates span:last-child{transform:translateX(-100%)}
-@media (max-width:600px){.seg span{display:none}}
-/* words timeline */
-.timeline{margin:.5rem 0}
-.tl-track{list-style:none;margin:0;padding:1.5rem 0 0;display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-top:1px solid var(--line);cursor:grab}
-.tl-track::-webkit-scrollbar{display:none}
-.poet{flex:0 0 min(19rem,78vw);scroll-snap-align:start;padding:0 1.5rem 0 0;position:relative;display:flex;flex-direction:column;gap:.45rem}
-.poet::before{content:"";position:absolute;top:-1.5rem;left:0;width:9px;height:9px;border-radius:50%;background:var(--acc);transform:translateY(-50%)}
-.p-era{font-size:.75rem;letter-spacing:.12em;color:var(--acc);font-variant-numeric:tabular-nums}
-.poet b{font:400 1.55rem/1.15 var(--display);color:var(--ivory);font-weight:400}
-.poet p{font-size:.92rem}
-</style>
-
-<style>
-/* music */
-.santoor{border:1px solid var(--line);padding:1.25rem;background:radial-gradient(ellipse at 30% 0%,color-mix(in oklab,var(--acc) 12%,transparent),transparent 60%);display:flex;flex-direction:column;gap:1rem}
-.s-head{display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:baseline;justify-content:space-between}
-.s-label{font:italic 400 1.7rem/1.1 var(--display);color:var(--ivory)}
-.s-hint{font-size:.8125rem;color:var(--mute);max-width:26rem}
-.s-board{position:relative;height:clamp(14rem,30vw,19rem);border-radius:3px;background:linear-gradient(180deg,#5a2f17,#3c1c0d);box-shadow:inset 0 0 0 1px rgba(255,220,170,.15),inset 0 20px 50px rgba(0,0,0,.45);display:flex;flex-direction:column;justify-content:space-evenly;padding:.75rem 0;touch-action:none;overflow:hidden;clip-path:polygon(8% 0,92% 0,100% 100%,0 100%)}
-.s-board::before,.s-board::after{content:"";position:absolute;top:0;bottom:0;width:3px;background:#d9b077;opacity:.7}
-.s-board::before{left:30%}.s-board::after{left:66%}
-.str{position:relative;height:14px;border:0;background:none;padding:0;width:100%;display:flex;align-items:center}
-.str::before{content:"";position:absolute;left:0;right:0;height:1.5px;background:linear-gradient(90deg,#c9c1b2,#fff6e6,#c9c1b2);opacity:.75;transition:transform .08s}
-.str.hit::before{background:var(--acc);opacity:1;animation:wob .5s ease-out}
-@keyframes wob{0%{transform:translateY(-2px)}25%{transform:translateY(2px)}50%{transform:translateY(-1px)}100%{transform:none}}
-.str span{position:absolute;right:9%;font-size:.62rem;color:rgba(255,236,205,.55);letter-spacing:.08em}
-.insts{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1rem}
-.inst{border-top:1px solid var(--acc);padding-top:.85rem;display:flex;flex-direction:column;gap:.4rem}
-.inst h4{font:400 1.45rem/1.15 var(--display);color:var(--ivory)}
-.inst p{font-size:.93rem}
-.listen{border:1px solid var(--acc);padding:1.4rem;display:flex;flex-direction:column;gap:.8rem;max-width:44rem;background:color-mix(in oklab,var(--acc) 6%,transparent)}
-.listen h3{font:italic 400 1.7rem/1.1 var(--display);color:var(--acc)}
-/* buildings */
-.ch-main ul.numbered{counter-reset:b}
-.ch-main ul.numbered li{counter-increment:b;padding-left:3rem}
-.ch-main ul.numbered li::before{content:counter(b,decimal-leading-zero);width:auto;height:auto;background:none;top:.1em;font:italic 400 1.4rem/1 var(--display);color:var(--acc)}
-</style>
-
-<style>
-/* year wheel */
-.wheel-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:start;margin-top:.5rem}
-.wheel{position:relative;aspect-ratio:1;max-width:32rem;width:100%;justify-self:center;position:sticky;top:6rem}
-.wheel svg{width:100%;height:100%}
-.arc{opacity:.32;cursor:pointer;transition:opacity .4s,transform .6s var(--ease);transform-origin:0 0}
-.arc:hover{opacity:.6}.arc.on{opacity:1;transform:scale(1.04)}
-.arc-l{font:600 10px var(--sans);letter-spacing:.12em;text-transform:uppercase;fill:var(--night);text-anchor:middle;pointer-events:none}
-.hub{fill:var(--bg);stroke:var(--line)}
-.w-center{position:absolute;inset:26%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.25rem}
-.w-season{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ws,var(--acc))}
-.w-month{font:italic 400 clamp(1.6rem,3.4vw,2.6rem)/1 var(--display);color:var(--ivory);font-weight:400}
-.w-text{font-size:.85rem;line-height:1.4;color:var(--text)}
-.months-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.mo{width:100%;display:grid;grid-template-columns:4.6rem 6rem minmax(0,1fr);gap:.75rem;align-items:baseline;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:.65rem .25rem;transition:background-color .3s}
-.mo-s{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--s)}
-.mo b{font:400 1.15rem/1.2 var(--display);color:var(--ivory);font-weight:400}
-.mo-t{font-size:.88rem;color:var(--mute);transition:color .3s}
-.mo:hover,.mo.on{background:color-mix(in oklab,var(--s) 10%,transparent)}
-.mo.on .mo-t{color:var(--text)}
-@media (max-width:860px){.wheel-wrap{grid-template-columns:minmax(0,1fr)}.wheel{position:relative;top:0;max-width:22rem}.mo{grid-template-columns:4.2rem minmax(0,1fr)}.mo-t{grid-column:2}}
-</style>
-
 <main id="chapters">
 
-<section class="chapter" id="land" style="--acc:#86b5a3" data-n="01" data-term="Kasheer" data-title="The land">
+<section class="chapter" id="land" style="--acc:#86b5a3" data-n="01" data-term="Kasheer" data-gloss="what Kashmiris call the valley" data-title="The land">
   <div class="opener">
-    <div class="op-img" style="background-image:url(&quot;https://upload.wikimedia.org/wikipedia/commons/6/64/Sonamarg_%22Meadow_of_Gold%22_%2814592437483%29.jpg&quot;)" role="img" aria-label="Sonamarg"></div>
+    <div class="op-img" style="background-image:url(&quot;https://upload.wikimedia.org/wikipedia/commons/6/64/Sonamarg_%22Meadow_of_Gold%22_%2814592437483%29.jpg&quot;)" role="img" aria-label="Sonamarg"></div><canvas class="fx" data-fx="motes" aria-hidden="true"></canvas>
     <div class="op-shade"></div>
     <div class="op-in">
       <span class="op-n"><b>01</b> / 12 &nbsp;·&nbsp; The land</span>
       <p class="op-term" aria-hidden="true"><span class="ch" style="--i:0">K</span><span class="ch" style="--i:1">a</span><span class="ch" style="--i:2">s</span><span class="ch" style="--i:3">h</span><span class="ch" style="--i:4">e</span><span class="ch" style="--i:5">e</span><span class="ch" style="--i:6">r</span></p>
       <span class="op-gloss"><i>Kasheer</i>, what Kashmiris call the valley</span>
       <h2 class="op-title">A flat green valley with a wall of snow around it</h2>
+      <a class="op-try" href="#try-valley"><i></i>Try it: Change the season</a>
     </div>
     <a class="op-credit" href="https://commons.wikimedia.org/wiki/File:Sonamarg_%22Meadow_of_Gold%22_(14592437483).jpg">Sonamarg. Photo: Mike Prince, CC BY 2.0</a>
   </div>
   <div class="ch-body">
     <aside class="ch-aside"><div class="ch-stick"><span class="a-n">01</span><span class="a-term">Kasheer</span><span class="a-gloss">what Kashmiris call the valley</span><ol class="a-toc"><li><a href="#land-1">Four seasons, each with its own name</a></li></ol></div></aside>
     <div class="ch-main">
-      <p class="rv">The Kashmir Valley sits in the western Himalaya at about 1,600 metres. The Pir Panjal range closes it on one side and the Great Himalaya on the other. The Jhelum river, <span class="k">Vyeth</span> in Kashmiri, runs down the middle.</p><p class="rv">Srinagar, the main city, is built around water. On Dal Lake people live on cedar houseboats, cross by <span class="k">shikara</span>, and grow vegetables on floating gardens that are sold from boats at dawn. Above the lake are the Mughal gardens, Shalimar and Nishat, laid out in terraces in the 1600s with water running down the centre.</p><p class="rv">Outside the city are the meadows: Gulmarg, Pahalgam, Sonamarg. Then rice paddies, apple orchards, mustard fields, and villages under walnut trees. And over all of it stands one tree, which gets its own section next.</p><div class="gallery rv"><div class="g-track" tabindex="0" aria-label="Photo gallery, scroll sideways"><figure class="gi-item" style="--r:1.480"><button class="zoom" type="button" aria-label="Enlarge photo: A yellow shikara boat on Dal Lake among lotus leaves"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Empty_shikara_on_Dal_Lake%2C_Srinagar%2C_India_2013-08-23_%28flickr_9967093983%29.jpg/1280px-Empty_shikara_on_Dal_Lake%2C_Srinagar%2C_India_2013-08-23_%28flickr_9967093983%29.jpg" alt="A yellow shikara boat on Dal Lake among lotus leaves" width="1280" height="865" loading="lazy"></button><figcaption>A shikara on Dal Lake. <a href="https://commons.wikimedia.org/wiki/File:Empty_shikara_on_Dal_Lake,_Srinagar,_India_2013-08-23_(flickr_9967093983).jpg">Photo: Fulvio Spada, CC BY-SA 2.0</a></figcaption></figure><figure class="gi-item" style="--r:1.333"><button class="zoom" type="button" aria-label="Enlarge photo: Terraced lawns and a water channel at Nishat Bagh"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nishat_Bagh.JPG/1280px-Nishat_Bagh.JPG" alt="Terraced lawns and a water channel at Nishat Bagh" width="1280" height="960" loading="lazy"></button><figcaption>Nishat Bagh, a Mughal garden. <a href="https://commons.wikimedia.org/wiki/File:Nishat_Bagh.JPG">Photo: Nishkamrazdan, CC BY-SA 4.0</a></figcaption></figure></div><div class="g-nav"><button type="button" class="g-prev" aria-label="Previous photos">&#8592;</button><button type="button" class="g-next" aria-label="Next photos">&#8594;</button></div></div><blockquote class="pull rv"><p>A Persian couplet long tied to Kashmir says: if there is a paradise on earth, it is this, it is this, it is this. Kashmiris quote it often and see no reason to be modest about it.</p></blockquote><h3 class="eyebrow rv" id="land-1">Four seasons, each with its own name</h3><div class="seasons"><div class="season rv" style="--s:#df86a3"><span class="s-name">Sonth</span><p>, spring. Almond blossom, then tulips.</p></div><div class="season rv" style="--s:#86b5a3"><span class="s-name">Retkol</span><p>, summer. Green paddies, lotus on the lakes, cherries.</p></div><div class="season rv" style="--s:#e4603f"><span class="s-name">Harud</span><p>, autumn. Apples, saffron, red chinars.</p></div><div class="season rv" style="--s:#acd6e8"><span class="s-name">Wande</span><p>, winter. Snow, and a whole way of living built around staying warm.</p></div></div>
+<p class="rv">The Kashmir Valley sits in the western Himalaya at about 1,600 metres. The Pir Panjal range closes it on one side and the Great Himalaya on the other. The Jhelum river, <span class="k">Vyeth</span> in Kashmiri, runs down the middle.</p>
+<p class="rv">Srinagar, the main city, is built around water. On Dal Lake people live on cedar houseboats, cross by <span class="k">shikara</span>, and grow vegetables on floating gardens that are sold from boats at dawn. Above the lake are the Mughal gardens, Shalimar and Nishat, laid out in terraces in the 1600s with water running down the centre.</p>
+<p class="rv">Outside the city are the meadows: Gulmarg, Pahalgam, Sonamarg. Then rice paddies, apple orchards, mustard fields, and villages under walnut trees. And over all of it stands one tree, which gets its own section next.</p>
+<div class="gallery rv" data-module="gallery">
+<figure><img alt="A yellow shikara boat on Dal Lake among lotus leaves" height="865" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Empty_shikara_on_Dal_Lake%2C_Srinagar%2C_India_2013-08-23_%28flickr_9967093983%29.jpg/1280px-Empty_shikara_on_Dal_Lake%2C_Srinagar%2C_India_2013-08-23_%28flickr_9967093983%29.jpg" width="1280"/><figcaption>A shikara on Dal Lake. <a href="https://commons.wikimedia.org/wiki/File:Empty_shikara_on_Dal_Lake,_Srinagar,_India_2013-08-23_(flickr_9967093983).jpg">Photo: Fulvio Spada, CC BY-SA 2.0</a></figcaption></figure>
+<figure><img alt="Terraced lawns and a water channel at Nishat Bagh" height="960" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Nishat_Bagh.JPG/1280px-Nishat_Bagh.JPG" width="1280"/><figcaption>Nishat Bagh, a Mughal garden. <a href="https://commons.wikimedia.org/wiki/File:Nishat_Bagh.JPG">Photo: Nishkamrazdan, CC BY-SA 4.0</a></figcaption></figure>
+</div>
+<blockquote class="pull rv">
+<p>A Persian couplet long tied to Kashmir says: if there is a paradise on earth, it is this, it is this, it is this. Kashmiris quote it often and see no reason to be modest about it.</p></blockquote>
+<h3 class="eyebrow rv" id="land-1">Four seasons, each with its own name</h3>
+<div class="mod rv" data-module="valley" id="try-valley">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">The valley in four seasons</h3><p class="mod-hint">Pick a season and watch the valley change.</p></header>
+<div class="mod-stage"></div>
+<div class="seasons">
+<div class="season rv" style="--s:#df86a3"><span class="s-name">Sonth</span>
+<p>Spring. Almond blossom, then tulips.</p></div>
+<div class="season rv" style="--s:#86b5a3"><span class="s-name">Retkol</span>
+<p>Summer. Green paddies, lotus on the lakes, cherries.</p></div>
+<div class="season rv" style="--s:#e4603f"><span class="s-name">Harud</span>
+<p>Autumn. Apples, saffron, red chinars.</p></div>
+<div class="season rv" style="--s:#acd6e8"><span class="s-name">Wande</span>
+<p>Winter. Snow, and a whole way of living built around staying warm.</p></div></div>
+</div>
     </div>
   </div>
 </section>
-<section class="chapter" id="chinar" style="--acc:#e4603f" data-n="02" data-term="Boonyi" data-title="The chinar">
+<section class="chapter" id="chinar" style="--acc:#e4603f" data-n="02" data-term="Boonyi" data-gloss="the chinar tree" data-title="The chinar">
   <div class="opener">
     <div class="op-img" style="background-image:url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Chinar_bagh.jpg/1920px-Chinar_bagh.jpg&quot;)" role="img" aria-label="Chinar Bagh, Srinagar"></div><canvas class="fx" data-fx="leaves" aria-hidden="true"></canvas>
     <div class="op-shade"></div>
@@ -365,44 +114,87 @@ button{font:inherit;color:inherit;cursor:pointer}
       <p class="op-term" aria-hidden="true"><span class="ch" style="--i:0">B</span><span class="ch" style="--i:1">o</span><span class="ch" style="--i:2">o</span><span class="ch" style="--i:3">n</span><span class="ch" style="--i:4">y</span><span class="ch" style="--i:5">i</span></p>
       <span class="op-gloss"><i>Boonyi</i>, the chinar tree</span>
       <h2 class="op-title">The tree that sets the valley <em>on fire</em> every autumn</h2>
+      <a class="op-try" href="#try-leaf"><i></i>Try it: Turn the leaf</a>
     </div>
     <a class="op-credit" href="https://commons.wikimedia.org/wiki/File:Chinar_bagh.jpg">Chinar Bagh, Srinagar. Photo: Talib kashmir, CC BY-SA 4.0</a>
   </div>
   <div class="ch-body">
-    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">02</span><span class="a-term">Boonyi</span><span class="a-gloss">the chinar tree</span></div></aside>
+    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">02</span><span class="a-term">Boonyi</span><span class="a-gloss">the chinar tree</span><ol class="a-toc"></ol></div></aside>
     <div class="ch-main">
-      <p class="rv">The chinar is the Oriental plane tree, and it is the emblem of Kashmir. It grows enormous, with a trunk several people can't reach around, and it lives for centuries. Its leaf has five points, a little like a maple's. You will find one in almost every village square, shrine courtyard and garden.</p><p class="rv">In summer it gives deep shade, and people sit under it to talk, rest and drink tea. In autumn the leaves go from green to gold to a dark red, and for a few weeks whole avenues look lit. A popular story says the name comes from a Persian exclamation: what fire!</p><div class="gallery rv"><div class="g-track" tabindex="0" aria-label="Photo gallery, scroll sideways"><figure class="gi-item" style="--r:0.564"><button class="zoom" type="button" aria-label="Enlarge photo: A chinar tree with bright red autumn leaves"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Chinar_of_Kashmir.jpg/1280px-Chinar_of_Kashmir.jpg" alt="A chinar tree with bright red autumn leaves" width="1280" height="2271" loading="lazy"></button><figcaption>A chinar in full autumn colour. <a href="https://commons.wikimedia.org/wiki/File:Chinar_of_Kashmir.jpg">Photo: Tajamul9, CC BY-SA 4.0</a></figcaption></figure></div><div class="g-nav"><button type="button" class="g-prev" aria-label="Previous photos">&#8592;</button><button type="button" class="g-next" aria-label="Next photos">&#8594;</button></div></div><div class="facts"><div class="fact rv"><b>Older than the gardens</b><p>The Mughals planted chinars by the thousand, but the tree was here before them. One in Budgam district is said to date to the 1300s.</p></div><div class="fact rv"><b>Char Chinar</b><p>A small island in Dal Lake with a chinar at each corner. Boats stop there. Its name just means four chinars.</p></div><div class="fact rv"><b>Naseem Bagh</b><p>A grove of hundreds of chinars on the lake shore in Srinagar, first planted under the Mughals. In autumn people come just to walk through the leaves.</p></div><div class="fact rv"><b>In every craft</b><p>The leaf is carved into walnut wood, painted on papier-mâché, and stitched into shawls and carpets. It is Kashmir's signature.</p></div><div class="fact rv"><b>Even the fallen leaves</b><p>People sweep them up and burn them down to a light charcoal. It goes into the kangri and keeps someone warm all winter.</p></div><div class="fact rv"><b>Protected</b><p>You can't cut a chinar down without government permission, even on your own land.</p></div></div>
+<p class="rv">The chinar is the Oriental plane tree, and it is the emblem of Kashmir. It grows enormous, with a trunk several people can't reach around, and it lives for centuries. Its leaf has five points, a little like a maple's. You will find one in almost every village square, shrine courtyard and garden.</p>
+<p class="rv">In summer it gives deep shade, and people sit under it to talk, rest and drink tea. In autumn the leaves go from green to gold to a dark red, and for a few weeks whole avenues look lit. A popular story says the name comes from a Persian exclamation: what fire!</p>
+<div class="gallery rv" data-module="gallery">
+<figure><img alt="A chinar tree with bright red autumn leaves" height="2271" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Chinar_of_Kashmir.jpg/1280px-Chinar_of_Kashmir.jpg" width="1280"/><figcaption>A chinar in full autumn colour. <a href="https://commons.wikimedia.org/wiki/File:Chinar_of_Kashmir.jpg">Photo: Tajamul9, CC BY-SA 4.0</a></figcaption></figure>
+</div>
+<div class="mod rv js-only" data-module="leaf" id="try-leaf">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">Turn the leaf</h3><p class="mod-hint">Drag from summer to the end of autumn.</p></header>
+<div class="mod-stage"></div>
+</div>
+<div class="facts">
+<div class="fact rv"><b>Older than the gardens</b>
+<p>The Mughals planted chinars by the thousand, but the tree was here before them. One in Budgam district is said to date to the 1300s.</p></div>
+<div class="fact rv"><b>Char Chinar</b>
+<p>A small island in Dal Lake with a chinar at each corner. Boats stop there. Its name just means four chinars.</p></div>
+<div class="fact rv"><b>Naseem Bagh</b>
+<p>A grove of hundreds of chinars on the lake shore in Srinagar, first planted under the Mughals. In autumn people come just to walk through the leaves.</p></div>
+<div class="fact rv"><b>In every craft</b>
+<p>The leaf is carved into walnut wood, painted on papier-mâché, and stitched into shawls and carpets. It is Kashmir's signature.</p></div>
+<div class="fact rv"><b>Even the fallen leaves</b>
+<p>People sweep them up and burn them down to a light charcoal. It goes into the kangri and keeps someone warm all winter.</p></div>
+<div class="fact rv"><b>Protected</b>
+<p>You can't cut a chinar down without government permission, even on your own land.</p></div></div>
     </div>
   </div>
 </section>
-<section class="chapter" id="table" style="--acc:#e3a446" data-n="03" data-term="Wazwan" data-title="The table">
+<section class="chapter" id="table" style="--acc:#e3a446" data-n="03" data-term="Wazwan" data-gloss="the feast, and the craft of cooking it" data-title="The table">
   <div class="opener">
-    <div class="op-img" style="background-image:url(&quot;https://upload.wikimedia.org/wikipedia/commons/6/69/Kashmiri_Warzwan_01.jpg&quot;)" role="img" aria-label="Wazwan"></div>
+    <div class="op-img" style="background-image:url(&quot;https://upload.wikimedia.org/wikipedia/commons/6/69/Kashmiri_Warzwan_01.jpg&quot;)" role="img" aria-label="Wazwan"></div><canvas class="fx" data-fx="steam" aria-hidden="true"></canvas>
     <div class="op-shade"></div>
     <div class="op-in">
       <span class="op-n"><b>03</b> / 12 &nbsp;·&nbsp; The table</span>
       <p class="op-term" aria-hidden="true"><span class="ch" style="--i:0">W</span><span class="ch" style="--i:1">a</span><span class="ch" style="--i:2">z</span><span class="ch" style="--i:3">w</span><span class="ch" style="--i:4">a</span><span class="ch" style="--i:5">n</span></p>
       <span class="op-gloss"><i>Wazwan</i>, the feast, and the craft of cooking it</span>
       <h2 class="op-title">A feast cooked overnight and eaten four to a plate</h2>
+      <a class="op-try" href="#try-trami"><i></i>Try it: Serve the wazwan</a>
     </div>
     <a class="op-credit" href="https://commons.wikimedia.org/wiki/File:Kashmiri_Warzwan_01.jpg">Wazwan. Photo: Aakash Goyal, CC BY-SA 4.0</a>
   </div>
   <div class="ch-body">
     <aside class="ch-aside"><div class="ch-stick"><span class="a-n">03</span><span class="a-term">Wazwan</span><span class="a-gloss">the feast, and the craft of cooking it</span><ol class="a-toc"><li><a href="#table-1">Some of the courses, roughly in order</a></li><li><a href="#table-2">What people eat on an ordinary day</a></li></ol></div></aside>
     <div class="ch-main">
-      <p class="rv">Wazwan is the wedding feast. A master cook, the <span class="k">waza</span>, arrives with his team the night before. They pound mutton by hand with wooden mallets and cook through the night over wood fires in large copper pots.</p><p class="rv">Guests sit on the floor in groups of four around one <span class="k">trami</span>, a big copper platter heaped with rice. A jug and basin, the <span class="k">tash-t-naer</span>, comes round so everyone can wash their hands. Then the dishes arrive one at a time. A full wazwan can run to thirty-six. You eat with your hand, from the same plate as three other people, whoever they are.</p><div class="gallery rv"><div class="g-track" tabindex="0" aria-label="Photo gallery, scroll sideways"><figure class="gi-item" style="--r:1.333"><button class="zoom" type="button" aria-label="Enlarge photo: Gushtaba meatballs in white yoghurt gravy"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Gushtaba..JPG/1280px-Gushtaba..JPG" alt="Gushtaba meatballs in white yoghurt gravy" width="1280" height="960" loading="lazy"></button><figcaption>Gushtaba, the last course. <a href="https://commons.wikimedia.org/wiki/File:Gushtaba..JPG">Photo: Miansari66, CC0</a></figcaption></figure><figure class="gi-item" style="--r:1.333"><button class="zoom" type="button" aria-label="Enlarge photo: Two glasses of pink noon chai"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Noon_Chai.jpg/1280px-Noon_Chai.jpg" alt="Two glasses of pink noon chai" width="1280" height="960" loading="lazy"></button><figcaption>Noon chai, the pink salted tea. <a href="https://commons.wikimedia.org/wiki/File:Noon_Chai.jpg">Photo: Naryiitmandi, CC BY-SA 4.0</a></figcaption></figure></div><div class="g-nav"><button type="button" class="g-prev" aria-label="Previous photos">&#8592;</button><button type="button" class="g-next" aria-label="Next photos">&#8594;</button></div></div><h3 class="eyebrow rv" id="table-1">Some of the courses, roughly in order</h3><div class="trami rv">
-  <div class="plate-wrap"><svg class="plate" viewBox="-200 -200 400 400" role="img" aria-label="A copper trami platter with the courses served around it">
-    <defs><radialGradient id="cu" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#e0a36a"/><stop offset=".55" stop-color="#a5582c"/><stop offset="1" stop-color="#5b2a14"/></radialGradient>
-    <radialGradient id="rice" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#e6dcc4"/></radialGradient></defs>
-    <circle r="190" fill="url(#cu)"/><circle r="172" fill="none" stroke="#f2c48f" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="2 6"/>
-    <circle r="160" fill="none" stroke="#3b1a0b" stroke-opacity=".35" stroke-width="10"/>
-    <circle r="118" fill="url(#rice)"/><circle r="118" fill="none" stroke="#c8b68f" stroke-opacity=".6"/>
-    <g class="ring"><g class="pos" data-i="0"><circle r="22"/><text dy="5">1</text></g><g class="pos" data-i="1"><circle r="22"/><text dy="5">2</text></g><g class="pos" data-i="2"><circle r="22"/><text dy="5">3</text></g><g class="pos" data-i="3"><circle r="22"/><text dy="5">4</text></g><g class="pos" data-i="4"><circle r="22"/><text dy="5">5</text></g><g class="pos" data-i="5"><circle r="22"/><text dy="5">6</text></g><g class="pos" data-i="6"><circle r="22"/><text dy="5">7</text></g></g>
-    <text class="p-num" y="-14">01</text><text class="p-name" y="22">Tabak maaz</text>
-  </svg></div>
-  <div class="menu-side"><ol class="courses-list"><li><button type="button" class="course" data-i="0"><span class="c-n">01</span><span class="c-t"><b>Tabak maaz</b><span>Lamb ribs simmered, then fried crisp</span></span></button></li><li><button type="button" class="course" data-i="1"><span class="c-n">02</span><span class="c-t"><b>Seekh kabab</b><span>Minced mutton grilled over coals</span></span></button></li><li><button type="button" class="course" data-i="2"><span class="c-n">03</span><span class="c-t"><b>Rista</b><span>Pounded-meat balls in a red gravy</span></span></button></li><li><button type="button" class="course" data-i="3"><span class="c-n">04</span><span class="c-t"><b>Rogan josh</b><span>Mutton in a deep red sauce coloured with Kashmiri chilli</span></span></button></li><li><button type="button" class="course" data-i="4"><span class="c-n">05</span><span class="c-t"><b>Aab gosht</b><span>Mutton cooked in milk, mild and sweet</span></span></button></li><li><button type="button" class="course" data-i="5"><span class="c-n">06</span><span class="c-t"><b>Yakhni</b><span>Mutton in yoghurt with fennel and dried mint</span></span></button></li><li><button type="button" class="course" data-i="6"><span class="c-n">07</span><span class="c-t"><b>Gushtaba</b><span>A large, soft meatball in yoghurt gravy. It ends the meal</span></span></button></li></ol>
-  <button type="button" class="serve">Serve the next course</button></div>
-</div><h3 class="eyebrow rv" id="table-2">What people eat on an ordinary day</h3><ul class="rv">
+<p class="rv">Wazwan is the wedding feast. A master cook, the <span class="k">waza</span>, arrives with his team the night before. They pound mutton by hand with wooden mallets and cook through the night over wood fires in large copper pots.</p>
+<p class="rv">Guests sit on the floor in groups of four around one <span class="k">trami</span>, a big copper platter heaped with rice. A jug and basin, the <span class="k">tash-t-naer</span>, comes round so everyone can wash their hands. Then the dishes arrive one at a time. A full wazwan can run to thirty-six. You eat with your hand, from the same plate as three other people, whoever they are.</p>
+<div class="gallery rv" data-module="gallery">
+<figure><img alt="Gushtaba meatballs in white yoghurt gravy" height="960" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Gushtaba..JPG/1280px-Gushtaba..JPG" width="1280"/><figcaption>Gushtaba, the last course. <a href="https://commons.wikimedia.org/wiki/File:Gushtaba..JPG">Photo: Miansari66, CC0</a></figcaption></figure>
+<figure><img alt="Two glasses of pink noon chai" height="960" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Noon_Chai.jpg/1280px-Noon_Chai.jpg" width="1280"/><figcaption>Noon chai, the pink salted tea. <a href="https://commons.wikimedia.org/wiki/File:Noon_Chai.jpg">Photo: Naryiitmandi, CC BY-SA 4.0</a></figcaption></figure>
+</div>
+<h3 class="eyebrow rv" id="table-1">Some of the courses, roughly in order</h3>
+<div class="mod rv" data-module="trami" id="try-trami">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">Serve the wazwan</h3><p class="mod-hint">Tap a course, or serve them in order.</p></header>
+<div class="trami rv">
+<div class="plate-wrap"><svg aria-label="A copper trami platter with the courses served around it" class="plate" role="img" viewbox="-200 -200 400 400">
+<defs><radialgradient cx="40%" cy="35%" id="cu" r="75%"><stop offset="0" stop-color="#e0a36a"></stop><stop offset=".55" stop-color="#a5582c"></stop><stop offset="1" stop-color="#5b2a14"></stop></radialgradient>
+<radialgradient cx="45%" cy="40%" id="rice" r="70%"><stop offset="0" stop-color="#fffaf0"></stop><stop offset="1" stop-color="#e6dcc4"></stop></radialgradient></defs>
+<circle fill="url(#cu)" r="190"></circle><circle fill="none" r="172" stroke="#f2c48f" stroke-dasharray="2 6" stroke-opacity=".45" stroke-width="1.5"></circle>
+<circle fill="none" r="160" stroke="#3b1a0b" stroke-opacity=".35" stroke-width="10"></circle>
+<circle fill="url(#rice)" r="118"></circle><circle fill="none" r="118" stroke="#c8b68f" stroke-opacity=".6"></circle>
+<g class="ring"><g class="pos" data-i="0"><circle r="22"></circle><text dy="5">1</text></g><g class="pos" data-i="1"><circle r="22"></circle><text dy="5">2</text></g><g class="pos" data-i="2"><circle r="22"></circle><text dy="5">3</text></g><g class="pos" data-i="3"><circle r="22"></circle><text dy="5">4</text></g><g class="pos" data-i="4"><circle r="22"></circle><text dy="5">5</text></g><g class="pos" data-i="5"><circle r="22"></circle><text dy="5">6</text></g><g class="pos" data-i="6"><circle r="22"></circle><text dy="5">7</text></g></g>
+<text class="p-num" y="-14">01</text><text class="p-name" y="22">Tabak maaz</text>
+</svg></div>
+<div class="menu-side">
+<ol class="courses-list">
+<li><button class="course" data-i="0" type="button"><span class="c-n">01</span><span class="c-t"><b>Tabak maaz</b><span>Lamb ribs simmered, then fried crisp</span></span></button></li>
+<li><button class="course" data-i="1" type="button"><span class="c-n">02</span><span class="c-t"><b>Seekh kabab</b><span>Minced mutton grilled over coals</span></span></button></li>
+<li><button class="course" data-i="2" type="button"><span class="c-n">03</span><span class="c-t"><b>Rista</b><span>Pounded-meat balls in a red gravy</span></span></button></li>
+<li><button class="course" data-i="3" type="button"><span class="c-n">04</span><span class="c-t"><b>Rogan josh</b><span>Mutton in a deep red sauce coloured with Kashmiri chilli</span></span></button></li>
+<li><button class="course" data-i="4" type="button"><span class="c-n">05</span><span class="c-t"><b>Aab gosht</b><span>Mutton cooked in milk, mild and sweet</span></span></button></li>
+<li><button class="course" data-i="5" type="button"><span class="c-n">06</span><span class="c-t"><b>Yakhni</b><span>Mutton in yoghurt with fennel and dried mint</span></span></button></li>
+<li><button class="course" data-i="6" type="button"><span class="c-n">07</span><span class="c-t"><b>Gushtaba</b><span>A large, soft meatball in yoghurt gravy. It ends the meal</span></span></button></li></ol>
+<button class="serve" type="button">Serve the next course</button></div>
+</div>
+</div>
+<h3 class="eyebrow rv" id="table-2">What people eat on an ordinary day</h3>
+<ul class="rv">
 <li><b>Haakh and rice.</b> Collard greens cooked simply in mustard oil. The real staple.</li>
 <li><b>Nadru.</b> Lotus stem from the lakes, fried or cooked in yoghurt.</li>
 <li><b>Pandit cooking.</b> Kashmiri Pandits have their own cuisine, made without onion or garlic and built on fennel, dried ginger and asafoetida. Dum aloo is its best-known dish.</li>
@@ -414,22 +206,23 @@ button{font:inherit;color:inherit;cursor:pointer}
     </div>
   </div>
 </section>
-<section class="chapter" id="saffron" style="--acc:#ad90e6" data-n="04" data-term="Kong" data-title="Saffron and orchards">
+<section class="chapter" id="saffron" style="--acc:#ad90e6" data-n="04" data-term="Kong" data-gloss="saffron" data-title="Saffron and orchards">
   <div class="opener">
-    <div class="op-img" style="background-image:url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Saffron_From_Pampore.jpg/1920px-Saffron_From_Pampore.jpg&quot;)" role="img" aria-label="Saffron fields, Pampore"></div>
+    <div class="op-img" style="background-image:url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Saffron_From_Pampore.jpg/1920px-Saffron_From_Pampore.jpg&quot;)" role="img" aria-label="Saffron fields, Pampore"></div><canvas class="fx" data-fx="crocus" aria-hidden="true"></canvas>
     <div class="op-shade"></div>
     <div class="op-in">
       <span class="op-n"><b>04</b> / 12 &nbsp;·&nbsp; Saffron and orchards</span>
       <p class="op-term" aria-hidden="true"><span class="ch" style="--i:0">K</span><span class="ch" style="--i:1">o</span><span class="ch" style="--i:2">n</span><span class="ch" style="--i:3">g</span></p>
       <span class="op-gloss"><i>Kong</i>, saffron</span>
       <h2 class="op-title">A purple flower with three red threads</h2>
+      <a class="op-try" href="#try-saffron"><i></i>Try it: Pick the saffron</a>
     </div>
     <a class="op-credit" href="https://commons.wikimedia.org/wiki/File:Saffron_From_Pampore.jpg">Saffron fields, Pampore. Photo: Umarsami, CC BY-SA 4.0</a>
   </div>
   <div class="ch-body">
-    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">04</span><span class="a-term">Kong</span><span class="a-gloss">saffron</span></div></aside>
+    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">04</span><span class="a-term">Kong</span><span class="a-gloss">saffron</span><ol class="a-toc"></ol></div></aside>
     <div class="ch-main">
-      <div class="pair rv">
+<div class="pair rv">
 <div>
 <h3>Saffron</h3>
 <p>For about three weeks from late October, the fields around Pampore turn purple with crocus. Families pick the flowers by hand in the morning. Each flower holds three red stigmas, and those are the saffron. It takes well over a hundred thousand flowers to make a kilogram.</p>
@@ -440,49 +233,140 @@ button{font:inherit;color:inherit;cursor:pointer}
 <p>Kashmir grows roughly three quarters of India's apples. Autumn in the valley smells of them. Before the apples come cherries in early summer, then plums, pears and apricots.</p>
 <p>Walnuts and almonds are everywhere: in kahwa, in sweets, handed to guests, sent home with visitors. The almond trees flower first each year, and people go to Badamwari garden in Srinagar to see it and call it spring.</p>
 </div>
-</div><div class="gallery rv"><div class="g-track" tabindex="0" aria-label="Photo gallery, scroll sideways"><figure class="gi-item" style="--r:1.509"><button class="zoom" type="button" aria-label="Enlarge photo: Rows of apple trees on grass with mountains behind"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Apple_Orchard_in_Aragam.jpg/1280px-Apple_Orchard_in_Aragam.jpg" alt="Rows of apple trees on grass with mountains behind" width="1280" height="848" loading="lazy"></button><figcaption>An apple orchard in Aragam, Bandipore. <a href="https://commons.wikimedia.org/wiki/File:Apple_Orchard_in_Aragam.jpg">Photo: Revoshots, CC BY-SA 4.0</a></figcaption></figure></div><div class="g-nav"><button type="button" class="g-prev" aria-label="Previous photos">&#8592;</button><button type="button" class="g-next" aria-label="Next photos">&#8594;</button></div></div>
+</div>
+<div class="mod rv js-only" data-module="saffron" id="try-saffron">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">Pick the saffron</h3><p class="mod-hint">Tap a flower to pick it. Three threads each.</p></header>
+<div class="mod-stage"></div>
+</div>
+<div class="gallery rv" data-module="gallery">
+<figure><img alt="Rows of apple trees on grass with mountains behind" height="848" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Apple_Orchard_in_Aragam.jpg/1280px-Apple_Orchard_in_Aragam.jpg" width="1280"/><figcaption>An apple orchard in Aragam, Bandipore. <a href="https://commons.wikimedia.org/wiki/File:Apple_Orchard_in_Aragam.jpg">Photo: Revoshots, CC BY-SA 4.0</a></figcaption></figure>
+</div>
     </div>
   </div>
 </section>
-<section class="chapter" id="crafts" style="--acc:#d8b25e" data-n="05" data-term="Dastkari" data-title="The crafts">
+<section class="chapter" id="crafts" style="--acc:#d8b25e" data-n="05" data-term="Dastkari" data-gloss="handwork" data-title="The crafts">
   <div class="opener">
-    <div class="op-img" style="background-image:url(&quot;https://upload.wikimedia.org/wikipedia/commons/9/98/Sher_Garhi_Palace_-_Map_shawl_of_Srinagar_1870s_-_Victoria_and_Albert_Museum.jpg&quot;)" role="img" aria-label="A map of Srinagar, embroidered on a shawl in the 1870s"></div>
+    <div class="op-img" style="background-image:url(&quot;https://upload.wikimedia.org/wikipedia/commons/9/98/Sher_Garhi_Palace_-_Map_shawl_of_Srinagar_1870s_-_Victoria_and_Albert_Museum.jpg&quot;)" role="img" aria-label="A map of Srinagar, embroidered on a shawl in the 1870s"></div><canvas class="fx" data-fx="thread" aria-hidden="true"></canvas>
     <div class="op-shade"></div>
     <div class="op-in">
       <span class="op-n"><b>05</b> / 12 &nbsp;·&nbsp; The crafts</span>
       <p class="op-term" aria-hidden="true"><span class="ch" style="--i:0">D</span><span class="ch" style="--i:1">a</span><span class="ch" style="--i:2">s</span><span class="ch" style="--i:3">t</span><span class="ch" style="--i:4">k</span><span class="ch" style="--i:5">a</span><span class="ch" style="--i:6">r</span><span class="ch" style="--i:7">i</span></p>
       <span class="op-gloss"><i>Dastkari</i>, handwork</span>
       <h2 class="op-title">A city that still makes things by hand</h2>
+      <a class="op-try" href="#try-crafts"><i></i>Try it: Sort the crafts</a>
     </div>
     <a class="op-credit" href="https://commons.wikimedia.org/wiki/File:Sher_Garhi_Palace_-_Map_shawl_of_Srinagar_1870s_-_Victoria_and_Albert_Museum.jpg">A map of Srinagar, embroidered on a shawl in the 1870s. Photo: Victoria and Albert Museum, public domain</a>
   </div>
   <div class="ch-body">
-    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">05</span><span class="a-term">Dastkari</span><span class="a-gloss">handwork</span><ol class="a-toc"><li><button type="button" class="toc-f" data-f="wool-and-weaving">Wool and weaving</button></li><li><button type="button" class="toc-f" data-f="needlework">Needlework</button></li><li><button type="button" class="toc-f" data-f="for-the-floor">For the floor</button></li><li><button type="button" class="toc-f" data-f="wood-paper-and-metal">Wood, paper and metal</button></li><li><button type="button" class="toc-f" data-f="leather">Leather</button></li></ol></div></aside>
+    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">05</span><span class="a-term">Dastkari</span><span class="a-gloss">handwork</span><ol class="a-toc"></ol></div></aside>
     <div class="ch-main">
-      <p class="rv">Many Kashmiri crafts trace back to the 14th and 15th centuries, when artisans came from Persia and Central Asia and local sultans backed their work. Six hundred years later the old city of Srinagar is still full of workshops. In 2021 UNESCO named Srinagar a Creative City of Crafts and Folk Art. Fifteen Kashmiri crafts now carry India's Geographical Indication tag, and more are waiting.</p><div class="gallery rv"><div class="g-track" tabindex="0" aria-label="Photo gallery, scroll sideways"><figure class="gi-item" style="--r:0.750"><button class="zoom" type="button" aria-label="Enlarge photo: Close view of handwoven pashmina cloth"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Handwoven-kashmir-pashmina.jpg/1280px-Handwoven-kashmir-pashmina.jpg" alt="Close view of handwoven pashmina cloth" width="1280" height="1707" loading="lazy"></button><figcaption>Handwoven pashmina. <a href="https://commons.wikimedia.org/wiki/File:Handwoven-kashmir-pashmina.jpg">Photo: AG, CC BY-SA 4.0</a></figcaption></figure><figure class="gi-item" style="--r:1.333"><button class="zoom" type="button" aria-label="Enlarge photo: A weaver knotting a carpet on a loom"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg/1280px-Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg" alt="A weaver knotting a carpet on a loom" width="1280" height="960" loading="lazy"></button><figcaption>Knotting a carpet by hand. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg">Photo: Zatara-Iqbal, CC BY-SA 4.0</a></figcaption></figure><figure class="gi-item" style="--r:1.526"><button class="zoom" type="button" aria-label="Enlarge photo: A dark papier-mâché bowl painted with gold flowers"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/19th-century_papier-m%C3%A2ch%C3%A9_bowl_from_Kashmir_02.jpg/1280px-19th-century_papier-m%C3%A2ch%C3%A9_bowl_from_Kashmir_02.jpg" alt="A dark papier-mâché bowl painted with gold flowers" width="1280" height="839" loading="lazy"></button><figcaption>Papier-mâché bowl, 19th century. <a href="https://commons.wikimedia.org/wiki/File:19th-century_papier-m%C3%A2ch%C3%A9_bowl_from_Kashmir_02.jpg">Photo: Joe Mabel, CC BY-SA 4.0</a></figcaption></figure><figure class="gi-item" style="--r:0.535"><button class="zoom" type="button" aria-label="Enlarge photo: Wooden mosque doors with geometric khatamband panels"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Mosque_doors_with_the_intricate_Kashmiri_Khatamband_pattern%2C_Anantnag.jpg/1280px-Mosque_doors_with_the_intricate_Kashmiri_Khatamband_pattern%2C_Anantnag.jpg" alt="Wooden mosque doors with geometric khatamband panels" width="1280" height="2392" loading="lazy"></button><figcaption>Khatamband on mosque doors, Anantnag. <a href="https://commons.wikimedia.org/wiki/File:Mosque_doors_with_the_intricate_Kashmiri_Khatamband_pattern,_Anantnag.jpg">Photo: ThePoeticFrame, CC BY-SA 4.0</a></figcaption></figure><figure class="gi-item" style="--r:0.750"><button class="zoom" type="button" aria-label="Enlarge photo: An engraved metal Kashmiri samovar"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Samovar_%2C_Kashmiri_style_Kashmiri_kettle_02.jpg/1280px-Samovar_%2C_Kashmiri_style_Kashmiri_kettle_02.jpg" alt="An engraved metal Kashmiri samovar" width="1280" height="1707" loading="lazy"></button><figcaption>A Kashmiri samovar. <a href="https://commons.wikimedia.org/wiki/File:Samovar_,_Kashmiri_style_Kashmiri_kettle_02.jpg">Photo: Harvinder Chandigarh, CC BY 4.0</a></figcaption></figure><figure class="gi-item" style="--r:0.750"><button class="zoom" type="button" aria-label="Enlarge photo: An embroiderer stitching flowers in coloured wool"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kashmiri-hand-embroidery-bait-ul-meeras.jpg/1280px-Kashmiri-hand-embroidery-bait-ul-meeras.jpg" alt="An embroiderer stitching flowers in coloured wool" width="1280" height="1707" loading="lazy"></button><figcaption>An embroiderer at work in Srinagar. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri-hand-embroidery-bait-ul-meeras.jpg">Photo: Zatara-Iqbal, CC BY-SA 4.0</a></figcaption></figure><figure class="gi-item" style="--r:1.093"><button class="zoom" type="button" aria-label="Enlarge photo: A silver ewer covered in fine engraved flowers, with a lion on the lid"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Silver_ewer_from_Kashmir%2C_Doris_Duke_Foundation_for_Islamic_Art_accession_57.43.JPG/1280px-Silver_ewer_from_Kashmir%2C_Doris_Duke_Foundation_for_Islamic_Art_accession_57.43.JPG" alt="A silver ewer covered in fine engraved flowers, with a lion on the lid" width="1280" height="1171" loading="lazy"></button><figcaption>Engraved silver ewer, around 1900. <a href="https://commons.wikimedia.org/wiki/File:Silver_ewer_from_Kashmir,_Doris_Duke_Foundation_for_Islamic_Art_accession_57.43.JPG">Photo: Hiart, CC0</a></figcaption></figure><figure class="gi-item" style="--r:1.499"><button class="zoom" type="button" aria-label="Enlarge photo: A woman sitting on the ground weaving a reed mat"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/A_Woman_weaving_Wagoo.jpg" alt="A woman sitting on the ground weaving a reed mat" width="1024" height="683" loading="lazy"></button><figcaption>Weaving wagguv from reed. <a href="https://commons.wikimedia.org/wiki/File:A_Woman_weaving_Wagoo.jpg">Photo: Shaima alghanay, CC BY-SA 4.0</a></figcaption></figure></div><div class="g-nav"><button type="button" class="g-prev" aria-label="Previous photos">&#8592;</button><button type="button" class="g-next" aria-label="Next photos">&#8594;</button></div></div><div class="craft-index rv"><div class="chips" role="group" aria-label="Filter crafts"><button type="button" class="chip on" data-f="all" aria-pressed="true">All <span>19</span></button><button type="button" class="chip" data-f="wool-and-weaving" aria-pressed="false">Wool and weaving <span>4</span></button><button type="button" class="chip" data-f="needlework" aria-pressed="false">Needlework <span>4</span></button><button type="button" class="chip" data-f="for-the-floor" aria-pressed="false">For the floor <span>3</span></button><button type="button" class="chip" data-f="wood-paper-and-metal" aria-pressed="false">Wood, paper and metal <span>7</span></button><button type="button" class="chip" data-f="leather" aria-pressed="false">Leather <span>1</span></button></div><div class="cards"><article class="card" data-g="wool-and-weaving"><div class="c-head"><span class="c-group">Wool and weaving</span><span class="tag gi">GI</span></div><h4>Pashmina</h4><p>Wool from the undercoat of the Changthangi goat of Ladakh, far finer than human hair. Spun by hand, mostly by women, and woven in Kashmir into shawls light enough to pull through a ring.</p></article><article class="card" data-g="wool-and-weaving"><div class="c-head"><span class="c-group">Wool and weaving</span><span class="tag gi">GI</span></div><h4>Kani shawl</h4><p>The pattern is woven in, using dozens of small wooden bobbins called <span class="k">kanis</span>. The weaver follows a written code. One shawl can take more than a year.</p></article><article class="card" data-g="wool-and-weaving"><div class="c-head"><span class="c-group">Wool and weaving</span><span class="tag gi">GI</span></div><h4>Carpets</h4><p>Hand-knotted in wool or silk. The design is written in a notation called <span class="k">talim</span> and read aloud to the weavers, knot by knot.</p></article><article class="card" data-g="wool-and-weaving"><div class="c-head"><span class="c-group">Wool and weaving</span><span class="tag gi">GI</span></div><h4>Tweed</h4><p>Thick hand-woven wool cloth for coats, jackets and winter pherans. Once what every Kashmiri wore against the cold, now mostly forgotten.</p></article><article class="card wide intro" data-g="needlework"><span class="c-group">Needlework</span><p>Kashmiris call embroidery <span class="k">kashidakari</span>, and it is everywhere: on shawls, pherans, curtains, rugs, even leather. Much of it is done by men, sitting in workshops in the old city, as well as by women at home. Most pieces start with a <span class="k">naqash</span>, the designer, who draws the pattern on paper, pricks holes along its lines and dusts ink through them onto the cloth.</p></article><article class="card" data-g="needlework"><div class="c-head"><span class="c-group">Needlework</span><span class="tag gi">GI</span></div><h4>Sozni</h4><p>Needle embroidery in fine silk or wool, mostly on shawls. The stitches are so small and even that a good piece looks finished on both sides. A heavily worked shawl can take a year or more.</p></article><article class="card" data-g="needlework"><div class="c-head"><span class="c-group">Needlework</span><span class="tag pend">Applied</span></div><h4>Tilla</h4><p>Embroidery in metal thread: fine copper wire coated in silver or gold, laid on the cloth and tied down with cotton. It shines and stands slightly raised. Tradition says it came from a village called Zari in Iran with Shah-e-Hamadan in the 14th century. The <span class="k">tille-daar pheran</span>, worked at the neck, chest and cuffs, is what a bride wears at her nikah and keeps for life. A hand-worked one takes two to three weeks; machine tilla now takes a day or two, and is slowly pushing the handwork out.</p></article><article class="card" data-g="needlework"><div class="c-head"><span class="c-group">Needlework</span><span class="tag gi">GI</span></div><h4>Aari</h4><p>Chain stitch made with a hooked needle, the <span class="k">aar</span>. Fast and dense, it fills whole surfaces with flowers and vines. You see it on pherans, cushions and the embroidered namda. On leather it is called <span class="k">zalakdozi</span>.</p></article><article class="card" data-g="needlework"><div class="c-head"><span class="c-group">Needlework</span><span class="tag gi">GI</span></div><h4>Crewel</h4><p>Aari in coloured wool on heavy cotton. Big flowers and leaves, for curtains, bedcovers and upholstery. Much of it is sold abroad.</p></article><article class="card" data-g="for-the-floor"><div class="c-head"><span class="c-group">For the floor</span><span class="tag gi">GI</span></div><h4>Namda</h4><p>A rug that is felted, not woven. Sheep wool is laid out, wetted with soapy water, rolled up tight and pressed until the fibres lock together. Then it is decorated, either with aari embroidery or with shapes cut from coloured felt and pressed in. It nearly died out and has been brought back by training thousands of new artisans, most of them young women.</p></article><article class="card" data-g="for-the-floor"><div class="c-head"><span class="c-group">For the floor</span><span class="tag gi">GI</span></div><h4>Gabba</h4><p>A floor rug made from old woollen blankets: washed, dyed, cut, pieced together and embroidered. Nothing goes to waste. In many homes the namda is laid on top of it.</p></article><article class="card" data-g="for-the-floor"><div class="c-head"><span class="c-group">For the floor</span><span class="tag gi">GI</span></div><h4>Wagguv</h4><p>A mat woven from reed grass gathered at the edge of the lakes, tied with rice straw. For about three hundred years it was the floor of the Kashmiri home, laid over a layer of clay: warm in winter, cool in summer. Carpets and plastic mats almost wiped it out. A few families in Srinagar still weave it.</p></article><article class="card" data-g="wood-paper-and-metal"><div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag gi">GI</span></div><h4>Papier-mâché</h4><p>Two crafts in one. First the object is built from paper pulp. Then a painter covers it in flowers, birds and gold line on a dark lacquer ground. This page borrows its colours.</p></article><article class="card" data-g="wood-paper-and-metal"><div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag gi">GI</span></div><h4>Walnut carving</h4><p>Kashmiri walnut is dense and close-grained, so it holds deep, detailed carving: chinar leaves, lotus, roses, cut in several layers.</p></article><article class="card" data-g="wood-paper-and-metal"><div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag gi">GI</span></div><h4>Khatamband</h4><p>Ceilings made from small pieces of wood locked into geometric patterns without a single nail. The lattice at the foot of this page is one.</p></article><article class="card" data-g="wood-paper-and-metal"><div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag gi">GI</span></div><h4>Shikara</h4><p>The boats of Dal Lake are themselves a registered craft, built by hand by boat-making families on the lake.</p></article><article class="card" data-g="wood-paper-and-metal"><div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag pend">Applied</span></div><h4>Copperware</h4><p>Called <span class="k">traam</span>. Samovars, plates, the trami and the tash-t-naer, hammered by hand and engraved with flowers, vines and calligraphy, a style called <span class="k">naqashi</span>. A good samovar is an heirloom.</p></article><article class="card" data-g="wood-paper-and-metal"><div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag pend">Applied</span></div><h4>Silverware</h4><p>Silversmiths in Srinagar's old city, many of them from the Zargar families, have made engraved silver for centuries: jewellery, cups, trays, boxes, Quran cases. Brides were the biggest customers, and in the 19th and 20th centuries Europeans were too. Only a few masters of the old handwork are left.</p></article><article class="card" data-g="wood-paper-and-metal"><div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag gi">GI</span></div><h4>Willow work</h4><p>Baskets and the wicker shell of the kangri. The same willow is cut into cricket bats, which are exported around the world.</p></article><article class="card wide" data-g="leather"><div class="c-head"><span class="c-group">Leather</span></div><h4>Leather</h4><p>Kashmiri leather work goes back at least to the Mughals. Workshops in the old city of Srinagar made shoes, boots, belts, bags and <span class="k">gurgabi</span>, the traditional Kashmiri leather slipper, often decorated with zalakdozi embroidery. Later came leather jackets, made to measure by local tailors. Kashmir eats a lot of mutton, so it has hides in plenty, but most are now shipped out raw to tanneries elsewhere in India, and cheap imports have hurt the local craftsmen. Many now make only bags. If you own a jacket made in Srinagar, you own something that is getting rare.</p></article></div></div><p class="key rv"><b>GI</b> marks a craft with Geographical Indication status in India: only work made in Kashmir, in the traditional way, can carry the name. For willow work the registration covers the Kashmir willow bat. <b>Applied</b> marks crafts the Handicrafts Department has put forward for GI next.</p>
+<p class="rv">Many Kashmiri crafts trace back to the 14th and 15th centuries, when artisans came from Persia and Central Asia and local sultans backed their work. Six hundred years later the old city of Srinagar is still full of workshops. In 2021 UNESCO named Srinagar a Creative City of Crafts and Folk Art. Fifteen Kashmiri crafts now carry India's Geographical Indication tag, and more are waiting.</p>
+<div class="gallery rv" data-module="gallery">
+<figure><img alt="Close view of handwoven pashmina cloth" height="1707" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Handwoven-kashmir-pashmina.jpg/1280px-Handwoven-kashmir-pashmina.jpg" width="1280"/><figcaption>Handwoven pashmina. <a href="https://commons.wikimedia.org/wiki/File:Handwoven-kashmir-pashmina.jpg">Photo: AG, CC BY-SA 4.0</a></figcaption></figure>
+<figure><img alt="A weaver knotting a carpet on a loom" height="960" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg/1280px-Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg" width="1280"/><figcaption>Knotting a carpet by hand. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg">Photo: Zatara-Iqbal, CC BY-SA 4.0</a></figcaption></figure>
+<figure><img alt="A dark papier-mâché bowl painted with gold flowers" height="839" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/19th-century_papier-m%C3%A2ch%C3%A9_bowl_from_Kashmir_02.jpg/1280px-19th-century_papier-m%C3%A2ch%C3%A9_bowl_from_Kashmir_02.jpg" width="1280"/><figcaption>Papier-mâché bowl, 19th century. <a href="https://commons.wikimedia.org/wiki/File:19th-century_papier-m%C3%A2ch%C3%A9_bowl_from_Kashmir_02.jpg">Photo: Joe Mabel, CC BY-SA 4.0</a></figcaption></figure>
+<figure><img alt="Wooden mosque doors with geometric khatamband panels" height="2392" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Mosque_doors_with_the_intricate_Kashmiri_Khatamband_pattern%2C_Anantnag.jpg/1280px-Mosque_doors_with_the_intricate_Kashmiri_Khatamband_pattern%2C_Anantnag.jpg" width="1280"/><figcaption>Khatamband on mosque doors, Anantnag. <a href="https://commons.wikimedia.org/wiki/File:Mosque_doors_with_the_intricate_Kashmiri_Khatamband_pattern,_Anantnag.jpg">Photo: ThePoeticFrame, CC BY-SA 4.0</a></figcaption></figure>
+<figure><img alt="An engraved metal Kashmiri samovar" height="1707" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Samovar_%2C_Kashmiri_style_Kashmiri_kettle_02.jpg/1280px-Samovar_%2C_Kashmiri_style_Kashmiri_kettle_02.jpg" width="1280"/><figcaption>A Kashmiri samovar. <a href="https://commons.wikimedia.org/wiki/File:Samovar_,_Kashmiri_style_Kashmiri_kettle_02.jpg">Photo: Harvinder Chandigarh, CC BY 4.0</a></figcaption></figure>
+<figure><img alt="An embroiderer stitching flowers in coloured wool" height="1707" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kashmiri-hand-embroidery-bait-ul-meeras.jpg/1280px-Kashmiri-hand-embroidery-bait-ul-meeras.jpg" width="1280"/><figcaption>An embroiderer at work in Srinagar. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri-hand-embroidery-bait-ul-meeras.jpg">Photo: Zatara-Iqbal, CC BY-SA 4.0</a></figcaption></figure>
+<figure><img alt="A silver ewer covered in fine engraved flowers, with a lion on the lid" height="1171" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Silver_ewer_from_Kashmir%2C_Doris_Duke_Foundation_for_Islamic_Art_accession_57.43.JPG/1280px-Silver_ewer_from_Kashmir%2C_Doris_Duke_Foundation_for_Islamic_Art_accession_57.43.JPG" width="1280"/><figcaption>Engraved silver ewer, around 1900. <a href="https://commons.wikimedia.org/wiki/File:Silver_ewer_from_Kashmir,_Doris_Duke_Foundation_for_Islamic_Art_accession_57.43.JPG">Photo: Hiart, CC0</a></figcaption></figure>
+<figure><img alt="A woman sitting on the ground weaving a reed mat" height="683" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/A_Woman_weaving_Wagoo.jpg" width="1024"/><figcaption>Weaving wagguv from reed. <a href="https://commons.wikimedia.org/wiki/File:A_Woman_weaving_Wagoo.jpg">Photo: Shaima alghanay, CC BY-SA 4.0</a></figcaption></figure>
+</div>
+<div class="mod rv" data-module="crafts" id="try-crafts">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">Sort the crafts</h3><p class="mod-hint">Filter by what they are made of.</p></header>
+<div class="craft-index rv">
+<div aria-label="Filter crafts" class="chips" role="group"><button aria-pressed="true" class="chip on" data-f="all" type="button">All <span>19</span></button><button aria-pressed="false" class="chip" data-f="wool-and-weaving" type="button">Wool and weaving <span>4</span></button><button aria-pressed="false" class="chip" data-f="needlework" type="button">Needlework <span>4</span></button><button aria-pressed="false" class="chip" data-f="for-the-floor" type="button">For the floor <span>3</span></button><button aria-pressed="false" class="chip" data-f="wood-paper-and-metal" type="button">Wood, paper and metal <span>7</span></button><button aria-pressed="false" class="chip" data-f="leather" type="button">Leather <span>1</span></button></div>
+<div class="cards">
+<article class="card" data-g="wool-and-weaving">
+<div class="c-head"><span class="c-group">Wool and weaving</span><span class="tag gi">GI</span></div><h4>Pashmina</h4>
+<p>Wool from the undercoat of the Changthangi goat of Ladakh, far finer than human hair. Spun by hand, mostly by women, and woven in Kashmir into shawls light enough to pull through a ring.</p></article>
+<article class="card" data-g="wool-and-weaving">
+<div class="c-head"><span class="c-group">Wool and weaving</span><span class="tag gi">GI</span></div><h4>Kani shawl</h4>
+<p>The pattern is woven in, using dozens of small wooden bobbins called <span class="k">kanis</span>. The weaver follows a written code. One shawl can take more than a year.</p></article>
+<article class="card" data-g="wool-and-weaving">
+<div class="c-head"><span class="c-group">Wool and weaving</span><span class="tag gi">GI</span></div><h4>Carpets</h4>
+<p>Hand-knotted in wool or silk. The design is written in a notation called <span class="k">talim</span> and read aloud to the weavers, knot by knot.</p></article>
+<article class="card" data-g="wool-and-weaving">
+<div class="c-head"><span class="c-group">Wool and weaving</span><span class="tag gi">GI</span></div><h4>Tweed</h4>
+<p>Thick hand-woven wool cloth for coats, jackets and winter pherans. Once what every Kashmiri wore against the cold, now mostly forgotten.</p></article>
+<article class="card wide intro" data-g="needlework"><span class="c-group">Needlework</span>
+<p>Kashmiris call embroidery <span class="k">kashidakari</span>, and it is everywhere: on shawls, pherans, curtains, rugs, even leather. Much of it is done by men, sitting in workshops in the old city, as well as by women at home. Most pieces start with a <span class="k">naqash</span>, the designer, who draws the pattern on paper, pricks holes along its lines and dusts ink through them onto the cloth.</p></article>
+<article class="card" data-g="needlework">
+<div class="c-head"><span class="c-group">Needlework</span><span class="tag gi">GI</span></div><h4>Sozni</h4>
+<p>Needle embroidery in fine silk or wool, mostly on shawls. The stitches are so small and even that a good piece looks finished on both sides. A heavily worked shawl can take a year or more.</p></article>
+<article class="card" data-g="needlework">
+<div class="c-head"><span class="c-group">Needlework</span><span class="tag pend">Applied</span></div><h4>Tilla</h4>
+<p>Embroidery in metal thread: fine copper wire coated in silver or gold, laid on the cloth and tied down with cotton. It shines and stands slightly raised. Tradition says it came from a village called Zari in Iran with Shah-e-Hamadan in the 14th century. The <span class="k">tille-daar pheran</span>, worked at the neck, chest and cuffs, is what a bride wears at her nikah and keeps for life. A hand-worked one takes two to three weeks; machine tilla now takes a day or two, and is slowly pushing the handwork out.</p></article>
+<article class="card" data-g="needlework">
+<div class="c-head"><span class="c-group">Needlework</span><span class="tag gi">GI</span></div><h4>Aari</h4>
+<p>Chain stitch made with a hooked needle, the <span class="k">aar</span>. Fast and dense, it fills whole surfaces with flowers and vines. You see it on pherans, cushions and the embroidered namda. On leather it is called <span class="k">zalakdozi</span>.</p></article>
+<article class="card" data-g="needlework">
+<div class="c-head"><span class="c-group">Needlework</span><span class="tag gi">GI</span></div><h4>Crewel</h4>
+<p>Aari in coloured wool on heavy cotton. Big flowers and leaves, for curtains, bedcovers and upholstery. Much of it is sold abroad.</p></article>
+<article class="card" data-g="for-the-floor">
+<div class="c-head"><span class="c-group">For the floor</span><span class="tag gi">GI</span></div><h4>Namda</h4>
+<p>A rug that is felted, not woven. Sheep wool is laid out, wetted with soapy water, rolled up tight and pressed until the fibres lock together. Then it is decorated, either with aari embroidery or with shapes cut from coloured felt and pressed in. It nearly died out and has been brought back by training thousands of new artisans, most of them young women.</p></article>
+<article class="card" data-g="for-the-floor">
+<div class="c-head"><span class="c-group">For the floor</span><span class="tag gi">GI</span></div><h4>Gabba</h4>
+<p>A floor rug made from old woollen blankets: washed, dyed, cut, pieced together and embroidered. Nothing goes to waste. In many homes the namda is laid on top of it.</p></article>
+<article class="card" data-g="for-the-floor">
+<div class="c-head"><span class="c-group">For the floor</span><span class="tag gi">GI</span></div><h4>Wagguv</h4>
+<p>A mat woven from reed grass gathered at the edge of the lakes, tied with rice straw. For about three hundred years it was the floor of the Kashmiri home, laid over a layer of clay: warm in winter, cool in summer. Carpets and plastic mats almost wiped it out. A few families in Srinagar still weave it.</p></article>
+<article class="card" data-g="wood-paper-and-metal">
+<div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag gi">GI</span></div><h4>Papier-mâché</h4>
+<p>Two crafts in one. First the object is built from paper pulp. Then a painter covers it in flowers, birds and gold line on a dark lacquer ground. This page borrows its colours.</p></article>
+<article class="card" data-g="wood-paper-and-metal">
+<div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag gi">GI</span></div><h4>Walnut carving</h4>
+<p>Kashmiri walnut is dense and close-grained, so it holds deep, detailed carving: chinar leaves, lotus, roses, cut in several layers.</p></article>
+<article class="card" data-g="wood-paper-and-metal">
+<div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag gi">GI</span></div><h4>Khatamband</h4>
+<p>Ceilings made from small pieces of wood locked into geometric patterns without a single nail. The lattice at the foot of this page is one.</p></article>
+<article class="card" data-g="wood-paper-and-metal">
+<div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag gi">GI</span></div><h4>Shikara</h4>
+<p>The boats of Dal Lake are themselves a registered craft, built by hand by boat-making families on the lake.</p></article>
+<article class="card" data-g="wood-paper-and-metal">
+<div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag pend">Applied</span></div><h4>Copperware</h4>
+<p>Called <span class="k">traam</span>. Samovars, plates, the trami and the tash-t-naer, hammered by hand and engraved with flowers, vines and calligraphy, a style called <span class="k">naqashi</span>. A good samovar is an heirloom.</p></article>
+<article class="card" data-g="wood-paper-and-metal">
+<div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag pend">Applied</span></div><h4>Silverware</h4>
+<p>Silversmiths in Srinagar's old city, many of them from the Zargar families, have made engraved silver for centuries: jewellery, cups, trays, boxes, Quran cases. Brides were the biggest customers, and in the 19th and 20th centuries Europeans were too. Only a few masters of the old handwork are left.</p></article>
+<article class="card" data-g="wood-paper-and-metal">
+<div class="c-head"><span class="c-group">Wood, paper and metal</span><span class="tag gi">GI</span></div><h4>Willow work</h4>
+<p>Baskets and the wicker shell of the kangri. The same willow is cut into cricket bats, which are exported around the world.</p></article>
+<article class="card wide" data-g="leather">
+<div class="c-head"><span class="c-group">Leather</span></div><h4>Leather</h4>
+<p>Kashmiri leather work goes back at least to the Mughals. Workshops in the old city of Srinagar made shoes, boots, belts, bags and <span class="k">gurgabi</span>, the traditional Kashmiri leather slipper, often decorated with zalakdozi embroidery. Later came leather jackets, made to measure by local tailors. Kashmir eats a lot of mutton, so it has hides in plenty, but most are now shipped out raw to tanneries elsewhere in India, and cheap imports have hurt the local craftsmen. Many now make only bags. If you own a jacket made in Srinagar, you own something that is getting rare.</p></article></div></div>
+</div>
+<p class="key rv"><b>GI</b> marks a craft with Geographical Indication status in India: only work made in Kashmir, in the traditional way, can carry the name. For willow work the registration covers the Kashmir willow bat. <b>Applied</b> marks crafts the Handicrafts Department has put forward for GI next.</p>
     </div>
   </div>
 </section>
-<section class="chapter" id="dress" style="--acc:#df86a3" data-n="06" data-term="Pheran" data-title="What people wear">
+<section class="chapter" id="dress" style="--acc:#df86a3" data-n="06" data-term="Pheran" data-gloss="the long gown everyone wears" data-title="What people wear">
   <div class="opener">
-    <div class="op-img" style="background-image:url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kashmiri_Pheran.jpg/1920px-Kashmiri_Pheran.jpg&quot;)" role="img" aria-label="A winter pheran"></div>
+    <div class="op-img" style="background-image:url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kashmiri_Pheran.jpg/1920px-Kashmiri_Pheran.jpg&quot;)" role="img" aria-label="A winter pheran"></div><canvas class="fx" data-fx="glint" aria-hidden="true"></canvas>
     <div class="op-shade"></div>
     <div class="op-in">
       <span class="op-n"><b>06</b> / 12 &nbsp;·&nbsp; What people wear</span>
       <p class="op-term" aria-hidden="true"><span class="ch" style="--i:0">P</span><span class="ch" style="--i:1">h</span><span class="ch" style="--i:2">e</span><span class="ch" style="--i:3">r</span><span class="ch" style="--i:4">a</span><span class="ch" style="--i:5">n</span></p>
       <span class="op-gloss"><i>Pheran</i>, the long gown everyone wears</span>
       <h2 class="op-title">One garment for the whole valley</h2>
+      <a class="op-try" href="#try-pheran"><i></i>Try it: Embroider a pheran</a>
     </div>
     <a class="op-credit" href="https://commons.wikimedia.org/wiki/File:Kashmiri_Pheran.jpg">A winter pheran. Photo: JUNGAL9992, CC BY-SA 4.0</a>
   </div>
   <div class="ch-body">
-    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">06</span><span class="a-term">Pheran</span><span class="a-gloss">the long gown everyone wears</span></div></aside>
+    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">06</span><span class="a-term">Pheran</span><span class="a-gloss">the long gown everyone wears</span><ol class="a-toc"></ol></div></aside>
     <div class="ch-main">
-      <p class="rv">The pheran is a loose gown that falls to the knee or below. Men, women and children all wear it. In winter it is thick wool and tweed, and it is cut wide for a reason: your arms go inside, and so does a pot of hot embers. More on that below.</p><p class="rv">Women's pherans are often embroidered at the neck, cuffs and hem with <span class="k">tilla</span>, gold or silver thread, and a bride's <span class="k">tille-daar pheran</span> can take weeks to finish by hand. Over it goes a shawl. The pashmina a mother gives her daughter is meant to last long enough to be given again.</p><p class="rv">Headwear tells you more. Traditional Muslim women's dress includes the <span class="k">kasaba</span>, a headdress pinned with brooches. Pandit women wore the <span class="k">taranga</span>, and married Pandit women still wear the <span class="k">dejhoor</span>, a gold ornament that hangs from the ear on a thread. Men wear skullcaps or, on formal days, a karakul cap.</p>
+<p class="rv">The pheran is a loose gown that falls to the knee or below. Men, women and children all wear it. In winter it is thick wool and tweed, and it is cut wide for a reason: your arms go inside, and so does a pot of hot embers. More on that below.</p>
+<p class="rv">Women's pherans are often embroidered at the neck, cuffs and hem with <span class="k">tilla</span>, gold or silver thread, and a bride's <span class="k">tille-daar pheran</span> can take weeks to finish by hand. Over it goes a shawl. The pashmina a mother gives her daughter is meant to last long enough to be given again.</p>
+<div class="mod rv js-only" data-module="pheran" id="try-pheran">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">Embroider a pheran</h3><p class="mod-hint">Choose the cloth, then add the tilla.</p></header>
+<div class="mod-stage"></div>
+</div>
+<p class="rv">Headwear tells you more. Traditional Muslim women's dress includes the <span class="k">kasaba</span>, a headdress pinned with brooches. Pandit women wore the <span class="k">taranga</span>, and married Pandit women still wear the <span class="k">dejhoor</span>, a gold ornament that hangs from the ear on a thread. Men wear skullcaps or, on formal days, a karakul cap.</p>
     </div>
   </div>
 </section>
-<section class="chapter" id="winter" style="--acc:#acd6e8" data-n="07" data-term="Wande" data-title="Winter">
+<section class="chapter" id="winter" style="--acc:#acd6e8" data-n="07" data-term="Wande" data-gloss="winter" data-title="Winter">
   <div class="opener">
     <div class="op-img" style="background-image:url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jamia_Masjid_in_Winter_2019.jpg/1920px-Jamia_Masjid_in_Winter_2019.jpg&quot;)" role="img" aria-label="Jamia Masjid in snow"></div><canvas class="fx" data-fx="snow" aria-hidden="true"></canvas>
     <div class="op-shade"></div>
@@ -491,58 +375,137 @@ button{font:inherit;color:inherit;cursor:pointer}
       <p class="op-term" aria-hidden="true"><span class="ch" style="--i:0">W</span><span class="ch" style="--i:1">a</span><span class="ch" style="--i:2">n</span><span class="ch" style="--i:3">d</span><span class="ch" style="--i:4">e</span></p>
       <span class="op-gloss"><i>Wande</i>, winter</span>
       <h2 class="op-title">Forty days of cold, and how people beat it</h2>
+      <a class="op-try" href="#try-kangri"><i></i>Try it: Blow on the kangri</a>
     </div>
     <a class="op-credit" href="https://commons.wikimedia.org/wiki/File:Jamia_Masjid_in_Winter_2019.jpg">Jamia Masjid in snow. Photo: S M Mukarram Jahan, CC BY-SA 4.0</a>
   </div>
   <div class="ch-body">
     <aside class="ch-aside"><div class="ch-stick"><span class="a-n">07</span><span class="a-term">Wande</span><span class="a-gloss">winter</span><ol class="a-toc"><li><a href="#winter-1">Kangri</a></li><li><a href="#winter-2">Hamam</a></li><li><a href="#winter-3">The winter kitchen</a></li></ol></div></aside>
     <div class="ch-main">
-      <p class="rv">The hardest part of winter has a name and a start date. <span class="k">Chillai Kalan</span> begins on 21 December and lasts forty days. Lakes freeze, pipes freeze, snow shuts the roads. Two shorter spells follow it, twenty days and then ten.</p><div class="chillai rv" aria-live="polite">
-  <div class="ch-top"><span class="ch-label">The cold, counted</span><span class="ch-now" id="chNow">&nbsp;</span></div>
-  <div class="ch-bar"><div class="seg s1" style="flex:40"><span>Chillai Kalan · 40 days</span></div><div class="seg s2" style="flex:20"><span>Chillai Khurd · 20</span></div><div class="seg s3" style="flex:10"><span>Bachi · 10</span></div><i class="ch-mark" id="chMark"></i></div>
-  <div class="ch-dates"><span style="left:0">21 Dec</span><span style="left:57.1%">30 Jan</span><span style="left:85.7%">19 Feb</span><span style="left:100%">28 Feb</span></div>
-</div><h3 class="eyebrow rv" id="winter-1">Kangri</h3><div class="gallery rv"><div class="g-track" tabindex="0" aria-label="Photo gallery, scroll sideways"><figure class="gi-item" style="--r:0.750"><button class="zoom" type="button" aria-label="Enlarge photo: A kangri: a clay pot in a woven willow basket"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kashmiri_Kangri_2.jpg/1280px-Kashmiri_Kangri_2.jpg" alt="A kangri: a clay pot in a woven willow basket" width="1280" height="1707" loading="lazy"></button><figcaption>A kangri. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri_Kangri_2.jpg">Photo: Koshur, CC0</a></figcaption></figure><figure class="gi-item" style="--r:1.333"><button class="zoom" type="button" aria-label="Enlarge photo: Snow-covered fields and bare trees in a village"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chewdara_Beerwah_Budgam_in_winter.jpg/1280px-Chewdara_Beerwah_Budgam_in_winter.jpg" alt="Snow-covered fields and bare trees in a village" width="1280" height="960" loading="lazy"></button><figcaption>A village in Budgam in winter. <a href="https://commons.wikimedia.org/wiki/File:Chewdara_Beerwah_Budgam_in_winter.jpg">Photo: Tajamul9, CC BY-SA 4.0</a></figcaption></figure></div><div class="g-nav"><button type="button" class="g-prev" aria-label="Previous photos">&#8592;</button><button type="button" class="g-next" aria-label="Next photos">&#8594;</button></div></div><p class="rv">A clay pot inside a woven willow basket, filled with glowing charcoal. You carry it by the handle and hold it under your pheran, against your body. It is a personal heater that needs no electricity and costs very little. Kashmiris have a saying that the kangri is to them what Laila was to Majnun. People do have favourites.</p><h3 class="eyebrow rv" id="winter-2">Hamam</h3><p class="rv">A room with a thick stone floor and a hollow space beneath it. Firewood burns below, the stone slabs soak up the heat, and the floor stays warm for hours. The family eats, talks and sleeps there. Mosques have hamams too, and in winter they fill up with people who came to pray and stayed to talk.</p><h3 class="eyebrow rv" id="winter-3">The winter kitchen</h3><p class="rv">Because roads close, people prepare. In autumn, rooftops and walls are hung with drying vegetables, <span class="k">hokh syun</span>: tomatoes, gourds, aubergines, turnips. Winter is also the season for dried and smoked fish, and for harissa at dawn.</p>
+<p class="rv">The hardest part of winter has a name and a start date. <span class="k">Chillai Kalan</span> begins on 21 December and lasts forty days. Lakes freeze, pipes freeze, snow shuts the roads. Two shorter spells follow it, twenty days and then ten.</p>
+<div aria-live="polite" class="chillai rv" data-module="chillai">
+<div class="ch-top"><span class="ch-label">The cold, counted</span><span class="ch-now" id="chNow"> </span></div>
+<div class="ch-bar">
+<div class="seg s1" style="flex:40"><span>Chillai Kalan · 40 days</span></div>
+<div class="seg s2" style="flex:20"><span>Chillai Khurd · 20</span></div>
+<div class="seg s3" style="flex:10"><span>Bachi · 10</span></div><i class="ch-mark" id="chMark"></i></div>
+<div class="ch-dates"><span style="left:0">21 Dec</span><span style="left:57.1%">30 Jan</span><span style="left:85.7%">19 Feb</span><span style="left:100%">28 Feb</span></div>
+</div>
+<h3 class="eyebrow rv" id="winter-1">Kangri</h3>
+<div class="gallery rv" data-module="gallery">
+<figure><img alt="A kangri: a clay pot in a woven willow basket" height="1707" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kashmiri_Kangri_2.jpg/1280px-Kashmiri_Kangri_2.jpg" width="1280"/><figcaption>A kangri. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri_Kangri_2.jpg">Photo: Koshur, CC0</a></figcaption></figure>
+<figure><img alt="Snow-covered fields and bare trees in a village" height="960" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chewdara_Beerwah_Budgam_in_winter.jpg/1280px-Chewdara_Beerwah_Budgam_in_winter.jpg" width="1280"/><figcaption>A village in Budgam in winter. <a href="https://commons.wikimedia.org/wiki/File:Chewdara_Beerwah_Budgam_in_winter.jpg">Photo: Tajamul9, CC BY-SA 4.0</a></figcaption></figure>
+</div>
+<p class="rv">A clay pot inside a woven willow basket, filled with glowing charcoal. You carry it by the handle and hold it under your pheran, against your body. It is a personal heater that needs no electricity and costs very little. Kashmiris have a saying that the kangri is to them what Laila was to Majnun. People do have favourites.</p>
+<div class="mod rv js-only" data-module="kangri" id="try-kangri">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">Blow on the kangri</h3><p class="mod-hint">Press and hold to wake the embers.</p></header>
+<div class="mod-stage"></div>
+</div>
+<h3 class="eyebrow rv" id="winter-2">Hamam</h3>
+<p class="rv">A room with a thick stone floor and a hollow space beneath it. Firewood burns below, the stone slabs soak up the heat, and the floor stays warm for hours. The family eats, talks and sleeps there. Mosques have hamams too, and in winter they fill up with people who came to pray and stayed to talk.</p>
+<h3 class="eyebrow rv" id="winter-3">The winter kitchen</h3>
+<p class="rv">Because roads close, people prepare. In autumn, rooftops and walls are hung with drying vegetables, <span class="k">hokh syun</span>: tomatoes, gourds, aubergines, turnips. Winter is also the season for dried and smoked fish, and for harissa at dawn.</p>
     </div>
   </div>
 </section>
-<section class="chapter" id="words" style="--acc:#93b9ee" data-n="08" data-term="Koshur" data-title="Words">
+<section class="chapter" id="words" style="--acc:#93b9ee" data-n="08" data-term="Koshur" data-gloss="the Kashmiri language" data-title="Words">
   <div class="opener">
-    <div class="op-img op-type" aria-hidden="true"><span lang="ks" dir="rtl">کٲشُر</span></div>
+    <div class="op-img op-type" aria-hidden="true"><span lang="ks" dir="rtl">کٲشُر</span></div><canvas class="fx" data-fx="letters" aria-hidden="true"></canvas>
     <div class="op-shade"></div>
     <div class="op-in">
       <span class="op-n"><b>08</b> / 12 &nbsp;·&nbsp; Words</span>
       <p class="op-term" aria-hidden="true"><span class="ch" style="--i:0">K</span><span class="ch" style="--i:1">o</span><span class="ch" style="--i:2">s</span><span class="ch" style="--i:3">h</span><span class="ch" style="--i:4">u</span><span class="ch" style="--i:5">r</span></p>
       <span class="op-gloss"><i>Koshur</i>, the Kashmiri language</span>
       <h2 class="op-title">A language of its own, and a thousand years of writing</h2>
+      <a class="op-try" href="#try-glossary"><i></i>Try it: Flip the words</a>
     </div>
     
   </div>
   <div class="ch-body">
     <aside class="ch-aside"><div class="ch-stick"><span class="a-n">08</span><span class="a-term">Koshur</span><span class="a-gloss">the Kashmiri language</span><ol class="a-toc"><li><a href="#words-1">People to look up</a></li></ol></div></aside>
     <div class="ch-main">
-      <p class="rv">Kashmiri is spoken by roughly seven million people. It is its own language, with its own sounds and grammar, and it has been written in more than one script over the centuries. Kashmir also wrote in Sanskrit and Persian, and was a centre of learning in both.</p><h3 class="eyebrow rv" id="words-1">People to look up</h3><div class="timeline rv"><ol class="tl-track" tabindex="0" aria-label="Writers through the centuries, scroll sideways"><li class="poet"><span class="p-era">10th–11th c.</span><b>Abhinavagupta</b><p>Philosopher of Kashmir Shaivism. His writing on aesthetics still shapes how Indian art is discussed.</p></li><li class="poet"><span class="p-era">12th c.</span><b>Kalhana</b><p>Wrote the Rajatarangini, a Sanskrit chronicle of Kashmir's kings and one of the earliest histories of its kind from the subcontinent.</p></li><li class="poet"><span class="p-era">14th c.</span><b>Lal Ded</b><p>A mystic whose short verses, <span class="k">vakhs</span>, are still quoted in daily speech. Hindus and Muslims both claim her.</p></li><li class="poet"><span class="p-era">14th–15th c.</span><b>Nund Rishi</b><p>Sheikh Noor-ud-Din, the saint-poet of the Rishi order. His shrine is at Charar-i-Sharief.</p></li><li class="poet"><span class="p-era">16th c.</span><b>Habba Khatoon</b><p>A village woman who became a queen. Her songs of longing are still sung.</p></li><li class="poet"><span class="p-era">20th c.</span><b>Mahjoor</b><p>Brought everyday Kashmiri into modern poetry. Most Kashmiris can sing a line of his.</p></li><li class="poet"><span class="p-era">20th–21st c.</span><b>Rehman Rahi</b><p>The first Kashmiri-language poet to win the Jnanpith, India's highest literary award.</p></li><li class="poet"><span class="p-era">1949–2001</span><b>Agha Shahid Ali</b><p>Wrote in English from America, and did more than anyone to bring the ghazal into American poetry.</p></li></ol><div class="g-nav"><button type="button" class="g-prev" aria-label="Earlier">&#8592;</button><button type="button" class="g-next" aria-label="Later">&#8594;</button></div></div>
+<p class="rv">Kashmiri is spoken by roughly seven million people. It is its own language, with its own sounds and grammar, and it has been written in more than one script over the centuries. Kashmir also wrote in Sanskrit and Persian, and was a centre of learning in both.</p>
+<h3 class="eyebrow rv" id="words-1">People to look up</h3>
+<div class="timeline rv" data-module="scroller">
+<ol aria-label="Writers through the centuries, scroll sideways" class="tl-track" tabindex="0">
+<li class="poet"><span class="p-era">10th–11th c.</span><b>Abhinavagupta</b>
+<p>Philosopher of Kashmir Shaivism. His writing on aesthetics still shapes how Indian art is discussed.</p></li>
+<li class="poet"><span class="p-era">12th c.</span><b>Kalhana</b>
+<p>Wrote the Rajatarangini, a Sanskrit chronicle of Kashmir's kings and one of the earliest histories of its kind from the subcontinent.</p></li>
+<li class="poet"><span class="p-era">14th c.</span><b>Lal Ded</b>
+<p>A mystic whose short verses, <span class="k">vakhs</span>, are still quoted in daily speech. Hindus and Muslims both claim her.</p></li>
+<li class="poet"><span class="p-era">14th–15th c.</span><b>Nund Rishi</b>
+<p>Sheikh Noor-ud-Din, the saint-poet of the Rishi order. His shrine is at Charar-i-Sharief.</p></li>
+<li class="poet"><span class="p-era">16th c.</span><b>Habba Khatoon</b>
+<p>A village woman who became a queen. Her songs of longing are still sung.</p></li>
+<li class="poet"><span class="p-era">20th c.</span><b>Mahjoor</b>
+<p>Brought everyday Kashmiri into modern poetry. Most Kashmiris can sing a line of his.</p></li>
+<li class="poet"><span class="p-era">20th–21st c.</span><b>Rehman Rahi</b>
+<p>The first Kashmiri-language poet to win the Jnanpith, India's highest literary award.</p></li>
+<li class="poet"><span class="p-era">1949–2001</span><b>Agha Shahid Ali</b>
+<p>Wrote in English from America, and did more than anyone to bring the ghazal into American poetry.</p></li></ol></div>
+
+<div class="mod rv js-only" data-module="glossary" id="try-glossary">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">Words to take with you</h3><p class="mod-hint">One from each chapter. Tap a card to turn it over.</p></header>
+<div class="mod-stage"></div>
+</div>
     </div>
   </div>
 </section>
-<section class="chapter" id="music" style="--acc:#ec7650" data-n="09" data-term="Mausiqi" data-title="Music">
+<section class="chapter" id="music" style="--acc:#ec7650" data-n="09" data-term="Mausiqi" data-gloss="music" data-title="Music">
   <div class="opener">
-    <div class="op-img" style="background-image:url(&quot;https://upload.wikimedia.org/wikipedia/commons/0/01/Rouf_Dance.jpg&quot;)" role="img" aria-label="Rouf"></div>
+    <div class="op-img" style="background-image:url(&quot;https://upload.wikimedia.org/wikipedia/commons/0/01/Rouf_Dance.jpg&quot;)" role="img" aria-label="Rouf"></div><canvas class="fx" data-fx="waves" aria-hidden="true"></canvas>
     <div class="op-shade"></div>
     <div class="op-in">
       <span class="op-n"><b>09</b> / 12 &nbsp;·&nbsp; Music</span>
       <p class="op-term" aria-hidden="true"><span class="ch" style="--i:0">M</span><span class="ch" style="--i:1">a</span><span class="ch" style="--i:2">u</span><span class="ch" style="--i:3">s</span><span class="ch" style="--i:4">i</span><span class="ch" style="--i:5">q</span><span class="ch" style="--i:6">i</span></p>
       <span class="op-gloss"><i>Mausiqi</i>, music</span>
       <h2 class="op-title">A song for every room: the shrine, the wedding, the street</h2>
+      <a class="op-try" href="#try-santoor"><i></i>Try it: Play the santoor</a>
     </div>
     <a class="op-credit" href="https://commons.wikimedia.org/wiki/File:Rouf_Dance.jpg">Rouf. Photo: Ramesh Lalwani, CC BY 2.0</a>
   </div>
   <div class="ch-body">
     <aside class="ch-aside"><div class="ch-stick"><span class="a-n">09</span><span class="a-term">Mausiqi</span><span class="a-gloss">music</span><ol class="a-toc"><li><a href="#music-1">Sufiana mausiqi, the classical music</a></li><li><a href="#music-2">The instruments</a></li><li><a href="#music-3">Folk music</a></li><li><a href="#music-4">Radio, records and the wider world</a></li></ol></div></aside>
     <div class="ch-main">
-      <p class="rv">Music in Kashmir is old and it is everywhere. In the 10th century the philosopher Abhinavagupta wrote a long commentary on Indian music and drama theory. A 12th-century king is credited with popularising <span class="k">chakri</span>, which is still sung at weddings today. Then, from the 14th and 15th centuries, Sufi saints and musicians from Persia and Central Asia brought a new classical tradition. The valley kept all of it.</p><div class="gallery rv"><div class="g-track" tabindex="0" aria-label="Photo gallery, scroll sideways"><figure class="gi-item" style="--r:0.606"><button class="zoom" type="button" aria-label="Enlarge photo: A saz-e-Kashmir: a bowed fiddle with a round metal-covered body and a long neck"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/S%C4%81z-%C4%AB-K%C4%81shm%C4%ABr_MET_DP704383.jpg/1280px-S%C4%81z-%C4%AB-K%C4%81shm%C4%ABr_MET_DP704383.jpg" alt="A saz-e-Kashmir: a bowed fiddle with a round metal-covered body and a long neck" width="1280" height="2111" loading="lazy"></button><figcaption>A saz-e-Kashmir, the bowed fiddle of Sufiana music. <a href="https://commons.wikimedia.org/wiki/File:S%C4%81z-%C4%AB-K%C4%81shm%C4%ABr_MET_DP704383.jpg">Photo: Metropolitan Museum of Art, CC0</a></figcaption></figure><figure class="gi-item" style="--r:0.677"><button class="zoom" type="button" aria-label="Enlarge photo: A carved wooden rabab with a skin-covered belly"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Rabab_ca._1885_Indian_%28north%29%2C_Metropolitan_Museum_of_Art.jpg/1280px-Rabab_ca._1885_Indian_%28north%29%2C_Metropolitan_Museum_of_Art.jpg" alt="A carved wooden rabab with a skin-covered belly" width="1280" height="1892" loading="lazy"></button><figcaption>A rabab, north India, around 1885. <a href="https://commons.wikimedia.org/wiki/File:Rabab_ca._1885_Indian_(north),_Metropolitan_Museum_of_Art.jpg">Photo: Metropolitan Museum of Art, CC0</a></figcaption></figure></div><div class="g-nav"><button type="button" class="g-prev" aria-label="Previous photos">&#8592;</button><button type="button" class="g-next" aria-label="Next photos">&#8594;</button></div></div><h3 class="eyebrow rv" id="music-1">Sufiana mausiqi, the classical music</h3><p class="rv">Sufiana is Kashmir's own classical music. It is built on <span class="k">maqams</span>, Persian melodic modes that do the job ragas do in Indian music. There are around fifty of them. The words are Sufi poetry in Persian and Kashmiri, by poets from Rumi and Hafiz to Kashmir's own.</p><p class="rv">It is performed by a small group sitting on the floor, all of them singing. The leader plays the santoor. A performance is slow, devotional and long. It was once heard at Sufi shrines and in the homes of the rich. Today only a handful of masters are left, and the people who care about it worry openly that it is dying.</p><h3 class="eyebrow rv" id="music-2">The instruments</h3><div class="santoor rv">
-  <div class="s-head"><span class="s-label">Play the santoor</span><span class="s-hint">Sweep across the strings, or tap them. A synthesized sketch of its sound, not a recording.</span></div>
-  <div class="s-board" id="santoor" role="group" aria-label="Santoor strings"></div>
-</div><div class="insts"><article class="inst rv"><h4>Santoor</h4><p>The heart of Sufiana. The Kashmiri santoor has about a hundred strings, run over twenty-five bridges, four strings to a note. It is played with two light walnut hammers called <span class="k">kalam</span>, the same word as pen.</p></article><article class="inst rv"><h4>Saz-e-Kashmir</h4><p>A bowed fiddle with a round, pot-bellied body, made in Kashmir and found almost nowhere else. Its sound is soft and nasal. Very few people can still play or string one.</p></article><article class="inst rv"><h4>Setar</h4><p>The Kashmiri long-necked lute, plucked, used in Sufiana alongside the santoor.</p></article><article class="inst rv"><h4>Wasool and dukra</h4><p>The old Kashmiri drums of the Sufiana ensemble. The tabla has mostly taken their place.</p></article><article class="inst rv"><h4>Rabab</h4><p>A short lute with a skin belly, adopted from Afghanistan centuries ago. Kashmiris now make their own, and it is the sound of chakri.</p></article><article class="inst rv"><h4>Tumbaknaer</h4><p>A clay drum shaped like a long-necked jar, with skin stretched over the wide end. The name comes from <span class="k">nore</span>, pipe, for its narrow tail. It is the drum of women's singing at weddings.</p></article><article class="inst rv"><h4>Noot</h4><p>A baked clay pitcher, drummed with the fingers. Cheap, loud and found at every folk gathering.</p></article><article class="inst rv"><h4>Swarnai</h4><p>A wooden reed pipe, Kashmir's shehnai. Its sound is considered auspicious and opens many weddings.</p></article><article class="inst rv"><h4>And more</h4><p>Sarangi, harmonium, <span class="k">chimta</span> (iron tongs with jingles) and the <span class="k">nagara</span> drum.</p></article></div><h3 class="eyebrow rv" id="music-3">Folk music</h3><ul class="rv">
+<p class="rv">Music in Kashmir is old and it is everywhere. In the 10th century the philosopher Abhinavagupta wrote a long commentary on Indian music and drama theory. A 12th-century king is credited with popularising <span class="k">chakri</span>, which is still sung at weddings today. Then, from the 14th and 15th centuries, Sufi saints and musicians from Persia and Central Asia brought a new classical tradition. The valley kept all of it.</p>
+<div class="gallery rv" data-module="gallery">
+<figure><img alt="A saz-e-Kashmir: a bowed fiddle with a round metal-covered body and a long neck" height="2111" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/S%C4%81z-%C4%AB-K%C4%81shm%C4%ABr_MET_DP704383.jpg/1280px-S%C4%81z-%C4%AB-K%C4%81shm%C4%ABr_MET_DP704383.jpg" width="1280"/><figcaption>A saz-e-Kashmir, the bowed fiddle of Sufiana music. <a href="https://commons.wikimedia.org/wiki/File:S%C4%81z-%C4%AB-K%C4%81shm%C4%ABr_MET_DP704383.jpg">Photo: Metropolitan Museum of Art, CC0</a></figcaption></figure>
+<figure><img alt="A carved wooden rabab with a skin-covered belly" height="1892" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Rabab_ca._1885_Indian_%28north%29%2C_Metropolitan_Museum_of_Art.jpg/1280px-Rabab_ca._1885_Indian_%28north%29%2C_Metropolitan_Museum_of_Art.jpg" width="1280"/><figcaption>A rabab, north India, around 1885. <a href="https://commons.wikimedia.org/wiki/File:Rabab_ca._1885_Indian_(north),_Metropolitan_Museum_of_Art.jpg">Photo: Metropolitan Museum of Art, CC0</a></figcaption></figure>
+</div>
+<h3 class="eyebrow rv" id="music-1">Sufiana mausiqi, the classical music</h3>
+<p class="rv">Sufiana is Kashmir's own classical music. It is built on <span class="k">maqams</span>, Persian melodic modes that do the job ragas do in Indian music. There are around fifty of them. The words are Sufi poetry in Persian and Kashmiri, by poets from Rumi and Hafiz to Kashmir's own.</p>
+<p class="rv">It is performed by a small group sitting on the floor, all of them singing. The leader plays the santoor. A performance is slow, devotional and long. It was once heard at Sufi shrines and in the homes of the rich. Today only a handful of masters are left, and the people who care about it worry openly that it is dying.</p>
+<h3 class="eyebrow rv" id="music-2">The instruments</h3>
+<div class="mod rv js-only" data-module="santoor" id="try-santoor">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">Play the santoor</h3><p class="mod-hint">Sweep across the strings, or tap them. A synthesized sketch of its sound, not a recording.</p></header>
+<div class="s-board" role="group" aria-label="Santoor strings"></div>
+</div>
+<div class="insts">
+<article class="inst rv"><h4>Santoor</h4>
+<p>The heart of Sufiana. The Kashmiri santoor has about a hundred strings, run over twenty-five bridges, four strings to a note. It is played with two light walnut hammers called <span class="k">kalam</span>, the same word as pen.</p></article>
+<article class="inst rv"><h4>Saz-e-Kashmir</h4>
+<p>A bowed fiddle with a round, pot-bellied body, made in Kashmir and found almost nowhere else. Its sound is soft and nasal. Very few people can still play or string one.</p></article>
+<article class="inst rv"><h4>Setar</h4>
+<p>The Kashmiri long-necked lute, plucked, used in Sufiana alongside the santoor.</p></article>
+<article class="inst rv"><h4>Wasool and dukra</h4>
+<p>The old Kashmiri drums of the Sufiana ensemble. The tabla has mostly taken their place.</p></article>
+<article class="inst rv"><h4>Rabab</h4>
+<p>A short lute with a skin belly, adopted from Afghanistan centuries ago. Kashmiris now make their own, and it is the sound of chakri.</p></article>
+<article class="inst rv"><h4>Tumbaknaer</h4>
+<p>A clay drum shaped like a long-necked jar, with skin stretched over the wide end. The name comes from <span class="k">nore</span>, pipe, for its narrow tail. It is the drum of women's singing at weddings.</p></article>
+<article class="inst rv"><h4>Noot</h4>
+<p>A baked clay pitcher, drummed with the fingers. Cheap, loud and found at every folk gathering.</p></article>
+<article class="inst rv"><h4>Swarnai</h4>
+<p>A wooden reed pipe, Kashmir's shehnai. Its sound is considered auspicious and opens many weddings.</p></article>
+<article class="inst rv"><h4>And more</h4>
+<p>Sarangi, harmonium, <span class="k">chimta</span> (iron tongs with jingles) and the <span class="k">nagara</span> drum.</p></article></div>
+<div class="mod rv js-only" data-module="drums" id="try-drums">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">Keep the beat</h3><p class="mod-hint">Tap the pads, or press A, S and D. Synthesized, not recorded.</p></header>
+<div class="mod-stage"></div>
+</div>
+<h3 class="eyebrow rv" id="music-3">Folk music</h3>
+<ul class="rv">
 <li><b>Chakri.</b> The music most Kashmiris love most. A lead singer calls and the group answers, over rabab, sarangi, harmonium, noot, tumbaknaer and chimta. Muslims and Pandits both sing it. It tells love stories like Yusuf and Zulaikha or Laila and Majnun, speeds up near the end, and finishes in a fast passage that is also called rouf.</li>
 <li><b>Wanwun.</b> Unaccompanied chanting by women at weddings, passed down by ear. There are songs for each step: the henna night, dressing the bride or groom, the departure. Muslim and Pandit families each have their own.</li>
 <li><b>Rouf.</b> Women stand in two facing rows, arms linked, and step forward and back while singing. Danced in spring, at Eid and at weddings.</li>
@@ -551,7 +514,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 <li><b>Ladishah.</b> A wandering satirist with an iron rod hung with loose rings, the <span class="k">dhukar</span>, which jingles as he sings. He makes up rhyming verses about whatever is going on: prices, floods, rulers, the neighbours. People laugh and then think. In 2020 a young woman from Srinagar became the first woman to perform it.</li>
 <li><b>Bach nagma.</b> A boy or young man in a long flowing skirt dances to Sufi songs at weddings, sometimes gracefully, sometimes for laughs.</li>
 <li><b>Bhand pather.</b> Travelling folk theatre that mixes music, legend and jokes at the expense of the powerful. Budgam's Wathoora village is known for its troupes.</li>
-</ul><h3 class="eyebrow rv" id="music-4">Radio, records and the wider world</h3><p class="rv">Radio Kashmir started in 1947 and turned singers into household names. In 1954 a former wedding singer, Raj Begum, became the first woman to sing on it. Women singing in public was not accepted then. She sang until 1986, and many Kashmiris still call her the greatest modern Kashmiri voice. A 2025 film, Songs of Paradise, tells a story inspired by her life.</p><p class="rv">The santoor left the valley in the 20th century. Shivkumar Sharma, from Jammu, made it a solo concert instrument in Indian classical music, and the 1967 album Call of the Valley took it around the world. Bhajan Sopori, of a Sopore family that has played the santoor for generations, did the same while keeping its Sufiana roots. Today young Kashmiri musicians mix folk with new sounds, and Kashmiri songs turn up in Hindi films like Haider and Raazi.</p><div class="listen rv">
+</ul>
+<h3 class="eyebrow rv" id="music-4">Radio, records and the wider world</h3>
+<p class="rv">Radio Kashmir started in 1947 and turned singers into household names. In 1954 a former wedding singer, Raj Begum, became the first woman to sing on it. Women singing in public was not accepted then. She sang until 1986, and many Kashmiris still call her the greatest modern Kashmiri voice. A 2025 film, Songs of Paradise, tells a story inspired by her life.</p>
+<p class="rv">The santoor left the valley in the 20th century. Shivkumar Sharma, from Jammu, made it a solo concert instrument in Indian classical music, and the 1967 album Call of the Valley took it around the world. Bhajan Sopori, of a Sopore family that has played the santoor for generations, did the same while keeping its Sufiana roots. Today young Kashmiri musicians mix folk with new sounds, and Kashmiri songs turn up in Hindi films like Haider and Raazi.</p>
+<div class="listen rv">
 <h3>Where to start listening</h3>
 <ul>
 <li><b>Raj Begum</b>: any of her Radio Kashmir songs</li>
@@ -563,22 +530,33 @@ button{font:inherit;color:inherit;cursor:pointer}
     </div>
   </div>
 </section>
-<section class="chapter" id="buildings" style="--acc:#cc9c69" data-n="10" data-term="Taq" data-title="Buildings">
+<section class="chapter" id="buildings" style="--acc:#cc9c69" data-n="10" data-term="Taq" data-gloss="a way of building that survives earthquakes" data-title="Buildings">
   <div class="opener">
-    <div class="op-img" style="background-image:url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Shah-e-Hamadan_Masjid_Srinagar_01.jpg/1920px-Shah-e-Hamadan_Masjid_Srinagar_01.jpg&quot;)" role="img" aria-label="Khanqah-e-Moula"></div>
+    <div class="op-img" style="background-image:url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Shah-e-Hamadan_Masjid_Srinagar_01.jpg/1920px-Shah-e-Hamadan_Masjid_Srinagar_01.jpg&quot;)" role="img" aria-label="Khanqah-e-Moula"></div><canvas class="fx" data-fx="motes" aria-hidden="true"></canvas>
     <div class="op-shade"></div>
     <div class="op-in">
       <span class="op-n"><b>10</b> / 12 &nbsp;·&nbsp; Buildings</span>
       <p class="op-term" aria-hidden="true"><span class="ch" style="--i:0">T</span><span class="ch" style="--i:1">a</span><span class="ch" style="--i:2">q</span></p>
       <span class="op-gloss"><i>Taq</i>, a way of building that survives earthquakes</span>
       <h2 class="op-title">Wooden mosques, stone temples, houses that flex</h2>
+      <a class="op-try" href="#try-taq"><i></i>Try it: Shake a taq wall</a>
     </div>
     <a class="op-credit" href="https://commons.wikimedia.org/wiki/File:Shah-e-Hamadan_Masjid_Srinagar_01.jpg">Khanqah-e-Moula. Photo: Deepank Ranka, CC BY-SA 4.0</a>
   </div>
   <div class="ch-body">
-    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">10</span><span class="a-term">Taq</span><span class="a-gloss">a way of building that survives earthquakes</span></div></aside>
+    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">10</span><span class="a-term">Taq</span><span class="a-gloss">a way of building that survives earthquakes</span><ol class="a-toc"></ol></div></aside>
     <div class="ch-main">
-      <p class="rv">Kashmir is earthquake country, and its builders worked that out long ago. Old Srinagar houses use <span class="k">taq</span> and <span class="k">dhajji dewari</span>: brick or stone walls laced with horizontal timber, so the building moves in a quake and stays standing. Engineers still study them.</p><div class="gallery rv"><div class="g-track" tabindex="0" aria-label="Photo gallery, scroll sideways"><figure class="gi-item" style="--r:1.333"><button class="zoom" type="button" aria-label="Enlarge photo: Stone ruins of the Martand Sun Temple"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Martand_Sun_Temple_Central_shrine_%286133772365%29.jpg/1280px-Martand_Sun_Temple_Central_shrine_%286133772365%29.jpg" alt="Stone ruins of the Martand Sun Temple" width="1280" height="960" loading="lazy"></button><figcaption>Martand Sun Temple. <a href="https://commons.wikimedia.org/wiki/File:Martand_Sun_Temple_Central_shrine_(6133772365).jpg">Photo: Varun Shiv Kapur, CC BY 2.0</a></figcaption></figure><figure class="gi-item" style="--r:3.176"><button class="zoom" type="button" aria-label="Enlarge photo: The long brick facade of Jamia Masjid with pagoda-like spires"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Jami_Masjid_eastern_facade_%286133561003%29.jpg/1280px-Jami_Masjid_eastern_facade_%286133561003%29.jpg" alt="The long brick facade of Jamia Masjid with pagoda-like spires" width="1280" height="403" loading="lazy"></button><figcaption>Jamia Masjid, Srinagar. <a href="https://commons.wikimedia.org/wiki/File:Jami_Masjid_eastern_facade_(6133561003).jpg">Photo: Varun Shiv Kapur, CC BY 2.0</a></figcaption></figure><figure class="gi-item" style="--r:1.494"><button class="zoom" type="button" aria-label="Enlarge photo: Carved wooden houseboats reflected in Dal Lake"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Houseboat-_Dal_Lake%2C_srinagar_Kashmir.JPG/1280px-Houseboat-_Dal_Lake%2C_srinagar_Kashmir.JPG" alt="Carved wooden houseboats reflected in Dal Lake" width="1280" height="857" loading="lazy"></button><figcaption>Houseboats on Dal Lake. <a href="https://commons.wikimedia.org/wiki/File:Houseboat-_Dal_Lake,_srinagar_Kashmir.JPG">Photo: Basharat Shah, CC BY 2.0</a></figcaption></figure></div><div class="g-nav"><button type="button" class="g-prev" aria-label="Previous photos">&#8592;</button><button type="button" class="g-next" aria-label="Next photos">&#8594;</button></div></div><ul class="numbered">
+<p class="rv">Kashmir is earthquake country, and its builders worked that out long ago. Old Srinagar houses use <span class="k">taq</span> and <span class="k">dhajji dewari</span>: brick or stone walls laced with horizontal timber, so the building moves in a quake and stays standing. Engineers still study them.</p>
+<div class="gallery rv" data-module="gallery">
+<figure><img alt="Stone ruins of the Martand Sun Temple" height="960" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Martand_Sun_Temple_Central_shrine_%286133772365%29.jpg/1280px-Martand_Sun_Temple_Central_shrine_%286133772365%29.jpg" width="1280"/><figcaption>Martand Sun Temple. <a href="https://commons.wikimedia.org/wiki/File:Martand_Sun_Temple_Central_shrine_(6133772365).jpg">Photo: Varun Shiv Kapur, CC BY 2.0</a></figcaption></figure>
+<figure><img alt="The long brick facade of Jamia Masjid with pagoda-like spires" height="403" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Jami_Masjid_eastern_facade_%286133561003%29.jpg/1280px-Jami_Masjid_eastern_facade_%286133561003%29.jpg" width="1280"/><figcaption>Jamia Masjid, Srinagar. <a href="https://commons.wikimedia.org/wiki/File:Jami_Masjid_eastern_facade_(6133561003).jpg">Photo: Varun Shiv Kapur, CC BY 2.0</a></figcaption></figure>
+<figure><img alt="Carved wooden houseboats reflected in Dal Lake" height="857" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Houseboat-_Dal_Lake%2C_srinagar_Kashmir.JPG/1280px-Houseboat-_Dal_Lake%2C_srinagar_Kashmir.JPG" width="1280"/><figcaption>Houseboats on Dal Lake. <a href="https://commons.wikimedia.org/wiki/File:Houseboat-_Dal_Lake,_srinagar_Kashmir.JPG">Photo: Basharat Shah, CC BY 2.0</a></figcaption></figure>
+</div>
+<div class="mod rv js-only" data-module="taq" id="try-taq">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">Shake a taq wall</h3><p class="mod-hint">Timber bands let the wall move without coming apart.</p></header>
+<div class="mod-stage"></div>
+</div>
+<ul class="numbered">
 <li><b>Khanqah-e-Moula.</b> A wooden shrine on the Jhelum, first built in the 1390s. Carved outside, painted papier-mâché inside.</li>
 <li><b>Jamia Masjid, Srinagar.</b> A courtyard mosque held up by hundreds of whole deodar trunks, with pagoda-like spires in place of domes.</li>
 <li><b>Martand Sun Temple.</b> Stone ruins from the 8th century on a plateau facing the mountains. A reminder of how old the valley's building tradition is.</li>
@@ -589,22 +567,41 @@ button{font:inherit;color:inherit;cursor:pointer}
     </div>
   </div>
 </section>
-<section class="chapter" id="neighbours" style="--acc:#d8b25e" data-n="11" data-term="Hamsaye" data-title="The neighbourhood">
+<section class="chapter" id="neighbours" style="--acc:#d8b25e" data-n="11" data-term="Hamsaye" data-gloss="neighbours" data-title="The neighbourhood">
   <div class="opener">
-    <div class="op-img" style="background-image:url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Traditional_Kashmiri_Baker%27s_Oven.jpg/1920px-Traditional_Kashmiri_Baker%27s_Oven.jpg&quot;)" role="img" aria-label="Inside a kandur&#x27;s oven"></div>
+    <div class="op-img" style="background-image:url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Traditional_Kashmiri_Baker%27s_Oven.jpg/1920px-Traditional_Kashmiri_Baker%27s_Oven.jpg&quot;)" role="img" aria-label="Inside a kandur&#x27;s oven"></div><canvas class="fx" data-fx="embers" aria-hidden="true"></canvas>
     <div class="op-shade"></div>
     <div class="op-in">
       <span class="op-n"><b>11</b> / 12 &nbsp;·&nbsp; The neighbourhood</span>
       <p class="op-term" aria-hidden="true"><span class="ch" style="--i:0">H</span><span class="ch" style="--i:1">a</span><span class="ch" style="--i:2">m</span><span class="ch" style="--i:3">s</span><span class="ch" style="--i:4">a</span><span class="ch" style="--i:5">y</span><span class="ch" style="--i:6">e</span></p>
       <span class="op-gloss"><i>Hamsaye</i>, neighbours</span>
       <h2 class="op-title">The best thing Kashmir makes is <em>the neighbourhood</em></h2>
+      <a class="op-try" href="#try-mohalla"><i></i>Try it: Walk the mohalla</a>
     </div>
     <a class="op-credit" href="https://commons.wikimedia.org/wiki/File:Traditional_Kashmiri_Baker%27s_Oven.jpg">Inside a kandur&#x27;s oven. Photo: TheAutumnal, CC BY-SA 4.0</a>
   </div>
   <div class="ch-body">
-    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">11</span><span class="a-term">Hamsaye</span><span class="a-gloss">neighbours</span></div></aside>
+    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">11</span><span class="a-term">Hamsaye</span><span class="a-gloss">neighbours</span><ol class="a-toc"></ol></div></aside>
     <div class="ch-main">
-      <p class="rv">Shawls and saffron can be exported. This can't. In a Kashmiri <span class="k">mohalla</span>, people know each other. They know whose son has an exam this week, whose mother is unwell, and who has guests coming. Then they act on it.</p><div class="ways"><div class="way rv"><span class="w-n">01</span><b>The baker's shop</b><p>Every neighbourhood has a kandur. People queue there at dawn for bread, and by the time they leave they know everything that happened overnight.</p></div><div class="way rv"><span class="w-n">02</span><b>Weddings belong to the street</b><p>Neighbours give up rooms for guests, lend what's needed and help serve. The women gather and sing wanwun late into the night.</p></div><div class="way rv"><span class="w-n">03</span><b>Nobody grieves alone</b><p>When someone dies, the family does not cook. Neighbours and relatives bring every meal for the first days and sit with them.</p></div><div class="way rv"><span class="w-n">04</span><b>Visiting is the rule</b><p>You visit for Eid, a birth, an illness, a new house, a return from pilgrimage, exam results. No invitation needed. Tea arrives before anyone asks why you came.</p></div><div class="way rv"><span class="w-n">05</span><b>Food crosses the wall</b><p>Good news means <span class="k">tahar</span>, yellow rice, sent to the houses around you. On Herath, Pandit families share soaked walnuts with their neighbours.</p></div><div class="way rv"><span class="w-n">06</span><b>One plate</b><p>At a wazwan, four people share a trami. Rich or poor, cousin or stranger. It is hard to stay distant from someone you have eaten with like that.</p></div></div><div class="why rv">
+<p class="rv">Shawls and saffron can be exported. This can't. In a Kashmiri <span class="k">mohalla</span>, people know each other. They know whose son has an exam this week, whose mother is unwell, and who has guests coming. Then they act on it.</p>
+<div class="mod rv" data-module="mohalla" id="try-mohalla">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">Walk the mohalla</h3><p class="mod-hint">Six houses, six habits. Pick a door.</p></header>
+<div class="mod-stage"></div>
+<div class="ways">
+<div class="way rv"><span class="w-n">01</span><b>The baker's shop</b>
+<p>Every neighbourhood has a kandur. People queue there at dawn for bread, and by the time they leave they know everything that happened overnight.</p></div>
+<div class="way rv"><span class="w-n">02</span><b>Weddings belong to the street</b>
+<p>Neighbours give up rooms for guests, lend what's needed and help serve. The women gather and sing wanwun late into the night.</p></div>
+<div class="way rv"><span class="w-n">03</span><b>Nobody grieves alone</b>
+<p>When someone dies, the family does not cook. Neighbours and relatives bring every meal for the first days and sit with them.</p></div>
+<div class="way rv"><span class="w-n">04</span><b>Visiting is the rule</b>
+<p>You visit for Eid, a birth, an illness, a new house, a return from pilgrimage, exam results. No invitation needed. Tea arrives before anyone asks why you came.</p></div>
+<div class="way rv"><span class="w-n">05</span><b>Food crosses the wall</b>
+<p>Good news means <span class="k">tahar</span>, yellow rice, sent to the houses around you. On Herath, Pandit families share soaked walnuts with their neighbours.</p></div>
+<div class="way rv"><span class="w-n">06</span><b>One plate</b>
+<p>At a wazwan, four people share a trami. Rich or poor, cousin or stranger. It is hard to stay distant from someone you have eaten with like that.</p></div></div>
+</div>
+<div class="why rv">
 <h3>Why this matters outside Kashmir</h3>
 <p>Many countries now treat loneliness as a public health problem and spend money trying to fix it. A mohalla handles much of it with no programme at all. Old people are not left alone. Children grow up with a street full of adults looking out for them. A family in trouble has help at the door before it asks.</p>
 <p>The price is privacy. Everyone knows your business, and has opinions about it. Most Kashmiris will tell you it's a fair trade.</p>
@@ -613,44 +610,52 @@ button{font:inherit;color:inherit;cursor:pointer}
     </div>
   </div>
 </section>
-<section class="chapter" id="year" style="--acc:#b9d67f" data-n="12" data-term="Wari" data-title="A year in Kashmir">
+<section class="chapter" id="year" style="--acc:#b9d67f" data-n="12" data-term="Wari" data-gloss="a year" data-title="A year in Kashmir">
   <div class="opener">
-    <div class="op-img" style="background-image:url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Indira_Gandhi_Memorial_Tulip_Garden%2C_Srinagar.jpg/1920px-Indira_Gandhi_Memorial_Tulip_Garden%2C_Srinagar.jpg&quot;)" role="img" aria-label="Tulip garden, Srinagar"></div>
+    <div class="op-img" style="background-image:url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Indira_Gandhi_Memorial_Tulip_Garden%2C_Srinagar.jpg/1920px-Indira_Gandhi_Memorial_Tulip_Garden%2C_Srinagar.jpg&quot;)" role="img" aria-label="Tulip garden, Srinagar"></div><canvas class="fx" data-fx="season" aria-hidden="true"></canvas>
     <div class="op-shade"></div>
     <div class="op-in">
       <span class="op-n"><b>12</b> / 12 &nbsp;·&nbsp; A year in Kashmir</span>
       <p class="op-term" aria-hidden="true"><span class="ch" style="--i:0">W</span><span class="ch" style="--i:1">a</span><span class="ch" style="--i:2">r</span><span class="ch" style="--i:3">i</span></p>
       <span class="op-gloss"><i>Wari</i>, a year</span>
       <h2 class="op-title">A year in Kashmir, month by month</h2>
+      <a class="op-try" href="#try-wheel"><i></i>Try it: Turn the year</a>
     </div>
     <a class="op-credit" href="https://commons.wikimedia.org/wiki/File:Indira_Gandhi_Memorial_Tulip_Garden,_Srinagar.jpg">Tulip garden, Srinagar. Photo: JyotiPN, CC BY-SA 4.0</a>
   </div>
   <div class="ch-body">
-    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">12</span><span class="a-term">Wari</span><span class="a-gloss">a year</span></div></aside>
+    <aside class="ch-aside"><div class="ch-stick"><span class="a-n">12</span><span class="a-term">Wari</span><span class="a-gloss">a year</span><ol class="a-toc"></ol></div></aside>
     <div class="ch-main">
-      <div class="gallery rv"><div class="g-track" tabindex="0" aria-label="Photo gallery, scroll sideways"><figure class="gi-item" style="--r:0.748"><button class="zoom" type="button" aria-label="Enlarge photo: Yellow mustard fields under mountains"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mustard_fields_in_bloom%2C_Verinag%2C_Kashmir.jpg/1280px-Mustard_fields_in_bloom%2C_Verinag%2C_Kashmir.jpg" alt="Yellow mustard fields under mountains" width="1280" height="1711" loading="lazy"></button><figcaption>Spring: mustard in bloom at Verinag. <a href="https://commons.wikimedia.org/wiki/File:Mustard_fields_in_bloom,_Verinag,_Kashmir.jpg">Photo: ThePoeticFrame, CC BY-SA 4.0</a></figcaption></figure></div><div class="g-nav"><button type="button" class="g-prev" aria-label="Previous photos">&#8592;</button><button type="button" class="g-next" aria-label="Next photos">&#8594;</button></div></div><div class="wheel-wrap rv">
-  <div class="wheel"><svg viewBox="-200 -200 400 400" role="img" aria-label="The Kashmiri year as a wheel of twelve months, coloured by season"><path class="arc" data-i="0" d="M-46.0,-184.4 A190,190 0 0 1 46.0,-184.4 L36.3,-145.5 A150,150 0 0 0 -36.3,-145.5Z" fill="#acd6e8"/><path class="arc" data-i="1" d="M52.4,-182.6 A190,190 0 0 1 132.0,-136.7 L104.2,-107.9 A150,150 0 0 0 41.3,-144.2Z" fill="#acd6e8"/><path class="arc" data-i="2" d="M136.7,-132.0 A190,190 0 0 1 182.6,-52.4 L144.2,-41.3 A150,150 0 0 0 107.9,-104.2Z" fill="#df86a3"/><path class="arc" data-i="3" d="M184.4,-46.0 A190,190 0 0 1 184.4,46.0 L145.5,36.3 A150,150 0 0 0 145.5,-36.3Z" fill="#df86a3"/><path class="arc" data-i="4" d="M182.6,52.4 A190,190 0 0 1 136.7,132.0 L107.9,104.2 A150,150 0 0 0 144.2,41.3Z" fill="#df86a3"/><path class="arc" data-i="5" d="M132.0,136.7 A190,190 0 0 1 52.4,182.6 L41.3,144.2 A150,150 0 0 0 104.2,107.9Z" fill="#86b5a3"/><path class="arc" data-i="6" d="M46.0,184.4 A190,190 0 0 1 -46.0,184.4 L-36.3,145.5 A150,150 0 0 0 36.3,145.5Z" fill="#86b5a3"/><path class="arc" data-i="7" d="M-52.4,182.6 A190,190 0 0 1 -132.0,136.7 L-104.2,107.9 A150,150 0 0 0 -41.3,144.2Z" fill="#86b5a3"/><path class="arc" data-i="8" d="M-136.7,132.0 A190,190 0 0 1 -182.6,52.4 L-144.2,41.3 A150,150 0 0 0 -107.9,104.2Z" fill="#e4603f"/><path class="arc" data-i="9" d="M-184.4,46.0 A190,190 0 0 1 -184.4,-46.0 L-145.5,-36.3 A150,150 0 0 0 -145.5,36.3Z" fill="#e4603f"/><path class="arc" data-i="10" d="M-182.6,-52.4 A190,190 0 0 1 -136.7,-132.0 L-107.9,-104.2 A150,150 0 0 0 -144.2,-41.3Z" fill="#e4603f"/><path class="arc" data-i="11" d="M-132.0,-136.7 A190,190 0 0 1 -52.4,-182.6 L-41.3,-144.2 A150,150 0 0 0 -104.2,-107.9Z" fill="#acd6e8"/><text class="arc-l" data-i="0" x="0.0" y="-166.0">Jan</text><text class="arc-l" data-i="1" x="85.0" y="-143.2">Feb</text><text class="arc-l" data-i="2" x="147.2" y="-81.0">Mar</text><text class="arc-l" data-i="3" x="170.0" y="4.0">Apr</text><text class="arc-l" data-i="4" x="147.2" y="89.0">May</text><text class="arc-l" data-i="5" x="85.0" y="151.2">Jun</text><text class="arc-l" data-i="6" x="0.0" y="174.0">Jul</text><text class="arc-l" data-i="7" x="-85.0" y="151.2">Aug</text><text class="arc-l" data-i="8" x="-147.2" y="89.0">Sep</text><text class="arc-l" data-i="9" x="-170.0" y="4.0">Oct</text><text class="arc-l" data-i="10" x="-147.2" y="-81.0">Nov</text><text class="arc-l" data-i="11" x="-85.0" y="-143.2">Dec</text><circle r="140" class="hub"/></svg>
-    <div class="w-center"><span class="w-season" id="wSeason">Wande</span><b class="w-month" id="wMonth">January</b><p class="w-text" id="wText"></p></div></div>
-  <ol class="months-list"><li><button type="button" class="mo" data-i="0" style="--s:#acd6e8"><span class="mo-s">Wande</span><b>January</b><span class="mo-t">Chillai Kalan. Deep snow, frozen lakes, harissa at dawn.</span></button></li><li><button type="button" class="mo" data-i="1" style="--s:#acd6e8"><span class="mo-s">Wande</span><b>February</b><span class="mo-t">Herath, the Pandit festival of Shivratri. The cold starts to ease.</span></button></li><li><button type="button" class="mo" data-i="2" style="--s:#df86a3"><span class="mo-s">Sonth</span><b>March</b><span class="mo-t">Almond blossom at Badamwari. Nowruz and Navreh mark new years.</span></button></li><li><button type="button" class="mo" data-i="3" style="--s:#df86a3"><span class="mo-s">Sonth</span><b>April</b><span class="mo-t">The tulip garden opens in Srinagar. Mustard fields turn yellow.</span></button></li><li><button type="button" class="mo" data-i="4" style="--s:#df86a3"><span class="mo-s">Sonth</span><b>May</b><span class="mo-t">First cherries and strawberries. Paddy fields are flooded and planted.</span></button></li><li><button type="button" class="mo" data-i="5" style="--s:#86b5a3"><span class="mo-s">Retkol</span><b>June</b><span class="mo-t">High meadows open. Herders walk their flocks up to summer pasture.</span></button></li><li><button type="button" class="mo" data-i="6" style="--s:#86b5a3"><span class="mo-s">Retkol</span><b>July</b><span class="mo-t">Lotus in bloom on Dal and Wular. Long evenings on the water.</span></button></li><li><button type="button" class="mo" data-i="7" style="--s:#86b5a3"><span class="mo-s">Retkol</span><b>August</b><span class="mo-t">Pears and plums. The valley at its greenest.</span></button></li><li><button type="button" class="mo" data-i="8" style="--s:#e4603f"><span class="mo-s">Harud</span><b>September</b><span class="mo-t">Rice is cut. Walnuts are knocked from the trees. Apples begin.</span></button></li><li><button type="button" class="mo" data-i="9" style="--s:#e4603f"><span class="mo-s">Harud</span><b>October</b><span class="mo-t">Apple harvest in full. Chinars go red. Saffron fields start to flower.</span></button></li><li><button type="button" class="mo" data-i="10" style="--s:#e4603f"><span class="mo-s">Harud</span><b>November</b><span class="mo-t">The last saffron is picked. Vegetables hang out to dry for winter.</span></button></li><li><button type="button" class="mo" data-i="11" style="--s:#acd6e8"><span class="mo-s">Wande</span><b>December</b><span class="mo-t">Kangris come out. On the 21st, Chillai Kalan begins again.</span></button></li></ol>
-</div><p class="key">Eid, Ramadan and other Islamic dates follow the lunar calendar, so they move through these months from year to year.</p>
+<div class="gallery rv" data-module="gallery">
+<figure><img alt="Yellow mustard fields under mountains" height="1711" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mustard_fields_in_bloom%2C_Verinag%2C_Kashmir.jpg/1280px-Mustard_fields_in_bloom%2C_Verinag%2C_Kashmir.jpg" width="1280"/><figcaption>Spring: mustard in bloom at Verinag. <a href="https://commons.wikimedia.org/wiki/File:Mustard_fields_in_bloom,_Verinag,_Kashmir.jpg">Photo: ThePoeticFrame, CC BY-SA 4.0</a></figcaption></figure>
+</div>
+<div class="mod rv" data-module="wheel" id="try-wheel">
+<header class="mod-h"><span class="mod-k">Try it</span><h3 class="mod-t">Turn the year</h3><p class="mod-hint">Pick a month on the wheel or in the list.</p></header>
+<div class="wheel-wrap rv">
+<div class="wheel"><svg aria-label="The Kashmiri year as a wheel of twelve months, coloured by season" role="img" viewbox="-200 -200 400 400"><path class="arc" d="M-46.0,-184.4 A190,190 0 0 1 46.0,-184.4 L36.3,-145.5 A150,150 0 0 0 -36.3,-145.5Z" data-i="0" fill="#acd6e8"></path><path class="arc" d="M52.4,-182.6 A190,190 0 0 1 132.0,-136.7 L104.2,-107.9 A150,150 0 0 0 41.3,-144.2Z" data-i="1" fill="#acd6e8"></path><path class="arc" d="M136.7,-132.0 A190,190 0 0 1 182.6,-52.4 L144.2,-41.3 A150,150 0 0 0 107.9,-104.2Z" data-i="2" fill="#df86a3"></path><path class="arc" d="M184.4,-46.0 A190,190 0 0 1 184.4,46.0 L145.5,36.3 A150,150 0 0 0 145.5,-36.3Z" data-i="3" fill="#df86a3"></path><path class="arc" d="M182.6,52.4 A190,190 0 0 1 136.7,132.0 L107.9,104.2 A150,150 0 0 0 144.2,41.3Z" data-i="4" fill="#df86a3"></path><path class="arc" d="M132.0,136.7 A190,190 0 0 1 52.4,182.6 L41.3,144.2 A150,150 0 0 0 104.2,107.9Z" data-i="5" fill="#86b5a3"></path><path class="arc" d="M46.0,184.4 A190,190 0 0 1 -46.0,184.4 L-36.3,145.5 A150,150 0 0 0 36.3,145.5Z" data-i="6" fill="#86b5a3"></path><path class="arc" d="M-52.4,182.6 A190,190 0 0 1 -132.0,136.7 L-104.2,107.9 A150,150 0 0 0 -41.3,144.2Z" data-i="7" fill="#86b5a3"></path><path class="arc" d="M-136.7,132.0 A190,190 0 0 1 -182.6,52.4 L-144.2,41.3 A150,150 0 0 0 -107.9,104.2Z" data-i="8" fill="#e4603f"></path><path class="arc" d="M-184.4,46.0 A190,190 0 0 1 -184.4,-46.0 L-145.5,-36.3 A150,150 0 0 0 -145.5,36.3Z" data-i="9" fill="#e4603f"></path><path class="arc" d="M-182.6,-52.4 A190,190 0 0 1 -136.7,-132.0 L-107.9,-104.2 A150,150 0 0 0 -144.2,-41.3Z" data-i="10" fill="#e4603f"></path><path class="arc" d="M-132.0,-136.7 A190,190 0 0 1 -52.4,-182.6 L-41.3,-144.2 A150,150 0 0 0 -104.2,-107.9Z" data-i="11" fill="#acd6e8"></path><text class="arc-l" data-i="0" x="0.0" y="-166.0">Jan</text><text class="arc-l" data-i="1" x="85.0" y="-143.2">Feb</text><text class="arc-l" data-i="2" x="147.2" y="-81.0">Mar</text><text class="arc-l" data-i="3" x="170.0" y="4.0">Apr</text><text class="arc-l" data-i="4" x="147.2" y="89.0">May</text><text class="arc-l" data-i="5" x="85.0" y="151.2">Jun</text><text class="arc-l" data-i="6" x="0.0" y="174.0">Jul</text><text class="arc-l" data-i="7" x="-85.0" y="151.2">Aug</text><text class="arc-l" data-i="8" x="-147.2" y="89.0">Sep</text><text class="arc-l" data-i="9" x="-170.0" y="4.0">Oct</text><text class="arc-l" data-i="10" x="-147.2" y="-81.0">Nov</text><text class="arc-l" data-i="11" x="-85.0" y="-143.2">Dec</text><circle class="hub" r="140"></circle></svg>
+<div class="w-center"><span class="w-season" id="wSeason">Wande</span><b class="w-month" id="wMonth">January</b>
+<p class="w-text" id="wText"></p></div></div>
+<ol class="months-list">
+<li><button class="mo" data-i="0" style="--s:#acd6e8" type="button"><span class="mo-s">Wande</span><b>January</b><span class="mo-t">Chillai Kalan. Deep snow, frozen lakes, harissa at dawn.</span></button></li>
+<li><button class="mo" data-i="1" style="--s:#acd6e8" type="button"><span class="mo-s">Wande</span><b>February</b><span class="mo-t">Herath, the Pandit festival of Shivratri. The cold starts to ease.</span></button></li>
+<li><button class="mo" data-i="2" style="--s:#df86a3" type="button"><span class="mo-s">Sonth</span><b>March</b><span class="mo-t">Almond blossom at Badamwari. Nowruz and Navreh mark new years.</span></button></li>
+<li><button class="mo" data-i="3" style="--s:#df86a3" type="button"><span class="mo-s">Sonth</span><b>April</b><span class="mo-t">The tulip garden opens in Srinagar. Mustard fields turn yellow.</span></button></li>
+<li><button class="mo" data-i="4" style="--s:#df86a3" type="button"><span class="mo-s">Sonth</span><b>May</b><span class="mo-t">First cherries and strawberries. Paddy fields are flooded and planted.</span></button></li>
+<li><button class="mo" data-i="5" style="--s:#86b5a3" type="button"><span class="mo-s">Retkol</span><b>June</b><span class="mo-t">High meadows open. Herders walk their flocks up to summer pasture.</span></button></li>
+<li><button class="mo" data-i="6" style="--s:#86b5a3" type="button"><span class="mo-s">Retkol</span><b>July</b><span class="mo-t">Lotus in bloom on Dal and Wular. Long evenings on the water.</span></button></li>
+<li><button class="mo" data-i="7" style="--s:#86b5a3" type="button"><span class="mo-s">Retkol</span><b>August</b><span class="mo-t">Pears and plums. The valley at its greenest.</span></button></li>
+<li><button class="mo" data-i="8" style="--s:#e4603f" type="button"><span class="mo-s">Harud</span><b>September</b><span class="mo-t">Rice is cut. Walnuts are knocked from the trees. Apples begin.</span></button></li>
+<li><button class="mo" data-i="9" style="--s:#e4603f" type="button"><span class="mo-s">Harud</span><b>October</b><span class="mo-t">Apple harvest in full. Chinars go red. Saffron fields start to flower.</span></button></li>
+<li><button class="mo" data-i="10" style="--s:#e4603f" type="button"><span class="mo-s">Harud</span><b>November</b><span class="mo-t">The last saffron is picked. Vegetables hang out to dry for winter.</span></button></li>
+<li><button class="mo" data-i="11" style="--s:#acd6e8" type="button"><span class="mo-s">Wande</span><b>December</b><span class="mo-t">Kangris come out. On the 21st, Chillai Kalan begins again.</span></button></li></ol>
+</div>
+</div>
+<p class="key">Eid, Ramadan and other Islamic dates follow the lunar calendar, so they move through these months from year to year.</p>
     </div>
   </div>
 </section>
 </main>
 
-<style>
-.foot{position:relative;padding:clamp(4rem,10vw,7rem) clamp(1rem,6vw,5rem) 2.5rem;border-top:1px solid var(--line);overflow:hidden;isolation:isolate;background:var(--night)}
-.foot::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23d8b25e' stroke-width='1'%3E%3Crect x='28' y='28' width='40' height='40'/%3E%3Crect x='28' y='28' width='40' height='40' transform='rotate(45 48 48)'/%3E%3Cpath d='M48 0v19.7M48 76.3V96M0 48h19.7M76.3 48H96M0 14L14 0M82 0l14 14M0 82l14 14M82 96l14-14M7 7l21 21M89 7L68 28M7 89l21-21M89 89L68 68'/%3E%3C/g%3E%3C/svg%3E");-webkit-mask-image:linear-gradient(90deg,transparent,#000);mask-image:linear-gradient(90deg,transparent,#000)}
-.f-big{font:italic 400 clamp(3rem,10vw,9rem)/.95 var(--display);color:var(--ivory);letter-spacing:-.02em;margin-bottom:clamp(2rem,5vw,4rem)}
-.f-big span{color:var(--gold)}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:2rem 4rem;max-width:84rem}
-.cols>div{display:flex;flex-direction:column;gap:.9rem}
-.cols h2{font:400 1.9rem/1.1 var(--display)}
-.cols ul{margin:0;padding-left:1.1rem;font-size:.92rem;display:flex;flex-direction:column;gap:.35rem}
-.cols li::marker{color:var(--gold)}
-.cols a{text-decoration-color:rgba(216,178,94,.5);text-underline-offset:3px}
-.foot small{display:block;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.8125rem;color:var(--mute);max-width:84rem}
-</style>
 <footer class="foot">
   <p class="f-big">Come and see it <span>for yourself.</span></p>
   <div class="cols">
@@ -683,182 +688,5 @@ button{font:inherit;color:inherit;cursor:pointer}
   <small>Koshur means Kashmiri. Text is free to share and adapt with credit. Photographs are from Wikimedia Commons under the free licences shown beside each one. Each credit links to its source.</small>
 </footer>
 
-<dialog class="lb" id="lb" aria-label="Photo"><div class="lb-in"><img id="lbImg" alt=""><p id="lbCap"></p></div><button class="lb-x" type="button" id="lbX">Close</button></dialog>
-
-<script>
-(function(){
-const root=document.documentElement; root.classList.add('js');
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
-
-/* ---- reveal ---- */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-$$('.rv').forEach(el=>io.observe(el));
-setTimeout(()=>$$('.rv').forEach(el=>el.classList.add('in')),6000);
-
-/* ---- chapters: accent, now-label, letters ---- */
-const chs=$$('.chapter'), bar=$('#bar'), nowN=$('#nowN'), nowT=$('#nowT');
-const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.parentElement.classList.add('seen');seen.unobserve(e.target)}}),{threshold:.2});
-chs.forEach(c=>seen.observe(c.querySelector('.opener')));
-setTimeout(()=>chs.forEach(c=>c.classList.add('seen')),9000);
-function current(){
-  const mid=innerHeight*.45; let cur=null;
-  for(const c of chs){const r=c.getBoundingClientRect(); if(r.top<=mid&&r.bottom>mid){cur=c;break}}
-  if(cur){root.style.setProperty('--acc',cur.style.getPropertyValue('--acc'));nowN.textContent=cur.dataset.n;nowT.textContent=cur.dataset.title}
-  else{root.style.setProperty('--acc','#d8b25e');nowN.textContent='00';nowT.textContent='An open introduction'}
-}
-/* ---- scroll loop: progress, bar, parallax ---- */
-const prog=$('#prog'), imgs=$$('.op-img'), hs=$('#hScript');
-let ticking=false;
-function onScroll(){
-  const h=document.documentElement.scrollHeight-innerHeight; prog.style.transform=`scaleX(${h>0?scrollY/h:0})`;
-  bar.classList.toggle('solid',scrollY>innerHeight*.7);
-  current();
-  if(!RM) imgs.forEach(el=>{const r=el.parentElement.getBoundingClientRect(); if(r.bottom>0&&r.top<innerHeight){el.style.setProperty('--py',(r.top*-0.18).toFixed(1)+'px')}});
-  ticking=false;
-}
-addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
-onScroll();
-if(!RM&&hs) addEventListener('pointermove',e=>{hs.style.setProperty('--mx',((e.clientX/innerWidth-.5)*-30)+'px');hs.style.setProperty('--my',((e.clientY/innerHeight-.5)*-20)+'px')},{passive:true});
-
-/* ---- menu ---- */
-const menu=$('#menu'), mBg=$('#mBg'), mBtn=$('#menuBtn');
-function openMenu(){menu.hidden=false;mBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';$('.m-list a',menu).focus()}
-function closeMenu(){menu.hidden=true;mBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';mBtn.focus()}
-mBtn.addEventListener('click',openMenu); $('#heroMenu').addEventListener('click',openMenu); $('#menuClose').addEventListener('click',closeMenu);
-$$('.m-list a').forEach(a=>{
-  const show=()=>{if(a.dataset.bg){mBg.style.backgroundImage=`url("${a.dataset.bg}")`;mBg.style.opacity=.55}else mBg.style.opacity=0};
-  a.addEventListener('mouseenter',show);a.addEventListener('focus',show);
-  a.addEventListener('click',()=>{menu.hidden=true;mBtn.setAttribute('aria-expanded','false');document.body.style.overflow=''});
-});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden)closeMenu()});
-
-/* ---- galleries + timeline ---- */
-$$('.gallery,.timeline').forEach(g=>{
-  const t=$('.g-track,.tl-track',g);
-  const step=()=>Math.max(t.clientWidth*.8,240);
-  $('.g-prev',g).addEventListener('click',()=>t.scrollBy({left:-step(),behavior:'smooth'}));
-  $('.g-next',g).addEventListener('click',()=>t.scrollBy({left:step(),behavior:'smooth'}));
-  t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();t.scrollBy({left:step(),behavior:'smooth'})}if(e.key==='ArrowLeft'){e.preventDefault();t.scrollBy({left:-step(),behavior:'smooth'})}});
-  let down=false,x0=0,s0=0,moved=0;
-  t.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=0;x0=e.clientX;s0=t.scrollLeft});
-  addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-x0;moved=Math.abs(dx);if(moved>4)t.classList.add('drag');t.scrollLeft=s0-dx});
-  addEventListener('pointerup',()=>{if(!down)return;down=false;setTimeout(()=>t.classList.remove('drag'),0)});
-  t.addEventListener('click',e=>{if(moved>6){e.preventDefault();e.stopPropagation()}},true);
-});
-/* lightbox */
-const lb=$('#lb');
-$$('.zoom').forEach(b=>b.addEventListener('click',()=>{const im=$('img',b);$('#lbImg').src=im.src;$('#lbImg').alt=im.alt;$('#lbCap').innerHTML=b.parentElement.querySelector('figcaption').innerHTML;try{lb.showModal()}catch(e){}}));
-$('#lbX').addEventListener('click',()=>lb.close());
-lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lb-in'))lb.close()});
-
-/* ---- trami ---- */
-const tr=$('.trami');
-if(tr){
-  const pos=$$('.pos',tr), items=$$('.course',tr), ring=$('.ring',tr), num=$('.p-num',tr), name=$('.p-name',tr);
-  const n=pos.length; pos.forEach((p,i)=>{const a=(i/n)*Math.PI*2-Math.PI/2;p.setAttribute('transform',`translate(${(Math.cos(a)*139).toFixed(1)},${(Math.sin(a)*139).toFixed(1)})`)});
-  let cur=0;
-  function serve(i){cur=(i+n)%n;pos.forEach((p,k)=>{p.classList.toggle('on',k===cur);p.classList.toggle('done',k<cur)});items.forEach((b,k)=>b.classList.toggle('on',k===cur));
-    num.textContent=String(cur+1).padStart(2,'0')+' / '+String(n).padStart(2,'0');name.textContent=$('b',items[cur]).textContent;ring.style.transform=`rotate(${-cur*360/n}deg)`;
-    pos.forEach(p=>$('text',p).setAttribute('transform',`rotate(${cur*360/n})`))}
-  items.forEach((b,k)=>b.addEventListener('click',()=>serve(k)));
-  $('.serve',tr).addEventListener('click',()=>serve(cur+1));
-  serve(0);
-}
-
-/* ---- crafts filter ---- */
-const ci=$('.craft-index');
-if(ci){
-  const chips=$$('.chip',ci), cards=$$('.card',ci), tocs=$$('.toc-f');
-  function filt(f){chips.forEach(c=>{const on=c.dataset.f===f;c.classList.toggle('on',on);c.setAttribute('aria-pressed',on)});
-    cards.forEach(c=>{const show=f==='all'||c.dataset.g===f;c.classList.toggle('hide',!show);if(show&&!RM){c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')}});
-    tocs.forEach(t=>t.classList.toggle('on',t.dataset.f===f))}
-  chips.forEach(c=>c.addEventListener('click',()=>filt(c.dataset.f)));
-  tocs.forEach(t=>t.addEventListener('click',()=>{filt(t.dataset.f);ci.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}));
-}
-
-/* ---- Chillai Kalan ---- */
-(function(){
-  const now=$('#chNow'), mk=$('#chMark'); if(!now)return;
-  const t=new Date(); const today=new Date(t.getFullYear(),t.getMonth(),t.getDate());
-  let y=today.getFullYear(); let start=new Date(y,11,21); if(today<new Date(y,2,1)) start=new Date(y-1,11,21);
-  const day=Math.round((today-start)/864e5)+1;
-  if(day>=1&&day<=70){
-    mk.style.display='block'; mk.style.setProperty('--x',((day-.5)/70*100).toFixed(2)+'%');
-    if(day<=40) now.textContent=`Today is day ${day} of Chillai Kalan's 40.`;
-    else if(day<=60) now.textContent=`Chillai Kalan is over. Today is day ${day-40} of Chillai Khurd.`;
-    else now.textContent=`The last stretch: day ${day-60} of Chillai Bachi.`;
-  } else {
-    const next=new Date(today.getFullYear(),11,21); const d=Math.round((next-today)/864e5);
-    now.textContent= d===0?'Chillai Kalan begins today.':`Chillai Kalan begins in ${d} day${d===1?'':'s'}.`;
-  }
-})();
-
-/* ---- year wheel ---- */
-const ww=$('.wheel-wrap');
-if(ww){
-  const arcs=$$('.arc',ww), mos=$$('.mo',ww), sea=$('#wSeason'), mon=$('#wMonth'), txt=$('#wText'), wheel=$('.wheel',ww);
-  function pick(i){arcs.forEach((a,k)=>a.classList.toggle('on',k===i));mos.forEach((m,k)=>m.classList.toggle('on',k===i));
-    const m=mos[i]; sea.textContent=$('.mo-s',m).textContent; mon.textContent=$('b',m).textContent; txt.innerHTML=$('.mo-t',m).innerHTML; wheel.style.setProperty('--ws',m.style.getPropertyValue('--s'))}
-  arcs.forEach(a=>a.addEventListener('click',()=>pick(+a.dataset.i)));
-  mos.forEach((m,k)=>{m.addEventListener('click',()=>pick(k));m.addEventListener('mouseenter',()=>pick(k));m.addEventListener('focus',()=>pick(k))});
-  pick(new Date().getMonth());
-}
-
-/* ---- santoor (Karplus-Strong) ---- */
-const board=$('#santoor');
-if(board){
-  const names=['Sa','Re','ga','Ma','Pa','dha','ni','Sa','Re','ga','Ma','Pa','dha','ni','Sa'];
-  const semis=[0,1,3,5,7,8,10,12,13,15,17,19,20,22,24];
-  let ctx=null, bufs=[];
-  function init(){ if(ctx) return true; try{ctx=new (window.AudioContext||window.webkitAudioContext)()}catch(e){return false}
-    const sr=ctx.sampleRate;
-    bufs=semis.map(s=>{const f=146.83*Math.pow(2,s/12); const len=Math.floor(sr*2.6); const b=ctx.createBuffer(1,len,sr); const d=b.getChannelData(0);
-      const out=(det)=>{const N=Math.max(2,Math.round(sr/(f*det))); const buf=new Float32Array(N); for(let i=0;i<N;i++)buf[i]=(Math.random()*2-1)*(i<N*.5?1:.5);
-        let p=0; for(let i=0;i<len;i++){const nx=(p+1)%N; const v=.4985*(buf[p]+buf[nx]); d[i]+=buf[p]*.5; buf[p]=v; p=nx}};
-      out(1); out(1.0025);
-      for(let i=0;i<len;i++){d[i]*=Math.min(1,i/60)} return b}); return true }
-  function pluck(i,vel=1){ if(!init()) return; if(ctx.state==='suspended') ctx.resume();
-    const strike=(t,g)=>{const s=ctx.createBufferSource(); s.buffer=bufs[i]; const gn=ctx.createGain(); gn.gain.value=.28*g*vel; const hp=ctx.createBiquadFilter(); hp.type='highpass'; hp.frequency.value=120; s.connect(hp).connect(gn).connect(ctx.destination); s.start(t)};
-    const t=ctx.currentTime; strike(t,1); strike(t+.09,.55); // the santoor's double strike
-    const el=board.children[board.children.length-1-i]; el.classList.remove('hit'); void el.offsetWidth; el.classList.add('hit') }
-  for(let i=semis.length-1;i>=0;i--){const b=document.createElement('button'); b.type='button'; b.className='str'; b.setAttribute('aria-label','String '+(i+1)+', '+names[i]); b.innerHTML='<span>'+names[i]+'</span>'; b.dataset.i=i;
-    b.addEventListener('pointerdown',e=>{pluck(i)}); b.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pluck(i)}}); board.appendChild(b)}
-  let last=-1, down=false;
-  board.addEventListener('pointerdown',()=>{down=true}); addEventListener('pointerup',()=>{down=false;last=-1});
-  board.addEventListener('pointermove',e=>{ if(e.pointerType==='mouse'&&!ctx) return; if(e.pointerType!=='mouse'&&!down) return;
-    const el=document.elementFromPoint(e.clientX,e.clientY); const s=el&&el.closest('.str'); if(s&&+s.dataset.i!==last){last=+s.dataset.i; pluck(last,.8)} });
-  board.addEventListener('pointerleave',()=>{last=-1});
-}
-
-/* ---- canvases: chinar leaves, snow ---- */
-$$('canvas.fx').forEach(cv=>{
-  const kind=cv.dataset.fx, g=cv.getContext('2d'); let W,H,parts=[],run=false,wind=0,dpr=Math.min(2,devicePixelRatio||1);
-  function size(){const r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0)}
-  size(); addEventListener('resize',size);
-  const N=kind==='snow'?(RM?60:220):(RM?10:34);
-  const cols=['#e4603f','#c9442a','#e98a3a','#b8331f','#d9a441'];
-  for(let i=0;i<N;i++)parts.push(make(true));
-  function make(init){return kind==='snow'?{x:Math.random()*W,y:init?Math.random()*H:-10,r:Math.random()*2.2+.6,v:Math.random()*.6+.35,ph:Math.random()*6}
-    :{x:Math.random()*W,y:init?Math.random()*H:-40,s:Math.random()*14+12,v:Math.random()*.7+.45,rot:Math.random()*6,vr:(Math.random()-.5)*.03,ph:Math.random()*6,c:cols[Math.random()*cols.length|0],flip:Math.random()*6}}
-  function leaf(p){g.save();g.translate(p.x,p.y);g.rotate(p.rot);g.scale(1,Math.cos(p.flip)*.6+.4>0.15?Math.cos(p.flip)*.6+.4:.15);g.fillStyle=p.c;g.beginPath();const s=p.s;
-    // a five-lobed chinar leaf
-    for(let k=0;k<5;k++){const a=-Math.PI/2+(k-2)*0.62; const a1=a-.22,a2=a+.22; const r1=s*(k===2?1:k%2?0.86:0.62);
-      if(k===0)g.moveTo(Math.cos(a1)*s*.35,Math.sin(a1)*s*.35);
-      g.quadraticCurveTo(Math.cos(a1)*r1*.85,Math.sin(a1)*r1*.85,Math.cos(a)*r1,Math.sin(a)*r1);
-      g.quadraticCurveTo(Math.cos(a2)*r1*.85,Math.sin(a2)*r1*.85,Math.cos(a2+.18)*s*.38,Math.sin(a2+.18)*s*.38)}
-    g.lineTo(0,s*.25);g.closePath();g.globalAlpha=.88;g.fill();g.globalAlpha=.5;g.strokeStyle='rgba(60,15,5,.6)';g.lineWidth=.8;g.beginPath();g.moveTo(0,s*.25);g.lineTo(0,-s*.9);g.stroke();g.restore()}
-  function frame(t){ if(!run) return; g.clearRect(0,0,W,H); wind*=.97;
-    for(const p of parts){ if(kind==='snow'){p.y+=p.v; p.x+=Math.sin(t/1200+p.ph)*.35+wind; g.globalAlpha=.85; g.fillStyle='#fff'; g.beginPath(); g.arc(p.x,p.y,p.r,0,7); g.fill()}
-      else{p.y+=p.v; p.x+=Math.sin(t/1400+p.ph)*.6+wind; p.rot+=p.vr+wind*.01; p.flip+=.02; leaf(p)}
-      if(p.y>H+40||p.x<-60||p.x>W+60) Object.assign(p,make(false)) }
-    requestAnimationFrame(frame) }
-  const op=cv.parentElement;
-  op.addEventListener('pointermove',e=>{wind=(e.movementX||0)*.08});
-  if(RM){run=true;frame(0);run=false;return}
-  new IntersectionObserver(es=>es.forEach(e=>{const was=run; run=e.isIntersecting; if(run&&!was) requestAnimationFrame(frame)}),{threshold:0}).observe(op);
-});
-})();
-</script>
 </body>
 </html>
