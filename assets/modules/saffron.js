@@ -6,7 +6,7 @@ Koshur.register('saffron',el=>{
   <div class="saf-tally"><p class="saf-count" aria-live="polite"></p><div class="saf-bar"><i></i></div><p class="saf-note"></p><button type="button" class="pill saf-more" hidden>Pick another row</button></div></div>`;
   const fs=$$('.saf-f',stage), count=$('.saf-count',stage), note=$('.saf-note',stage), bar=$('.saf-bar i',stage), more=$('.saf-more',stage);
   let total=0;
-  function tell(){count.innerHTML=`<b>${total}</b> flower${total===1?'':'s'} picked. <b>${total*3}</b> thread${total===1?'':'s'}.`;
+  function tell(){count.innerHTML=`<b>${total}</b> flower${total===1?'':'s'} picked. <b>${total*3}</b> threads.`;
     bar.style.width=Math.max(.15,total/100000*100)+'%';
     note.textContent= total===0?'A kilogram takes well over a hundred thousand flowers.': total<N?'That bar is your progress toward one kilogram.':'Still at the start of the bar. Now you know why it costs what it costs.';
     more.hidden=!fs.every(f=>f.disabled)}
