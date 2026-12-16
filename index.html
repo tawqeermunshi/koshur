@@ -698,8 +698,9 @@ setTimeout(()=>$$('.rv').forEach(el=>el.classList.add('in')),6000);
 
 /* ---- chapters: accent, now-label, letters ---- */
 const chs=$$('.chapter'), bar=$('#bar'), nowN=$('#nowN'), nowT=$('#nowT');
-const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('seen')}),{threshold:.25});
-chs.forEach(c=>seen.observe(c));
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.parentElement.classList.add('seen');seen.unobserve(e.target)}}),{threshold:.2});
+chs.forEach(c=>seen.observe(c.querySelector('.opener')));
+setTimeout(()=>chs.forEach(c=>c.classList.add('seen')),9000);
 function current(){
   const mid=innerHeight*.45; let cur=null;
   for(const c of chs){const r=c.getBoundingClientRect(); if(r.top<=mid&&r.bottom>mid){cur=c;break}}
