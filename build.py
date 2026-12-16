@@ -75,9 +75,12 @@ for i, c in enumerate(chapters, 1):
     tl = f'<span class="m-try">{t["label"]}</span>' if t else ''
     menu.append(f'<li><a href="#{cid}" data-bg="{bg}" style="--acc:{c["accent"]}"><span class="m-n">{n}</span><span class="m-t">{c["title"]}{tl}</span><span class="m-k">{c["term"]}</span></a></li>')
 
+import hashlib
+def ver(rel):
+    return hashlib.md5(open(os.path.join(ROOT, rel), 'rb').read()).hexdigest()[:8]
 mods = sorted(os.path.basename(p) for p in glob.glob(os.path.join(ROOT, 'assets', 'modules', '*.js')))
-scripts = '\n'.join(['<script defer src="assets/core.js"></script>', '<script defer src="assets/fx.js"></script>'] +
-                    [f'<script defer src="assets/modules/{m}"></script>' for m in mods])
-page = (read('src/shell.html').replace('{{CHAPTERS}}', ''.join(out)).replace('{{MENU}}', ''.join(menu)).replace('{{SCRIPTS}}', scripts).replace('{{CATALOG}}', ''.join(tiles)).replace('{{TOTAL}}', str(total)))
+scripts = '\n'.join([f'<script defer src="assets/core.js?v={ver("assets/core.js")}"></script>', f'<script defer src="assets/fx.js?v={ver("assets/fx.js")}"></script>'] +
+                    [f'<script defer src="assets/modules/{m}?v={ver("assets/modules/" + m)}"></script>' for m in mods])
+page = (read('src/shell.html').replace('href="assets/koshur.css"', f'href="assets/koshur.css?v={ver("assets/koshur.css")}"').replace('{{CHAPTERS}}', ''.join(out)).replace('{{MENU}}', ''.join(menu)).replace('{{SCRIPTS}}', scripts).replace('{{CATALOG}}', ''.join(tiles)).replace('{{TOTAL}}', str(total)))
 open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(page)
 print(f'Built index.html: {total} chapters, {len(mods)} modules')
