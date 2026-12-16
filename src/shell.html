@@ -23,7 +23,7 @@
 <header class="bar" id="bar">
   <a class="brand" href="#top"><b>Koshur</b><span lang="ks" dir="rtl">کٲشُر</span></a>
   <div class="now" aria-hidden="true"><b id="nowN">00</b><span id="nowT">An open introduction</span></div>
-  <div class="bar-r"><a class="arr" id="navPrev" href="#index" aria-label="Previous chapter">&larr;</a><a class="arr" id="navNext" href="#land" aria-label="Next chapter">&rarr;</a><button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><i></i>Chapters</button></div>
+  <div class="bar-r"><a class="arr" id="navPrev" href="#index" aria-label="Previous chapter">&larr;</a><a class="arr" id="navNext" href="#land" aria-label="Next chapter">&rarr;</a><button class="menu-btn watch" id="watchBtn" type="button" aria-pressed="false">Watch</button><button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><i></i>Chapters</button></div>
 </header>
 
 <div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="Chapters">
@@ -32,27 +32,13 @@
   <ol class="m-list">{{MENU}}</ol>
 </div>
 
-<section class="hero home-only" id="top">
-  <div class="h-img" aria-hidden="true"></div>
-  <canvas class="fx" data-fx="season" aria-hidden="true"></canvas>
-  <span class="h-script" id="hScript" lang="ks" dir="rtl" aria-hidden="true">کٲشُر</span>
-  <div class="h-in">
-    <span class="h-eye">Koshur &middot; an open introduction to Kashmiri culture</span>
-    <h1>Kashmir, the way <em>Kashmiris</em> know it.</h1>
-    <div class="h-row">
-      <p class="lede">One Himalayan valley, about 135 km long, with its own language, food, crafts, music and way of living. The world already wears two things from here: cashmere is named after Kashmir, and paisley comes from its shawls. This page is the rest.</p>
-      <div class="h-cta"><a class="btn solid" id="beginBtn" href="#land">Begin the story &rarr;</a><button class="btn" type="button" id="heroMenu">Jump to a chapter</button></div>
-    </div>
-    <p class="h-credit">Dal Lake, Srinagar. <a href="https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg">Photo: Suhail Skindar Sofi, CC BY-SA 4.0</a></p>
-  </div>
-  <div class="marquee" aria-hidden="true"><div>wazwan · kangri · pheran · boonyi · shikara · kahwa · noon chai · hamam · sozni · tilla · namda · kong · santoor · chakri · wanwun · mohalla · kandur · Chillai Kalan · harissa · samovar · khatamband · rouf · </div><div>wazwan · kangri · pheran · boonyi · shikara · kahwa · noon chai · hamam · sozni · tilla · namda · kong · santoor · chakri · wanwun · mohalla · kandur · Chillai Kalan · harissa · samovar · khatamband · rouf · </div></div>
-</section>
+{{FILM}}
 
 <main id="chapters">
 {{CHAPTERS}}
 </main>
 
-<footer class="foot end-only">
+<footer class="foot end-only home-foot">
   <p class="f-big">Come and see it <span>for yourself.</span></p>
   <div class="f-grid">
     <div class="fb">

@@ -78,9 +78,27 @@ for i, c in enumerate(chapters, 1):
 import hashlib
 def ver(rel):
     return hashlib.md5(open(os.path.join(ROOT, rel), 'rb').read()).hexdigest()[:8]
+# ---- the film: the scroll-driven opening, one scene per chapter ----
+film_cfg = json.loads(read('src/film.json'))
+def scene(sid, n, title, term, gloss, fm, img, href, more):
+    lines = ''.join(f'<p class="f-line">{html.escape(l)}</p>' for l in fm['lines'])
+    pr = fm.get('prop', '')
+    prop = '<div class="f-prop f-glyph" lang="ks" dir="rtl" aria-hidden="true">کٲشُر</div>' if pr == 'glyph' else (f'<div class="f-prop" data-clone="{pr}"></div>' if pr else '')
+    pic = (f'<figure class="f-print{"" if pr else " big"}"><div style="background-image:url(&quot;{img["src"]}&quot;)" role="img" aria-label="{html.escape(img["label"])}"></div><figcaption><a href="{img["page"]}">{html.escape(img["label"])}. Photo: {html.escape(img["author"])}, {img["licence"]}</a></figcaption></figure>') if img else ''
+    link = f'<a class="f-more" href="{href}">{more}</a>' if href else ''
+    return (f'<article class="f-scene" data-n="{n}" data-title="{html.escape(title)}" data-wall="{fm["wall"]}" data-floor="{fm["floor"]}" data-ink="{fm["ink"]}">'
+            f'<p class="f-term" aria-hidden="true">{term}</p><p class="f-gloss">{gloss}</p>{pic}{prop}<div class="f-lines">{lines}</div>{link}</article>')
+fi = film_cfg['intro']; fe = film_cfg['end']
+scenes = [scene('intro', '00', fi['title'], fi['term'], 'an open introduction to Kashmiri culture', fi, fi.get('image'), '', '')]
+for i, c in enumerate(chapters, 1):
+    if c.get('film'):
+        scenes.append(scene(c['id'], f'{i:02d}', c['title'], c['term'], c['gloss'], c['film'], c.get('image'), '#' + c['id'], f'Read the chapter: {c["title"]} &rarr;'))
+scenes.append(scene('end', f'{total:02d}', fe['title'], fe['term'], '', fe, None, '#' + chapters[0]['id'], 'Read the whole story &rarr;'))
+film = '<section class="film home-only" id="top"><div class="f-stage"><div class="f-wall"></div><div class="f-floor"></div>' + ''.join(scenes) + '<div class="f-hint" aria-hidden="true">scroll</div></div></section>'
+
 mods = sorted(os.path.basename(p) for p in glob.glob(os.path.join(ROOT, 'assets', 'modules', '*.js')))
-scripts = '\n'.join([f'<script defer src="assets/core.js?v={ver("assets/core.js")}"></script>', f'<script defer src="assets/fx.js?v={ver("assets/fx.js")}"></script>'] +
+scripts = '\n'.join([f'<script defer src="assets/core.js?v={ver("assets/core.js")}"></script>', f'<script defer src="assets/fx.js?v={ver("assets/fx.js")}"></script>', f'<script defer src="assets/film.js?v={ver("assets/film.js")}"></script>'] +
                     [f'<script defer src="assets/modules/{m}?v={ver("assets/modules/" + m)}"></script>' for m in mods])
-page = (read('src/shell.html').replace('href="assets/koshur.css"', f'href="assets/koshur.css?v={ver("assets/koshur.css")}"').replace('{{CHAPTERS}}', ''.join(out)).replace('{{MENU}}', ''.join(menu)).replace('{{SCRIPTS}}', scripts).replace('{{CATALOG}}', ''.join(tiles)).replace('{{TOTAL}}', str(total)))
+page = (read('src/shell.html').replace('href="assets/koshur.css"', f'href="assets/koshur.css?v={ver("assets/koshur.css")}"').replace('{{CHAPTERS}}', ''.join(out)).replace('{{MENU}}', ''.join(menu)).replace('{{SCRIPTS}}', scripts).replace('{{CATALOG}}', ''.join(tiles)).replace('{{TOTAL}}', str(total)).replace('{{FILM}}', film))
 open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(page)
 print(f'Built index.html: {total} chapters, {len(mods)} modules')

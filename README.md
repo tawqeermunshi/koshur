@@ -33,13 +33,14 @@ Keep the writing plain. Short sentences, no brochure language. Explain every Kas
 
 ## How it's built
 
-The site is one story, read a step at a time. Each chapter is cut into short parts at its sub-headings, and every part ends with a Continue link to the next. The last part of a chapter carries a one-line bridge (the chapter's `bridge` setting) into the chapter after it. The Chapters button lists everything for anyone who wants to jump. It is made of small files, so a new chapter or a new interactive piece doesn't touch the rest.
+The site opens on a scroll-driven film: one pinned stage where each chapter gets a scene, a few lines that light up as you scroll, and a live prop. Each scene comes from the `film` setting in its chapter file (wall and floor colours, the lines, and which interactive piece to put on stage); the opening and closing scenes are in `src/film.json`. Behind the film, the full text is one story, read a step at a time. Each chapter is cut into short parts at its sub-headings, and every part ends with a Continue link to the next. The last part of a chapter carries a one-line bridge (the chapter's `bridge` setting) into the chapter after it. The Chapters button lists everything for anyone who wants to jump. It is made of small files, so a new chapter or a new interactive piece doesn't touch the rest.
 
 ```
 chapters/        one file per chapter, numbered by file name
 assets/koshur.css
 assets/core.js   the registry, menu, scroll effects
 assets/fx.js     ambient effects: snow, leaves, petals, steam, embers...
+assets/film.js   the scroll-driven opening
 assets/modules/  one file per interactive piece
 src/shell.html   the page frame: top bar, hero, footer
 build.py         joins it all into index.html

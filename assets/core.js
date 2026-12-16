@@ -5,7 +5,7 @@
 (function(){
 const root=document.documentElement; root.classList.add('js');
 const K=window.Koshur={
-  mods:{}, fx:{},
+  mods:{}, fx:{}, before:[], after:[],
   RM:matchMedia('(prefers-reduced-motion: reduce)').matches,
   $:(s,c=document)=>c.querySelector(s),
   $$:(s,c=document)=>[...c.querySelectorAll(s)],
@@ -59,13 +59,13 @@ function chrome(){
   function locate(){ const id=decodeURIComponent(location.hash.slice(1)); const target=id?document.getElementById(id):null; const ch=target?target.closest('.chapter'):null; if(!ch) return {k:-1,target};
     let i=0; if(target!==ch){const j=ch._parts.findIndex(p=>p===target||p.contains(target)); if(j>0)i=j}
     return {k:steps.findIndex(s=>s.ch===ch&&s.i===i),target,inner:target!==ch&&!target.matches('h3.eyebrow')} }
-  function apply(loc){ const k=loc.k, st=steps[k];
+  function apply(loc,first){ const k=loc.k, st=steps[k];
     chs.forEach(c=>c.classList.toggle('active',!!st&&c===st.ch));
     document.body.classList.toggle('at-home',!st); document.body.classList.toggle('at-end',k===steps.length-1);
     navP.hidden=k<0; navN.hidden=k===steps.length-1;
     navP.href=k>0?'#'+steps[k-1].hash:'#top'; if(k<steps.length-1) navN.href='#'+steps[k+1].hash;
-    prog.style.transform=`scaleX(${k<0?0:(k+1)/steps.length})`;
-    if(!st){ root.style.setProperty('--acc','#d8b25e'); nowN.textContent='00'; nowT.textContent='Koshur'; scrollTo({top:0,behavior:'instant'}); return }
+    if(k>=0) prog.style.transform=`scaleX(${(k+1)/steps.length})`;
+    if(!st){ root.style.setProperty('--acc','#d8b25e'); if(!first) scrollTo({top:0,behavior:'instant'}); if(K.filmFrame) K.filmFrame(true); return }
     root.style.setProperty('--acc',st.ch.style.getPropertyValue('--acc')); nowN.textContent=st.ch.dataset.n; nowT.textContent=st.ch.dataset.title;
     if(st.ch._show) st.ch._show(st.i);
     requestAnimationFrame(()=>{ let top=0;
@@ -75,7 +75,7 @@ function chrome(){
   }
   function go(first){ const loc=locate(), prev=steps[curStep], next=steps[loc.k], id=++busy;
     const done=()=>{curStep=loc.k};
-    if(first||K.RM||!next||loc.k===curStep){ apply(loc); done(); return }
+    if(first||K.RM||!next||loc.k===curStep){ apply(loc,first); done(); return }
     if(!prev||prev.ch!==next.ch){   /* new chapter: a curtain in its colour, with its word */
       curtain.style.setProperty('--acc',next.ch.style.getPropertyValue('--acc')); curtain.firstChild.textContent=next.ch.dataset.n+' of '+chs.length; curtain.lastChild.textContent=next.ch.dataset.term;
       curtain.classList.add('on'); setTimeout(()=>{ if(id!==busy) return; apply(loc); done(); setTimeout(()=>{ if(id===busy) curtain.classList.remove('on') },520) },430);
@@ -108,5 +108,5 @@ function chrome(){
   });
   addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden)shut(true)});
 }
-document.addEventListener('DOMContentLoaded',()=>{K.mount();chrome()});
+document.addEventListener('DOMContentLoaded',()=>{(K.before||[]).forEach(f=>{try{f()}catch(e){console.error(e)}});K.mount();chrome();(K.after||[]).forEach(f=>{try{f()}catch(e){console.error(e)}})});
 })();

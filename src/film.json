@@ -1,0 +1,33 @@
+{
+ "intro": {
+  "title": "Koshur",
+  "term": "Koshur",
+  "wall": "#17306b",
+  "floor": "#d9c9a3",
+  "ink": "light",
+  "lines": [
+   "Kashmir, the way Kashmiris know it.",
+   "One Himalayan valley, about 135 km long.",
+   "The world already wears two things from here: cashmere and paisley.",
+   "This is the rest."
+  ],
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Dal_Lake_Hazratbal_Srinagar.jpg/1920px-Dal_Lake_Hazratbal_Srinagar.jpg",
+   "label": "Dal Lake, Srinagar",
+   "page": "https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg",
+   "author": "Suhail Skindar Sofi",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ "end": {
+  "title": "The end",
+  "term": "Kasheer",
+  "wall": "#0b1214",
+  "floor": "#d8b25e",
+  "ink": "light",
+  "lines": [
+   "That is the valley.",
+   "Come and see it for yourself."
+  ]
+ }
+}
