@@ -1,6 +1,6 @@
 # Koshur
 
-An open introduction to Kashmiri culture, in one page.
+An open introduction to Kashmiri culture, in one page: twelve chapters with full-screen photographs, a wazwan platter you serve course by course, a filterable crafts index, a playable santoor and a seasonal wheel.
 
 Kashmir gave the world cashmere and paisley. Most people know nothing else about it. This project tries to fix that: food, crafts, saffron, dress, winter, poetry, music, architecture, and the neighbourhood life that holds it together.
 
