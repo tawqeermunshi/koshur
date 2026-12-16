@@ -49,7 +49,7 @@ for i, c in enumerate(chapters, 1):
     t = c.get('try')
     try_link = f'<a class="op-try" href="#{t["target"]}"><i></i>Try it: {t["label"]}</a>' if t else ''
     out.append(f'''
-<section class="chapter" id="{cid}" style="--acc:{c['accent']}" data-n="{n}" data-term="{html.escape(c['term'])}" data-gloss="{html.escape(c['gloss'])}" data-title="{html.escape(c['title'])}">
+<section class="chapter" id="{cid}" style="--acc:{c['accent']}" data-n="{n}" data-term="{html.escape(c['term'])}" data-gloss="{html.escape(c['gloss'])}" data-title="{html.escape(c['title'])}" data-bridge="{html.escape(c.get('bridge',''))}">
   <div class="opener">
     {plate}{fx}
     <div class="op-shade"></div>
@@ -68,7 +68,6 @@ for i, c in enumerate(chapters, 1):
 {body}
     </div>
   </div>
-  {ends[i-1]}
 </section>''')
     bg = img['src'] if img else ''
     tstyle = f'--acc:{c["accent"]};' + (f'background-image:url(&quot;{bg}&quot;)' if bg else '')

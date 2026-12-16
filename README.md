@@ -33,7 +33,7 @@ Keep the writing plain. Short sentences, no brochure language. Explain every Kas
 
 ## How it's built
 
-The site opens on an index of chapters. Each chapter opens by itself, split into short parts at its sub-headings, and ends with a link to the next. It is made of small files, so a new chapter or a new interactive piece doesn't touch the rest.
+The site is one story, read a step at a time. Each chapter is cut into short parts at its sub-headings, and every part ends with a Continue link to the next. The last part of a chapter carries a one-line bridge (the chapter's `bridge` setting) into the chapter after it. The Chapters button lists everything for anyone who wants to jump. It is made of small files, so a new chapter or a new interactive piece doesn't touch the rest.
 
 ```
 chapters/        one file per chapter, numbered by file name
