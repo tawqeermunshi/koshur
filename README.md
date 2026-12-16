@@ -12,7 +12,7 @@ Kashmir gave the world cashmere and paisley. Most people know nothing else about
 2. The chinar
 3. The table: wazwan and everyday food
 4. Saffron and orchards
-5. The crafts: pashmina, kani, sozni, carpets, papier-mâché, walnut carving, khatamband and more
+5. The crafts: pashmina, kani, carpets, tweed, sozni, tilla, aari, crewel, namda, gabba, wagguv, papier-mâché, walnut carving, khatamband, shikara, copper, silver, willow and leather
 6. What people wear
 7. Winter: kangri, hamam, Chillai Kalan
 8. Words: the Kashmiri language and its poets

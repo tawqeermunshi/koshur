@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Koshur</title>
-<meta name="claude:search" content="Koshur is a one-page open introduction to Kashmiri culture. It covers the land, the chinar tree, wazwan and everyday food, saffron and orchards, crafts such as pashmina, carpets, papier-mâché and walnut carving, dress, winter with the kangri and hamam, language and poetry, Sufiana and folk music, architecture, neighbourhood life, and a month-by-month year in Kashmir. Dark lacquer and gold opening with a khatamband lattice, then long-form reading sections. A culture guide, primer or field guide to Kashmir.">
+<meta name="claude:search" content="Koshur is a one-page open introduction to Kashmiri culture. It covers the land, the chinar tree, wazwan and everyday food, saffron and orchards, crafts such as pashmina, carpets, tilla and sozni embroidery, namda, papier-mâché, walnut carving, silver and leather, dress, winter with the kangri and hamam, language and poetry, Sufiana and folk music, architecture, neighbourhood life, and a month-by-month year in Kashmir. Dark lacquer and gold opening with a khatamband lattice, then long-form reading sections. A culture guide, primer or field guide to Kashmir.">
 <meta name="description" content="An open introduction to Kashmiri culture: food, crafts, saffron, dress, winter, poetry, music, architecture and neighbourhood life.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -79,15 +79,15 @@ padding:clamp(1.5rem,4vw,2.5rem) 0 clamp(3rem,7vw,5rem)}
 .body b{font-weight:700}
 .note{border-left:3px solid var(--gold);padding:.15rem 0 .15rem 1rem;color:var(--muted);max-width:40rem}
 .pics{display:grid;gap:.75rem;grid-template-columns:repeat(var(--n,3),minmax(0,1fr))}
-.pics.two{--n:2}.pics.five{--n:5}.pics.one{--n:1}
+.pics.two{--n:2}.pics.four{--n:4}.pics.five{--n:5}.pics.one{--n:1}
 .ph{margin:0;display:flex;flex-direction:column;gap:.4rem;min-width:0}
 .ph img{display:block;width:100%;height:auto;aspect-ratio:var(--ar,4/3);object-fit:cover;background:var(--lacquer-2);border-radius:2px}
 .pics.five .ph img{--ar:4/5}.pics.one .ph img{--ar:21/9}.pics.wide .ph img{--ar:3/2}
 .ph figcaption{font-size:.8125rem;line-height:1.4;color:var(--muted)}
 .ph figcaption a{color:inherit;text-decoration-color:var(--line);text-underline-offset:2px;white-space:normal}
 .dark .ph figcaption,.foot .ph figcaption{color:#9fb0ae}
-@media (max-width:900px){.pics.five{--n:3}}
-@media (max-width:620px){.pics,.pics.five{--n:2}.pics.one{--n:1}.pics.one .ph img{--ar:3/2}}
+@media (max-width:900px){.pics.five{--n:3}.pics.four{--n:2}}
+@media (max-width:620px){.pics,.pics.five,.pics.four{--n:2}.pics.one{--n:1}.pics.one .ph img{--ar:3/2}}
 @media (max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}.label .term{display:inline;margin-left:.5rem}.label .gloss{display:block}}
 </style>
 
@@ -201,33 +201,60 @@ padding:clamp(1.5rem,4vw,2.5rem) 0 clamp(3rem,7vw,5rem)}
 
 <style>
 .ledger{border-top:2px solid var(--ink)}
-.row{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr) 3.25rem;gap:.25rem 1.5rem;padding:.9rem 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr) 4rem;gap:.25rem 1.5rem;padding:.9rem 0;border-bottom:1px solid var(--line);align-items:baseline}
 .row b{font-family:var(--display);font-weight:400;font-size:1.3rem;line-height:1.2}
 .row p{color:var(--ink)}
+.pend{justify-self:end;font-size:.6875rem;font-weight:700;letter-spacing:.04em;border:1px dashed var(--muted);color:var(--muted);border-radius:2px;padding:.1rem .35rem}
 .gi{justify-self:end;font-size:.6875rem;font-weight:700;letter-spacing:.08em;border:1px solid var(--saffron);color:var(--saffron);border-radius:2px;padding:.1rem .35rem}
 .key{font-size:.875rem;color:var(--muted)}
-@media (max-width:720px){.row{grid-template-columns:minmax(0,1fr) 3.25rem}.row p{grid-column:1/-1;grid-row:2}}
+@media (max-width:720px){.row{grid-template-columns:minmax(0,1fr) 4rem}.row p{grid-column:1/-1;grid-row:2}}
 </style>
 <section class="sec" id="crafts"><div class="wrap grid">
   <div class="label"><span class="n">05</span><span class="term">Dastkari</span><span class="gloss">handwork</span></div>
   <div class="body">
     <h2>A city that still makes things by hand</h2>
-    <p>Many Kashmiri crafts trace back to the 14th and 15th centuries, when artisans came from Persia and Central Asia and local sultans backed their work. Six hundred years later the old city of Srinagar is still full of workshops. In 2021 UNESCO named Srinagar a Creative City of Crafts and Folk Art.</p>
+    <p>Many Kashmiri crafts trace back to the 14th and 15th centuries, when artisans came from Persia and Central Asia and local sultans backed their work. Six hundred years later the old city of Srinagar is still full of workshops. In 2021 UNESCO named Srinagar a Creative City of Crafts and Folk Art. Fifteen Kashmiri crafts now carry India's Geographical Indication tag, and more are waiting.</p>
     <div class="pics five"><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Handwoven-kashmir-pashmina.jpg/1280px-Handwoven-kashmir-pashmina.jpg" alt="Close view of handwoven pashmina cloth" width="1280" height="1707" loading="lazy"><figcaption>Handwoven pashmina. <a href="https://commons.wikimedia.org/wiki/File:Handwoven-kashmir-pashmina.jpg">Photo: AG, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg/1280px-Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg" alt="A weaver knotting a carpet on a loom" width="1280" height="960" loading="lazy"><figcaption>Knotting a carpet by hand. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri-silk-carpet-knotting-bait-ul-meeras.jpg">Photo: Zatara-Iqbal, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/19th-century_papier-m%C3%A2ch%C3%A9_bowl_from_Kashmir_02.jpg/1280px-19th-century_papier-m%C3%A2ch%C3%A9_bowl_from_Kashmir_02.jpg" alt="A dark papier-mâché bowl painted with gold flowers" width="1280" height="839" loading="lazy"><figcaption>Papier-mâché bowl, 19th century. <a href="https://commons.wikimedia.org/wiki/File:19th-century_papier-m%C3%A2ch%C3%A9_bowl_from_Kashmir_02.jpg">Photo: Joe Mabel, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Mosque_doors_with_the_intricate_Kashmiri_Khatamband_pattern%2C_Anantnag.jpg/1280px-Mosque_doors_with_the_intricate_Kashmiri_Khatamband_pattern%2C_Anantnag.jpg" alt="Wooden mosque doors with geometric khatamband panels" width="1280" height="2392" loading="lazy"><figcaption>Khatamband on mosque doors, Anantnag. <a href="https://commons.wikimedia.org/wiki/File:Mosque_doors_with_the_intricate_Kashmiri_Khatamband_pattern,_Anantnag.jpg">Photo: ThePoeticFrame, CC BY-SA 4.0</a></figcaption></figure><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Samovar_%2C_Kashmiri_style_Kashmiri_kettle_02.jpg/1280px-Samovar_%2C_Kashmiri_style_Kashmiri_kettle_02.jpg" alt="An engraved metal Kashmiri samovar" width="1280" height="1707" loading="lazy"><figcaption>A Kashmiri samovar. <a href="https://commons.wikimedia.org/wiki/File:Samovar_,_Kashmiri_style_Kashmiri_kettle_02.jpg">Photo: Harvinder Chandigarh, CC BY 4.0</a></figcaption></figure></div>
+<h3>Wool and weaving</h3>
     <div class="ledger">
       <div class="row"><b>Pashmina</b><p>Wool from the undercoat of the Changthangi goat of Ladakh, far finer than human hair. Spun by hand, mostly by women, and woven in Kashmir into shawls light enough to pull through a ring.</p><span class="gi">GI</span></div>
       <div class="row"><b>Kani shawl</b><p>The pattern is woven in, using dozens of small wooden bobbins called <span class="k">kanis</span>. The weaver follows a written code. One shawl can take more than a year.</p><span class="gi">GI</span></div>
-      <div class="row"><b>Sozni</b><p>Needle embroidery so fine that a good piece looks finished on both sides.</p><span class="gi">GI</span></div>
       <div class="row"><b>Carpets</b><p>Hand-knotted in wool or silk. The design is written in a notation called <span class="k">talim</span> and read aloud to the weavers, knot by knot.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Tweed</b><p>Thick hand-woven wool cloth for coats, jackets and winter pherans. Once what every Kashmiri wore against the cold, now mostly forgotten.</p><span class="gi">GI</span></div>
+    </div>
+
+    <div class="pics four"><figure class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Sher_Garhi_Palace_-_Map_shawl_of_Srinagar_1870s_-_Victoria_and_Albert_Museum.jpg" alt="An embroidered shawl showing a map of Srinagar with its houses, river and bridges" width="1280" height="1542" loading="lazy"><figcaption>A whole map of Srinagar, embroidered on a shawl in the 1870s. <a href="https://commons.wikimedia.org/wiki/File:Sher_Garhi_Palace_-_Map_shawl_of_Srinagar_1870s_-_Victoria_and_Albert_Museum.jpg">Photo: Victoria and Albert Museum, public domain</a></figcaption></figure><figure class="ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kashmiri-hand-embroidery-bait-ul-meeras.jpg/1280px-Kashmiri-hand-embroidery-bait-ul-meeras.jpg" alt="An embroiderer stitching flowers in coloured wool" width="1280" height="1707" loading="lazy"><figcaption>An embroiderer at work in Srinagar. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri-hand-embroidery-bait-ul-meeras.jpg">Photo: Zatara-Iqbal, CC BY-SA 4.0</a></figcaption></figure><figure class="ph"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Silver_ewer_from_Kashmir%2C_Doris_Duke_Foundation_for_Islamic_Art_accession_57.43.JPG/1280px-Silver_ewer_from_Kashmir%2C_Doris_Duke_Foundation_for_Islamic_Art_accession_57.43.JPG" alt="A silver ewer covered in fine engraved flowers, with a lion on the lid" width="1280" height="1171" loading="lazy"><figcaption>Engraved silver ewer, around 1900. <a href="https://commons.wikimedia.org/wiki/File:Silver_ewer_from_Kashmir,_Doris_Duke_Foundation_for_Islamic_Art_accession_57.43.JPG">Photo: Hiart, CC0</a></figcaption></figure><figure class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/A_Woman_weaving_Wagoo.jpg" alt="A woman sitting on the ground weaving a reed mat" width="1024" height="683" loading="lazy"><figcaption>Weaving wagguv from reed. <a href="https://commons.wikimedia.org/wiki/File:A_Woman_weaving_Wagoo.jpg">Photo: Shaima alghanay, CC BY-SA 4.0</a></figcaption></figure></div>
+    <h3>Needlework</h3>
+    <p>Kashmiris call embroidery <span class="k">kashidakari</span>, and it is everywhere: on shawls, pherans, curtains, rugs, even leather. Much of it is done by men, sitting in workshops in the old city, as well as by women at home. Most pieces start with a <span class="k">naqash</span>, the designer, who draws the pattern on paper, pricks holes along its lines and dusts ink through them onto the cloth.</p>
+    <div class="ledger">
+      <div class="row"><b>Sozni</b><p>Needle embroidery in fine silk or wool, mostly on shawls. The stitches are so small and even that a good piece looks finished on both sides. A heavily worked shawl can take a year or more.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Tilla</b><p>Embroidery in metal thread: fine copper wire coated in silver or gold, laid on the cloth and tied down with cotton. It shines and stands slightly raised. Tradition says it came from a village called Zari in Iran with Shah-e-Hamadan in the 14th century. The <span class="k">tille-daar pheran</span>, worked at the neck, chest and cuffs, is what a bride wears at her nikah and keeps for life. A hand-worked one takes two to three weeks; machine tilla now takes a day or two, and is slowly pushing the handwork out.</p><span class="pend">Applied</span></div>
+      <div class="row"><b>Aari</b><p>Chain stitch made with a hooked needle, the <span class="k">aar</span>. Fast and dense, it fills whole surfaces with flowers and vines. You see it on pherans, cushions and the embroidered namda. On leather it is called <span class="k">zalakdozi</span>.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Crewel</b><p>Aari in coloured wool on heavy cotton. Big flowers and leaves, for curtains, bedcovers and upholstery. Much of it is sold abroad.</p><span class="gi">GI</span></div>
+    </div>
+
+    <h3>For the floor</h3>
+    <div class="ledger">
+      <div class="row"><b>Namda</b><p>A rug that is felted, not woven. Sheep wool is laid out, wetted with soapy water, rolled up tight and pressed until the fibres lock together. Then it is decorated, either with aari embroidery or with shapes cut from coloured felt and pressed in. It nearly died out and has been brought back by training thousands of new artisans, most of them young women.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Gabba</b><p>A floor rug made from old woollen blankets: washed, dyed, cut, pieced together and embroidered. Nothing goes to waste. In many homes the namda is laid on top of it.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Wagguv</b><p>A mat woven from reed grass gathered at the edge of the lakes, tied with rice straw. For about three hundred years it was the floor of the Kashmiri home, laid over a layer of clay: warm in winter, cool in summer. Carpets and plastic mats almost wiped it out. A few families in Srinagar still weave it.</p><span class="gi">GI</span></div>
+    </div>
+
+    <h3>Wood, paper and metal</h3>
+    <div class="ledger">
       <div class="row"><b>Papier-mâché</b><p>Two crafts in one. First the object is built from paper pulp. Then a painter covers it in flowers, birds and gold line on a dark lacquer ground. This page borrows its colours.</p><span class="gi">GI</span></div>
       <div class="row"><b>Walnut carving</b><p>Kashmiri walnut is dense and close-grained, so it holds deep, detailed carving: chinar leaves, lotus, roses, cut in several layers.</p><span class="gi">GI</span></div>
       <div class="row"><b>Khatamband</b><p>Ceilings made from small pieces of wood locked into geometric patterns without a single nail. The lattice at the foot of this page is one.</p><span class="gi">GI</span></div>
-      <div class="row"><b>Namda and gabba</b><p>Felted wool rugs with chain-stitch embroidery, and floor coverings pieced and embroidered from old blankets. Warm, cheap, and in every home.</p><span class="gi">GI</span></div>
-      <div class="row"><b>Crewel</b><p>Hooked chain-stitch embroidery in wool on cotton, used for curtains and upholstery.</p><span class="gi">GI</span></div>
-      <div class="row"><b>Copperware</b><p>Engraved copper: samovars, plates, the trami itself. A whole Srinagar bazaar rings with it.</p><span></span></div>
+      <div class="row"><b>Shikara</b><p>The boats of Dal Lake are themselves a registered craft, built by hand by boat-making families on the lake.</p><span class="gi">GI</span></div>
+      <div class="row"><b>Copperware</b><p>Called <span class="k">traam</span>. Samovars, plates, the trami and the tash-t-naer, hammered by hand and engraved with flowers, vines and calligraphy, a style called <span class="k">naqashi</span>. A good samovar is an heirloom.</p><span class="pend">Applied</span></div>
+      <div class="row"><b>Silverware</b><p>Silversmiths in Srinagar's old city, many of them from the Zargar families, have made engraved silver for centuries: jewellery, cups, trays, boxes, Quran cases. Brides were the biggest customers, and in the 19th and 20th centuries Europeans were too. Only a few masters of the old handwork are left.</p><span class="pend">Applied</span></div>
       <div class="row"><b>Willow work</b><p>Baskets and the wicker shell of the kangri. The same willow is cut into cricket bats, which are exported around the world.</p><span class="gi">GI</span></div>
     </div>
-    <p class="key">GI marks a craft with Geographical Indication status in India: only work made in Kashmir, in the traditional way, can carry the name. For willow work the registration covers the Kashmir willow bat.</p>
+
+    <h3>Leather</h3>
+    <p>Kashmiri leather work goes back at least to the Mughals. Workshops in the old city of Srinagar made shoes, boots, belts, bags and <span class="k">gurgabi</span>, the traditional Kashmiri leather slipper, often decorated with zalakdozi embroidery. Later came leather jackets, made to measure by local tailors. Kashmir eats a lot of mutton, so it has hides in plenty, but most are now shipped out raw to tanneries elsewhere in India, and cheap imports have hurt the local craftsmen. Many now make only bags. If you own a jacket made in Srinagar, you own something that is getting rare.</p>
+
+    <p class="key"><b>GI</b> marks a craft with Geographical Indication status in India: only work made in Kashmir, in the traditional way, can carry the name. For willow work the registration covers the Kashmir willow bat. <b>Applied</b> marks crafts the Handicrafts Department has put forward for GI next.</p>
   </div>
 </div></section>
 
@@ -238,7 +265,7 @@ padding:clamp(1.5rem,4vw,2.5rem) 0 clamp(3rem,7vw,5rem)}
     <div class="pics one"><figure class="ph "><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kashmiri_Pheran.jpg/1280px-Kashmiri_Pheran.jpg" alt="A grey woollen pheran laid out on a patterned rug" width="1280" height="720" loading="lazy"><figcaption>A winter pheran. <a href="https://commons.wikimedia.org/wiki/File:Kashmiri_Pheran.jpg">Photo: JUNGAL9992, CC BY-SA 4.0</a></figcaption></figure></div>
     
     <p>The pheran is a loose gown that falls to the knee or below. Men, women and children all wear it. In winter it is thick wool and tweed, and it is cut wide for a reason: your arms go inside, and so does a pot of hot embers. More on that below.</p>
-    <p>Women's pherans are often embroidered at the neck, cuffs and hem with <span class="k">tilla</span>, gold or silver thread, and a bride's pheran can take months to finish. Over it goes a shawl. The pashmina a mother gives her daughter is meant to last long enough to be given again.</p>
+    <p>Women's pherans are often embroidered at the neck, cuffs and hem with <span class="k">tilla</span>, gold or silver thread, and a bride's <span class="k">tille-daar pheran</span> can take weeks to finish by hand. Over it goes a shawl. The pashmina a mother gives her daughter is meant to last long enough to be given again.</p>
     <p>Headwear tells you more. Traditional Muslim women's dress includes the <span class="k">kasaba</span>, a headdress pinned with brooches. Pandit women wore the <span class="k">taranga</span>, and married Pandit women still wear the <span class="k">dejhoor</span>, a gold ornament that hangs from the ear on a thread. Men wear skullcaps or, on formal days, a karakul cap.</p>
   </div>
 </div></section>
@@ -455,6 +482,12 @@ padding:clamp(1.5rem,4vw,2.5rem) 0 clamp(3rem,7vw,5rem)}
         <li><a href="https://search.ipindia.gov.in/GIRPublicSearch/">India's Geographical Indications Registry</a></li>
         <li><a href="https://m.greaterkashmir.com/article/8-kashmir-crafts-earn-gi-status/384435">Greater Kashmir on eight more crafts earning GI status (2025)</a></li>
         <li><a href="https://m.greaterkashmir.com/article/kashmirs-apple-supremacy/361144">Greater Kashmir on apple and fruit production</a></li>
+        <li><a href="https://handicrafts.nic.in/crafts/All_Crafts/Craft_Categories/Textile/Embroidery/Tilla_Work/TillaWorkWebPage.html">Ministry of Textiles, Handicrafts: Tilla work</a></li>
+        <li><a href="https://handicrafts.gov.in/crafts/All_Crafts/Craft_Categories/Textile/Embroidery/Zalakdozi/ZalakdoziWebPage.html">Ministry of Textiles, Handicrafts: Zalakdozi</a></li>
+        <li><a href="https://m.greaterkashmir.com/article/eight-more-kashmir-crafts-earn-gi-tag-new-hope-for-local-artisans/385181">Greater Kashmir on the 2025 GI tags and the crafts applied for next</a></li>
+        <li><a href="https://m.greaterkashmir.com/article/from-craft-to-crisis-kashmirs-leather-artisans-fight-for-survival/364391">Greater Kashmir on Kashmir's leather artisans</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Wagoo">Wagoo (wagguv) on Wikipedia</a></li>
+        <li><a href="https://kashmirlife.net/silvers-fading-flame-vol-18-issue-05-433667/">Kashmir Life on Srinagar's silversmiths</a></li>
         <li><a href="https://www.sahapedia.org/echoes-valley">Sahapedia, Echoes of the Valley: Kashmir's music</a></li>
         <li><a href="https://www.greaterkashmir.com/opinion/clay-musical-instruments-of-kashmir/">Greater Kashmir on the clay instruments of Kashmir</a></li>
         <li><a href="https://en.wikipedia.org/wiki/Raj_Begum">Raj Begum on Wikipedia</a></li>
