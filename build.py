@@ -20,7 +20,16 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'chapters', '*.html'))):
     chapters.append(meta)
 
 total = len(chapters)
-out, menu = [], []
+ends = []
+for i, c in enumerate(chapters):
+    prev = chapters[i-1] if i else None; nxt = chapters[i+1] if i+1 < total else None
+    p = f'<a class="cn-prev" href="#{prev["id"]}">&larr; {i:02d} {prev["title"]}</a>' if prev else '<span></span>'
+    if nxt:
+        n_ = f'<a class="cn-next" href="#{nxt["id"]}" style="--acc:{nxt["accent"]}"><span>Next &middot; {i+2:02d} / {total}</span><b>{nxt["title"]}</b><i>{nxt["term"]}, {nxt["gloss"]}</i></a>'
+    else:
+        n_ = '<a class="cn-next" href="#index"><span>The end</span><b>Back to the index</b><i>Pick any chapter again</i></a>'
+    ends.append(f'<nav class="ch-next" aria-label="Chapter navigation">{n_}<div class="cn-row">{p}<a class="cn-ix" href="#index">All chapters</a></div></nav>')
+out, menu, tiles = [], [], []
 for i, c in enumerate(chapters, 1):
     n = f'{i:02d}'; cid = c['id']
     toc = []
@@ -59,14 +68,17 @@ for i, c in enumerate(chapters, 1):
 {body}
     </div>
   </div>
+  {ends[i-1]}
 </section>''')
     bg = img['src'] if img else ''
+    tstyle = f'--acc:{c["accent"]};' + (f'background-image:url(&quot;{bg}&quot;)' if bg else '')
+    tiles.append(f'<li><a class="tile{"" if bg else " no-img"}" href="#{cid}" style="{tstyle}"><span class="t-n">{n}</span><span class="t-b"><i>{c["term"]}</i><b>{c["title"]}</b><em>{c["headline"]}</em>' + (f'<span class="t-try">{t["label"]}</span>' if t else '') + '</span></a></li>')
     tl = f'<span class="m-try">{t["label"]}</span>' if t else ''
     menu.append(f'<li><a href="#{cid}" data-bg="{bg}" style="--acc:{c["accent"]}"><span class="m-n">{n}</span><span class="m-t">{c["title"]}{tl}</span><span class="m-k">{c["term"]}</span></a></li>')
 
 mods = sorted(os.path.basename(p) for p in glob.glob(os.path.join(ROOT, 'assets', 'modules', '*.js')))
 scripts = '\n'.join(['<script defer src="assets/core.js"></script>', '<script defer src="assets/fx.js"></script>'] +
                     [f'<script defer src="assets/modules/{m}"></script>' for m in mods])
-page = (read('src/shell.html').replace('{{CHAPTERS}}', ''.join(out)).replace('{{MENU}}', ''.join(menu)).replace('{{SCRIPTS}}', scripts))
+page = (read('src/shell.html').replace('{{CHAPTERS}}', ''.join(out)).replace('{{MENU}}', ''.join(menu)).replace('{{SCRIPTS}}', scripts).replace('{{CATALOG}}', ''.join(tiles)).replace('{{TOTAL}}', str(total)))
 open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(page)
 print(f'Built index.html: {total} chapters, {len(mods)} modules')

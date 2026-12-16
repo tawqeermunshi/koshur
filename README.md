@@ -33,7 +33,7 @@ Keep the writing plain. Short sentences, no brochure language. Explain every Kas
 
 ## How it's built
 
-The site is made of small parts, so a new chapter or a new interactive piece doesn't touch the rest.
+The site opens on an index of chapters. Each chapter opens by itself, split into short parts at its sub-headings, and ends with a link to the next. It is made of small files, so a new chapter or a new interactive piece doesn't touch the rest.
 
 ```
 chapters/        one file per chapter, numbered by file name
@@ -61,6 +61,10 @@ After any change, run `python3 build.py` and commit the new `index.html`. It nee
 2. In the repository, go to Settings → Pages.
 3. Under "Build and deployment", choose "Deploy from a branch", pick `main` and `/ (root)`, and save.
 4. The site goes live at `https://<username>.github.io/<repo>/` in a minute or two.
+
+## Sound
+
+The santoor plays three notes cut from [a santur recording by Mohammad R Azadehfar](https://commons.wikimedia.org/wiki/File:Santur_by_Mohammad_R_Azadehfar.wav) (CC BY-SA 4.0), retuned to each string. They load from Wikimedia Commons. The drum pads are synthesized. Recordings of a Kashmiri santoor, tumbaknaer or noot that you own and can share would be very welcome.
 
 ## Licence
 

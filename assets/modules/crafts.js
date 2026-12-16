@@ -9,4 +9,5 @@ Koshur.register('crafts',el=>{
     tocs.forEach(t=>t.classList.toggle('on',t.dataset.f===f))}
   chips.forEach(c=>c.addEventListener('click',()=>filt(c.dataset.f)));
   tocs.forEach(t=>t.addEventListener('click',()=>{filt(t.dataset.f);el.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}));
+  const first=chips.find(c=>c.dataset.f!=='all'); if(first){filt(first.dataset.f);cards.forEach(c=>c.classList.remove('pop'))}   /* open on the first group, not the whole list */
 });
